@@ -19,54 +19,72 @@ unchanged. The source changes cover:
 
 Status values:
 
-- `final-release`: published, with a surface identical to the approved release.
+- `final-release`: captured from the demo store running the approved release (`5b9559a`).
+- `historical-d71573b`: captured from the earlier build `d71573b`. Each one is labelled on the page
+  as an earlier build. It stays until it can be recaptured from the approved release with genuine
+  store data.
 - `deferred`: not published until genuine data and a capture without private details exist.
 
-## Published screenshots
+## Final-release screenshots
 
-| File (`assets/screenshots/`) | Used in | Source | Status |
-| --- | --- | --- | --- |
-| `header-desktop-{ar,en}.webp` | identity, header | captured at `d71573b`; surface unchanged (no top bar, empty cart) | final-release |
-| `home-main-links-{ar,en}.webp` | homepage › Quick Links | captured at `d71573b`; component unchanged | final-release |
-| `home-featured-products-{ar,en}.webp` | homepage › Featured products | captured at `d71573b`; tabs-only layout unchanged | final-release |
-| `home-slider-products-with-header-{ar,en}.webp` | homepage › Animated products with a background | captured at `d71573b`; component unchanged | final-release |
-| `home-enhanced-square-banners-{ar,en}.webp` | homepage › Enhanced square images | captured at `d71573b`; component unchanged | final-release |
-| `category-desktop-{ar,en}.webp` | products | captured at `d71573b`; surface unchanged | final-release |
-| `product-desktop-{ar,en}.webp` | products | captured at `d71573b`; no smart panels, surface unchanged | final-release |
-| `mobile-home-dark-{ar,en}.webp` | identity, mobile | captured at `d71573b`; empty cart, no hero in view | final-release |
-| `mobile-drawer-{ar,en}.webp` | mobile | captured at `d71573b`; surface unchanged | final-release |
-| `mobile-drawer-dark-{ar,en}.webp` | identity, mobile | captured at `d71573b`; surface unchanged | final-release |
-| `mobile-search-{ar,en}.webp` | header, mobile | captured at `d71573b`; empty search state, no results shown | final-release |
-| `mobile-product-{ar,en}.webp` | mobile | captured at `d71573b`; empty cart, surface unchanged | final-release |
-| `mobile-blog-{ar,en}.webp` | blog | approved acceptance capture at `5b9559a` (blog listing, 390 px) | final-release |
+Captured on the approved release preview, in Arabic and English, with reduced motion. The capture
+showed no developer overlays, no top-bar contact details and no test labels.
 
-## Withdrawn
-
-| File | Reason |
+| File (`assets/screenshots/`) | Used in |
 | --- | --- |
-| `home-blog-{ar,en}.webp` | The homepage blog section changed in `5b9559a`: two-line titles and a linked section title. It is replaced by a placeholder until it is recaptured. |
+| `header-desktop-{ar,en}.webp` | identity, header |
+| `search-desktop-{ar,en}.webp` | header › Instant search results |
+| `mobile-search-{ar,en}.webp` | header, mobile |
+| `mobile-search-results-{ar,en}.webp` | header, mobile |
+| `footer-meta-{ar,en}.webp` | footer (payment methods band and copyright only) |
+| `home-enhanced-slider-{ar,en}.webp` | homepage › Enhanced Animated Images |
+| `home-photos-slider-with-text-{ar,en}.webp` | homepage › Animated Images with Text |
+| `home-featured-products-{ar,en}.webp` | homepage › Featured products |
+| `home-special-offer-{ar,en}.webp` | homepage › Special offer + products |
+| `home-special-product-{ar,en}.webp` | homepage › Featured product + products (products column) |
+| `home-slider-products-with-header-{ar,en}.webp` | homepage › Animated products with a background |
+| `home-enhanced-square-banners-{ar,en}.webp` | homepage › Enhanced square images |
+| `home-blog-{ar,en}.webp` | homepage › Blog, blog |
+| `category-desktop-{ar,en}.webp` | products |
+| `mobile-home-{ar,en}.webp` | mobile › Bottom navigation bar |
+| `mobile-drawer-{ar,en}.webp` | mobile › Menu drawer |
+| `mobile-blog-{ar,en}.webp` | blog (approved acceptance capture at `5b9559a`) |
+
+`header-desktop` and `mobile-search` were recaptured; the new files are byte-identical to the ones
+already published.
+
+## Earlier-build screenshots (labelled)
+
+| File | Used in | Why it was not recaptured |
+| --- | --- | --- |
+| `home-main-links-{ar,en}.webp` | homepage › Quick Links | The demo store's quick links currently carry test labels. |
+| `product-desktop-{ar,en}.webp` | products | Every product page in the demo store currently shows test data in the smart panels. |
+| `mobile-product-{ar,en}.webp` | mobile | Same as above. |
+| `mobile-home-dark-{ar,en}.webp` | identity, mobile | The dark top bar is off in the demo store; turning it on would change its settings. |
+| `mobile-drawer-dark-{ar,en}.webp` | identity, mobile | Same as above. |
 
 ## Deferred
 
 | Subject | Reason |
 | --- | --- |
-| Homepage blog section | Changed in the approved release. Salla returned HTTP 429 during synchronisation, so no new storefront session was started. |
-| Enhanced Animated Images, Animated Images with Text | No final artwork in the demo store yet. |
-| Special offer + products | No real discounted product configured for this section. |
-| Featured product + products | Available captures used a local test configuration, not the demo store's own homepage. |
-| Brands | No genuine brand catalogue in the demo store. |
+| Brands | The demo store has only placeholder brands. |
 | Custom testimonials | No genuine customer reviews; invented ones are not allowed. |
-| Six smart components | Available captures contain internal test data. |
+| Six smart components | The demo store holds test data for them. |
 | Cart, add-to-cart confirmation, thank-you page | These need a real cart or order. |
-| Footer, desktop top bar with contacts | The demo store shows its own phone and email. |
-| Instant search results | The only capture predates the quick-add change. |
+| Full footer, desktop top bar | The demo store shows its own phone, email and Telegram. |
 
-## Re-check after the rate-limit window
+## Rate limits
 
-Capture these from the demo store without changing `twilight.preview.json`, in AR and EN:
+The final capture made 31 storefront page loads, paced 9 seconds apart, and received no HTTP 429
+and no `Retry-After`. It sent no settings changes and no cart actions.
 
-1. The homepage blog section.
-2. The instant search with results.
-3. Footer and top-bar views with the contact details cropped out or absent.
+## Next refresh
+
+When the demo store has genuine data, capture from the approved release without changing its
+settings, in Arabic and English:
+
+1. Quick Links, the product page (desktop and phone) and the smart components.
+2. Brands and testimonials.
+3. The dark top bar views, from a store where it is turned on.
 
 Then run `python src/build.py`, run the browser check, and push.

@@ -7,6 +7,7 @@ language switch keeps the reader on the same section.
 
 Macros:
   [[shot:NAME|Caption]]   genuine screenshot assets/screenshots/NAME-<lang>.webp
+  [[shot@REV:NAME|Caption]] same, captured from an earlier theme build REV; labelled with that revision
   [[shots]] ... [[/shots]] puts several shots side by side
   [[pending:Reason]]      honest placeholder where no verified screenshot exists yet
 
@@ -74,6 +75,8 @@ UI = {
         "theme": "تبديل الوضع الفاتح والداكن",
         "pending": "لقطة الشاشة غير متاحة بعد",
         "open_full": "فتح الصورة بالحجم الكامل",
+        "hist_tag": "من إصدار سابق ({rev})",
+        "hist_title": "التُقطت من إصدار سابق من الثيم ({rev})، وليس من الإصدار المعتمد",
         "note": "<strong>عن هذا الدليل:</strong> يوثّق الإصدار المعتمد من نقرة. وحيث لا تتوفر لقطة حقيقية لمكوّن، يوضّح الدليل السبب بدل عرض مثال مُختلَق.",
         "foot_left": "توثيق ثيم نقرة لمتاجر سلة",
         "foot_support": "الدعم الرسمي",
@@ -106,6 +109,8 @@ UI = {
         "theme": "Toggle light and dark mode",
         "pending": "Screenshot not available yet",
         "open_full": "Open the full-size image",
+        "hist_tag": "Earlier build ({rev})",
+        "hist_title": "Captured from an earlier theme build ({rev}), not from the approved release",
         "note": "<strong>About this guide:</strong> it documents the approved NAQRA release. Where no genuine screenshot of a component exists, the guide says why instead of showing an invented example.",
         "foot_left": "NAQRA theme documentation for Salla stores",
         "foot_support": "Official support",
@@ -139,7 +144,7 @@ def strip_tags(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
 
-def shot(lang: str, name: str, caption: str) -> str:
+def shot(lang: str, name: str, caption: str, rev: str = "") -> str:
     rel = f"{name}-{lang}.webp"
     path = SHOTS / rel
     if not path.exists():
@@ -148,11 +153,15 @@ def shot(lang: str, name: str, caption: str) -> str:
     w, h = Image.open(path).size
     u = UI[lang]
     phone = " phone" if name.startswith("mobile-") else ""
+    tag = (
+        f'<span class="sync-tag" title="{u["hist_title"].format(rev=rev)}">{u["hist_tag"].format(rev=rev)}</span>'
+        if rev else ""
+    )
     return (
-        f'<figure class="shot{phone}" data-sync="final-release">'
+        f'<figure class="shot{phone}" data-sync="{"historical-" + rev if rev else "final-release"}">'
         f'<a href="../assets/screenshots/{rel}" title="{u["open_full"]}">'
         f'<img src="../assets/screenshots/{rel}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{html.escape(caption)}"></a>'
-        f'<figcaption><span>{caption}</span></figcaption></figure>'
+        f'<figcaption><span>{caption}</span>{tag}</figcaption></figure>'
     )
 
 
@@ -163,7 +172,12 @@ def pending(lang: str, reason: str) -> str:
 
 
 def expand(lang: str, body: str) -> str:
-    body = re.sub(r"\[\[shot:([a-z0-9-]+)\|(.*?)\]\]", lambda m: shot(lang, m.group(1), m.group(2)), body, flags=re.S)
+    body = re.sub(
+        r"\[\[shot(?:@([0-9a-f]{7,40}))?:([a-z0-9-]+)\|(.*?)\]\]",
+        lambda m: shot(lang, m.group(2), m.group(3), m.group(1) or ""),
+        body,
+        flags=re.S,
+    )
     body = re.sub(r"\[\[pending:(.*?)\]\]", lambda m: pending(lang, m.group(1)), body, flags=re.S)
     body = body.replace("[[shots]]", '<div class="shots-row">').replace("[[/shots]]", "</div>")
     # every table scrolls on its own on small screens
