@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>توثيق ثيم نقرة · NAQRA theme documentation</title>
+<meta name="description" content="الدليل الرسمي لإعداد ثيم نقرة لمتاجر سلة بالعربية والإنجليزية. Official bilingual guide for setting up the NAQRA theme on Salla stores.">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="assets/brand/naqra-mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="ar" href="ar/index.html">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<script>
+(function () {
+  if (/[?&]choose=1/.test(location.search)) return;
+  try {
+    var l = localStorage.getItem('naqra-docs-lang');
+    if (l === 'ar' || l === 'en') location.replace(l + '/index.html' + location.hash);
+  } catch (e) {}
+})();
+</script>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%}
+  body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;color:#E5E7EB;
+    font-family:"Segoe UI","Noto Sans Arabic",Tahoma,system-ui,-apple-system,Roboto,Arial,sans-serif;
+    background:radial-gradient(700px 320px at 50% -10%,rgba(29,78,216,.5),transparent 70%),
+      radial-gradient(500px 260px at 50% 115%,rgba(52,211,153,.18),transparent 70%),#0B0D10}
+  main{width:min(560px,100%);text-align:center;padding:40px 28px;border:1px solid #262A33;border-radius:24px;
+    background:rgba(22,24,29,.82);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+  img{width:72px;height:72px}
+  h1{font-size:1.7rem;margin:18px 0 6px;color:#fff;line-height:1.35}
+  h1 span{display:block;font-size:1.05rem;font-weight:500;color:#9CA3AF;margin-top:4px}
+  p{color:#9CA3AF;margin:0 0 28px;line-height:1.8}
+  .choices{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  a.choice{display:grid;gap:2px;padding:18px 14px;border-radius:16px;border:1px solid #353A45;background:#16181D;
+    color:#fff;text-decoration:none;font-weight:700;font-size:1.1rem;transition:border-color .15s,background .15s}
+  a.choice small{font-weight:500;font-size:.82rem;color:#9CA3AF}
+  a.choice:hover{border-color:#60A5FA;background:#1C1F26}
+  a.choice.primary{background:#1D4ED8;border-color:#1D4ED8}
+  a.choice.primary small{color:#DBEAFE}
+  a.choice.primary:hover{background:#1E40AF}
+  a:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(96,165,250,.6)}
+  footer{margin-top:26px;font-size:.8rem;color:#6B7280}
+  footer a{color:#9CA3AF}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#34D399;margin-inline-end:8px}
+  @media (max-width:420px){.choices{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <img src="assets/brand/naqra-mark.svg" alt="NAQRA" width="72" height="72">
+  <h1>توثيق ثيم نقرة<span lang="en" dir="ltr">NAQRA theme documentation</span></h1>
+  <p><span class="dot" aria-hidden="true"></span>اختر لغة الدليل · <span lang="en">Choose your language</span></p>
+  <div class="choices">
+    <a class="choice primary" href="ar/index.html" hreflang="ar" onclick="try{localStorage.setItem('naqra-docs-lang','ar')}catch(e){}">العربية<small>الدليل باللغة العربية</small></a>
+    <a class="choice" href="en/index.html" hreflang="en" lang="en" dir="ltr" onclick="try{localStorage.setItem('naqra-docs-lang','en')}catch(e){}">English<small>Guide in English</small></a>
+  </div>
+  <footer>دليل إعداد ثيم نقرة لمتاجر سلة · <a href="ar/support.html">الدعم</a> · <a href="en/support.html" lang="en">Support</a></footer>
+</main>
+</body>
+</html>

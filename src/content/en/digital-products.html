@@ -1,0 +1,319 @@
+<p class="lead">Set up digital products correctly in Salla, then add NAQRA's six rule-based smart components to help shoppers choose the right edition, licence and platform, and to explain delivery in your own words.</p>
+
+<h2 id="product-types">Product types</h2>
+<p>NAQRA reads the product type you choose in Salla and labels the product accordingly. Choose the type that matches how you fulfil the order:</p>
+<table>
+  <thead><tr><th>Salla type</th><th>Label shoppers see</th><th>Typical use</th></tr></thead>
+  <tbody>
+    <tr><td>Digital codes</td><td>Digital code</td><td>Licence keys, gift cards, top-up codes.</td></tr>
+    <tr><td>Digital product</td><td>Digital product</td><td>Downloadable files: templates, e-books, software installers.</td></tr>
+    <tr><td>Service</td><td>Service</td><td>Work you carry out for the customer, such as setup or direct top-up.</td></tr>
+  </tbody>
+</table>
+<p>In the cart and on orders NAQRA also recognises other Salla types (booking, donation and product bundle) and labels them.</p>
+<div class="callout tip"><div><p>If you need information from the customer, such as a player ID or the email of the account to activate, add it as a <strong>required product option</strong> in Salla. NAQRA marks it as required and will not let the shopper continue without it.</p></div></div>
+
+<h2 id="digital-files">Digital files information</h2>
+<p>When a digital product has file settings in Salla, the product page shows them in a small panel: the number of files, the file formats, the download period, and whether the customer gets access to files added later. Nothing is shown if the product has no file settings.</p>
+
+<h2 id="order-digital-panel">Digital content in orders</h2>
+<p>On the customer's order page, orders that contain digital items show a <strong>Digital content</strong> panel with the number of digital items and the note “Files and codes appear with each item below once the store makes them available.” A button opens the digital content. Orders that are still awaiting payment say so.</p>
+
+<h2 id="smart-components">The six smart components</h2>
+<p>NAQRA adds six optional tools to the product page. They are configured in the theme settings, in the group <span lang="ar">مكونات نقرة الذكية (صفحة المنتج)</span>.</p>
+<div class="callout warn"><div><p><strong>Rule-based, not artificial intelligence.</strong> Each component shows exactly what you entered and follows fixed rules: the same data always gives the same result. Nothing is guessed from product names or descriptions, and no external service is called.</p></div></div>
+<table>
+  <thead><tr><th>Component</th><th>Setting</th><th>Shopper question it answers</th></tr></thead>
+  <tbody>
+    <tr><td><a href="#smart-select">Smart Select</a></td><td><code>naqra_select_items</code></td><td>“Is there a version for my platform, region or duration?”</td></tr>
+    <tr><td><a href="#license-advisor">License Advisor</a></td><td><code>naqra_licence_rules</code></td><td>“Which licence fits how I will use it?”</td></tr>
+    <tr><td><a href="#platform-compatibility">Platform Compatibility</a></td><td><code>naqra_compatibility</code></td><td>“Will it work on my device?”</td></tr>
+    <tr><td><a href="#edition-comparison">Edition Comparison</a></td><td><code>naqra_editions</code></td><td>“What is the difference between editions?”</td></tr>
+    <tr><td><a href="#delivery-guide">Delivery Guide</a></td><td><code>naqra_delivery_guides</code></td><td>“How and when do I receive it?”</td></tr>
+    <tr><td><a href="#trust-panel">Trust Panel</a></td><td><code>naqra_trust_title</code>, <code>naqra_trust_items</code></td><td>“What does the store commit to?”</td></tr>
+  </tbody>
+</table>
+
+<h3 id="smart-basics">Shared rules</h3>
+<ul>
+  <li><strong>Everything starts empty.</strong> A component appears on a product page only after you add data for that product.</li>
+  <li><strong>Group key.</strong> Smart Select, License Advisor and Edition Comparison compare products that share the same group key, a short text you type such as <code>office</code>. Matching ignores capital letters and extra spaces, so <code>Office</code> and <code>office</code> are the same group. Use a different key for each product family.</li>
+  <li><strong>One language is enough.</strong> Multilingual fields can be filled in Arabic and English. If you fill only one, that text is shown in both languages.</li>
+  <li><strong>Contradictions are shown, not hidden.</strong> When two rows disagree, the shopper sees that the information is unconfirmed and is asked to contact the store.</li>
+</ul>
+[[pending:The smart components are shown only with genuine merchant data. Screenshots will be added once the demo store has verified data for them.]]
+
+<section class="component" aria-labelledby="smart-select">
+<h3 id="smart-select"><span class="comp-num">S1</span> Smart Select</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">الاختيار الذكي بين المنتجات</span></span><span class="chip"><code>naqra_select_items</code></span><span class="chip">After the purchase form</span></div>
+<dl class="spec">
+  <dt>What it does</dt>
+  <dd>Under the title “Choose your option”, shows one row of choices per dimension (platform, region, duration, edition, denomination). Each choice leads to a <strong>real, separate product</strong> in your store.</dd>
+  <dt>Fields (one row per product)</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Product <code>product</code></td><td>The product this row describes.</td></tr>
+    <tr><td>Comparison group <code>group</code></td><td>The same text for all products compared together, such as <code>office</code>.</td></tr>
+    <tr><td>Platform <code>platform</code></td><td rowspan="5">Multilingual. Write the value as shoppers should see it. Leave empty when it does not apply.</td></tr>
+    <tr><td>Region <code>region</code></td></tr>
+    <tr><td>Duration <code>duration</code></td></tr>
+    <tr><td>Edition <code>edition</code></td></tr>
+    <tr><td>Denomination <code>denomination</code></td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Prerequisites</dt>
+  <dd>At least <strong>two products</strong> in the same group, and at least <strong>one dimension with two or more different values</strong>.</dd>
+  <dt>Example</dt>
+  <dd>
+<table>
+  <thead><tr><th>Product</th><th>Group</th><th>Platform</th><th>Duration</th></tr></thead>
+  <tbody>
+    <tr><td>Antivirus 1 year, Windows</td><td>antivirus</td><td>Windows</td><td>1 year</td></tr>
+    <tr><td>Antivirus 2 years, Windows</td><td>antivirus</td><td>Windows</td><td>2 years</td></tr>
+    <tr><td>Antivirus 1 year, macOS</td><td>antivirus</td><td>macOS</td><td>1 year</td></tr>
+  </tbody>
+</table>
+<p>A shopper viewing “1 year, Windows” sees Platform: Windows / macOS and Duration: 1 year / 2 years. Choosing “2 years” opens the “2 years, Windows” product.</p>
+  </dd>
+  <dt>What shoppers see</dt>
+  <dd><ul>
+    <li>The current product's values are marked “This is the option you are viewing”.</li>
+    <li>Choosing a value opens the real product that keeps as many of the other current choices as possible. If that requires changing another choice, the option is marked “Changes other choices”.</li>
+    <li>Products that are out of stock are marked “Out of stock”.</li>
+    <li>A “View this option” link leads to the selected product.</li>
+  </ul></dd>
+  <dt>Missing or incomplete data</dt>
+  <dd><ul>
+    <li>Prerequisites not met: the component is not shown.</li>
+    <li>A product listed twice with identical values: harmless.</li>
+    <li>A product listed twice with <strong>different</strong> values: that product is left out of the selector, so shoppers are never sent to an ambiguous option.</li>
+    <li>Values are compared using the English text, or the Arabic text when English is empty, ignoring capital letters. Write the same value the same way on every product.</li>
+  </ul></dd>
+  <dt>Limitations</dt>
+  <dd>It links existing products; it does not create variants or change prices. Each combination you want to sell must be its own product in Salla.</dd>
+</dl>
+</section>
+
+<section class="component" aria-labelledby="license-advisor">
+<h3 id="license-advisor"><span class="comp-num">S2</span> Smart License Advisor</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">قواعد مساعد اختيار الترخيص</span></span><span class="chip"><code>naqra_licence_rules</code></span><span class="chip">After the product summary</span></div>
+<dl class="spec">
+  <dt>What it does</dt>
+  <dd>Asks the shopper a few questions (use, licence term, number of devices) and shows the product that matches <strong>your rules</strong>, with the reason you wrote.</dd>
+  <dt>Fields (one row per rule)</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Values</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Product <code>product</code></td><td>one product</td><td>The product this rule recommends.</td></tr>
+    <tr><td>Comparison group <code>group</code></td><td>text</td><td>Same key for all products compared together.</td></tr>
+    <tr><td>Usage <code>usage</code></td><td>any, personal, business, education</td><td>“any” means this rule does not depend on usage.</td></tr>
+    <tr><td>Licence term <code>term</code></td><td>any, monthly, yearly, lifetime</td><td>“any” means this rule does not depend on term.</td></tr>
+    <tr><td>Min devices <code>min_devices</code></td><td>whole number</td><td>Lowest number of devices this rule covers.</td></tr>
+    <tr><td>Max devices <code>max_devices</code></td><td>whole number</td><td>Leave empty (or 0) for no upper limit.</td></tr>
+    <tr><td>Reason <code>reason</code></td><td>multilingual text</td><td>Shown to the shopper exactly as you write it.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Prerequisites</dt>
+  <dd>Rules for at least <strong>two different products</strong> in the same group.</dd>
+  <dt>Example</dt>
+  <dd>
+<table>
+  <thead><tr><th>Order</th><th>Product</th><th>Usage</th><th>Term</th><th>Devices</th><th>Reason</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>Suite Personal</td><td>personal</td><td>yearly</td><td>1–1</td><td>For one person on one device.</td></tr>
+    <tr><td>2</td><td>Suite Family</td><td>personal</td><td>yearly</td><td>2–6</td><td>Covers up to six devices at home.</td></tr>
+    <tr><td>3</td><td>Suite Business</td><td>business</td><td>any</td><td>1–(empty)</td><td>Licensed for commercial use.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>What shoppers see</dt>
+  <dd><ul>
+    <li>Only the questions your rules use. If no rule depends on the term, the term question is not asked.</li>
+    <li>Until every question is answered: “Answer every question to see the matching option.”</li>
+    <li>The <strong>first rule that matches, in your order</strong>, is the recommendation, with your reason. If it is the product being viewed, it says “This product matches your needs”. Other matching products are listed as “Also matches”.</li>
+    <li>No rule matches: “No available option matches these needs. Contact the store for help.”</li>
+    <li>Always: “This result is based only on the store's rules.”</li>
+  </ul></dd>
+  <dt>Missing or incomplete data</dt>
+  <dd>A rule is ignored when its minimum devices exceed its maximum, when a number is not valid, or when usage or term has an unknown value. With fewer than two products left, the advisor is not shown.</dd>
+  <dt>Limitations</dt>
+  <dd>Order matters: put more specific rules first. The advisor does not check stock, prices or the customer's account; it only applies your rules.</dd>
+</dl>
+</section>
+
+<section class="component" aria-labelledby="platform-compatibility">
+<h3 id="platform-compatibility"><span class="comp-num">S3</span> Platform Compatibility Checker</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">توافق المنصات</span></span><span class="chip"><code>naqra_compatibility</code></span><span class="chip">Before the description</span></div>
+<dl class="spec">
+  <dt>What it does</dt>
+  <dd>The shopper chooses a platform under “Choose your platform” and sees what you have stated about that product on that platform.</dd>
+  <dt>Fields (one row per statement)</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Products <code>products</code></td><td>One or more products the statement applies to.</td></tr>
+    <tr><td>Platform <code>platform</code></td><td>Multilingual text, such as <code>Windows 11</code>, <code>macOS</code> or <code>PS5</code>.</td></tr>
+    <tr><td>Status <code>status</code></td><td><strong>compatible</strong> or <strong>incompatible</strong>.</td></tr>
+    <tr><td>Note <code>note</code></td><td>Optional, such as “Requires version 12 or later”.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Prerequisites</dt>
+  <dd>At least one statement that includes the product being viewed.</dd>
+  <dt>Example</dt>
+  <dd>
+<table>
+  <thead><tr><th>Products</th><th>Platform</th><th>Status</th><th>Note</th></tr></thead>
+  <tbody>
+    <tr><td>Photo Editor Pro</td><td>Windows 11</td><td>compatible</td><td>64-bit only</td></tr>
+    <tr><td>Photo Editor Pro</td><td>macOS</td><td>compatible</td><td></td></tr>
+    <tr><td>Photo Editor Pro</td><td>iPadOS</td><td>incompatible</td><td></td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>What shoppers see</dt>
+  <dd>The platform list contains every platform named in your statements, in your order. For the chosen platform:
+  <ul>
+    <li><strong>Compatible:</strong> “Compatible, as confirmed by the store”, with your note.</li>
+    <li><strong>Incompatible:</strong> “Not compatible, according to the store”, with your note.</li>
+    <li><strong>No statement for this product:</strong> “No compatibility information for this platform. Contact the store before buying.”</li>
+    <li><strong>Contradicting statements:</strong> “The compatibility information for this platform conflicts. Contact the store before buying.” Notes are not shown in this case.</li>
+  </ul></dd>
+  <dt>Missing or incomplete data</dt>
+  <dd>With no statement for the product, the checker is not shown. A platform is never shown as compatible unless you said so.</dd>
+  <dt>Limitations</dt>
+  <dd>The checker does not detect the shopper's device and does not test anything; it repeats your statements. Platform names are matched by their English text (or Arabic when English is empty), ignoring capital letters, so spell each platform the same way every time.</dd>
+</dl>
+</section>
+
+<section class="component" aria-labelledby="edition-comparison">
+<h3 id="edition-comparison"><span class="comp-num">S4</span> Edition Comparison</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">مقارنة الإصدارات</span></span><span class="chip"><code>naqra_editions</code></span><span class="chip">After the product details</span></div>
+<dl class="spec">
+  <dt>What it does</dt>
+  <dd>Shows a “Compare editions” table of the products in a group, feature by feature, with the current edition marked.</dd>
+  <dt>Fields (one row per edition)</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Product <code>product</code></td><td>The product for this edition.</td></tr>
+    <tr><td>Comparison group <code>group</code></td><td>Same key for all editions compared together.</td></tr>
+    <tr><td>Edition name <code>name</code></td><td>Optional. Empty uses the product name.</td></tr>
+    <tr><td>Features <code>features</code></td><td>One feature per line, written <code>Feature: value</code>. The separators <code>:</code>, <code>：</code> and <code> - </code> are accepted. A line without a value counts as included.</td></tr>
+    <tr><td>Badge <code>badge</code></td><td>Optional, such as “Most popular”.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Prerequisites</dt>
+  <dd>At least <strong>two editions</strong> in the group and at least <strong>one feature</strong>.</dd>
+  <dt>Example</dt>
+  <dd>
+<pre><code>Standard edition features:
+Devices: 1
+Cloud storage: 100 GB
+Priority support: no
+
+Premium edition features:
+Devices: 5
+Cloud storage: 1 TB
+Priority support: yes</code></pre>
+  </dd>
+  <dt>How values are shown</dt>
+  <dd><ul>
+    <li>yes, y, true, <span lang="ar">نعم</span>, ✓, ✔, included, <span lang="ar">متضمن</span>, <span lang="ar">متوفر</span> → <strong>Included</strong></li>
+    <li>no, n, false, <span lang="ar">لا</span>, ✗, ✕, ×, not included, <span lang="ar">غير متضمن</span>, <span lang="ar">غير متوفر</span> → <strong>Not included</strong></li>
+    <li>Any other value, such as “5” or “1 TB”, is shown exactly as written.</li>
+    <li>A feature an edition does not list → <strong>Not specified</strong> (never “Not included”).</li>
+    <li>The same feature listed twice with different values → <strong>Unconfirmed</strong>.</li>
+  </ul></dd>
+  <dt>What shoppers see</dt>
+  <dd>The current edition is marked “This edition”; other editions have a “View edition” link. On phones the table scrolls sideways.</dd>
+  <dt>Missing or incomplete data</dt>
+  <dd>Without two editions and one feature, nothing is shown. A product listed twice in the same group is counted once.</dd>
+  <dt>Limitations</dt>
+  <dd>Feature names are matched by their text, so write each feature name the same way in every edition.</dd>
+</dl>
+</section>
+
+<section class="component" aria-labelledby="delivery-guide">
+<h3 id="delivery-guide"><span class="comp-num">S5</span> Digital Delivery Guide</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">دليل التسليم والتفعيل</span></span><span class="chip"><code>naqra_delivery_guides</code></span><span class="chip">After the product details</span></div>
+<dl class="spec">
+  <dt>What it does</dt>
+  <dd>A “Delivery and activation” panel that tells shoppers how they receive the product, how long it takes, and how to activate it, in your words.</dd>
+  <dt>Fields (one row per guide)</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Products <code>products</code></td><td>The products this guide applies to.</td></tr>
+    <tr><td>Delivery method <code>method</code></td><td><strong>email</strong> (“By email”), <strong>account</strong> (“In your store account”), <strong>on_screen</strong> (“On screen after checkout”) or <strong>manual</strong> (“Sent by the store team”).</td></tr>
+    <tr><td>Delivery time <code>time</code></td><td>Shown as you write it, such as “Within 10 minutes during working hours”.</td></tr>
+    <tr><td>Activation steps <code>steps</code></td><td>One step per line; shown as a numbered list.</td></tr>
+    <tr><td>Link <code>link_url</code></td><td>Optional. Must start with <code>https://</code>, <code>http://</code> or <code>/</code> (a page of your store); other links are ignored.</td></tr>
+    <tr><td>Link text <code>link_label</code></td><td>Optional text for the link.</td></tr>
+    <tr><td>Note <code>note</code></td><td>Optional extra information.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Prerequisites</dt>
+  <dd>A guide that includes the product, with at least some content.</dd>
+  <dt>Example</dt>
+  <dd>Method: email · Time: “Within 15 minutes” · Steps: “Open the email from the store” / “Copy the licence key” / “Enter it in the app under Account › Activate” · Link: <code>/p/activation-help</code></dd>
+  <dt>Missing or incomplete data</dt>
+  <dd><ul>
+    <li>No guide for the product: nothing is shown. The theme never promises a delivery time on its own.</li>
+    <li>A guide with no content: ignored.</li>
+    <li>Two <strong>different</strong> guides for the same product: shoppers see “Delivery details for this product are not confirmed. Contact the store before buying.”</li>
+  </ul></dd>
+  <dt>Limitations</dt>
+  <dd>It describes your process; it does not send codes or files. Delivery itself is handled by Salla and by you.</dd>
+</dl>
+</section>
+
+<section class="component" aria-labelledby="trust-panel">
+<h3 id="trust-panel"><span class="comp-num">S6</span> Digital Trust Panel</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">لوحة الثقة</span></span><span class="chip"><code>naqra_trust_title</code> · <code>naqra_trust_items</code></span><span class="chip">After the product summary</span></div>
+<dl class="spec">
+  <dt>What it does</dt>
+  <dd>A short list of facts you choose to state, such as support hours or your refund policy, each with an icon, a title, an optional description and an optional link.</dd>
+  <dt>Fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Panel title <code>naqra_trust_title</code></td><td>Optional. Empty shows “From the store”.</td></tr>
+    <tr><td>Icon <code>icon</code></td><td>A Salla icon (its class starts with <code>sicon-</code>). Other values show no icon.</td></tr>
+    <tr><td>Title <code>title</code></td><td><strong>Required.</strong> Items without a title are not shown.</td></tr>
+    <tr><td>Description <code>description</code></td><td>Optional.</td></tr>
+    <tr><td>Link <code>url</code></td><td>Optional. <code>https://</code>, <code>http://</code> or a store page starting with <code>/</code>; other links are ignored. The link text is “View details”.</td></tr>
+    <tr><td>Products <code>products</code></td><td>Empty: shown on every product. Otherwise only on the chosen products.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Prerequisites</dt>
+  <dd>At least one item with a title that applies to the product.</dd>
+  <dt>Example</dt>
+  <dd>“Support 9 am – 11 pm” · “Refunds for unused codes within 7 days” with a link to <code>/p/refund-policy</code>.</dd>
+  <dt>Missing or incomplete data</dt>
+  <dd>NAQRA ships <strong>no trust claims</strong>: no guarantee, certificate or badge is added by the theme. If an item names specific products but none of them is valid, the item is <strong>not</strong> turned into a store-wide item; it is simply not shown.</dd>
+  <dt>Limitations</dt>
+  <dd>State only what you actually do. Shoppers read these items as your commitments.</dd>
+</dl>
+</section>
+
+<h2 id="smart-checklist">Data quality checklist</h2>
+<ul>
+  <li>Each product family uses one group key, written the same way everywhere.</li>
+  <li>Dimension values, platform names and feature names are spelled consistently.</li>
+  <li>Licence rules are ordered from most specific to most general.</li>
+  <li>Every compatibility statement and delivery time is something you can honour.</li>
+  <li>After saving, open each configured product in Arabic and English and check the result.</li>
+</ul>

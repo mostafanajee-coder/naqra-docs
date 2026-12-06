@@ -1,0 +1,367 @@
+<p class="lead">Build the homepage from NAQRA's 11 components. For each one you will find its purpose, every field the editor shows, how to use it well, what it actually does on the storefront and how it helps your store.</p>
+
+<h2 id="overview">How homepage components work</h2>
+<ol>
+  <li>Open the theme editor and go to the homepage.</li>
+  <li>Add a component, fill in its fields and save.</li>
+  <li>Drag components to change their order. Remove the ones you do not need.</li>
+</ol>
+<p>Fill every field marked as required in the tables below. A component whose required content is missing, or that has nothing to show (for example a brands component with no brands), may not appear on the storefront at all.</p>
+<div class="callout tip"><div><p>Prepare images at the recommended sizes given for each component. Images close to the recommended size load faster and are cropped less.</p></div></div>
+
+<h3 id="home-display-settings">Related store-wide settings</h3>
+<p>These theme settings change how some homepage sections look. Several of them belong to Salla's standard sections that NAQRA also renders, rather than to the 11 components below.</p>
+<table>
+  <thead><tr><th>Setting</th><th>Default</th><th>Effect</th></tr></thead>
+  <tbody>
+    <tr><td><code>product_card_layout</code></td><td>vertical</td><td>Card layout in homepage product sections, and the starting view on listing pages (shoppers can switch).</td></tr>
+    <tr><td><code>product_card_img_ratio</code></td><td>auto</td><td>Image frame of vertical product cards. With “auto”, cards in one row match the tallest image and shorter images are cropped.</td></tr>
+    <tr><td><code>photos_slider_ratio</code></td><td>16x9</td><td>Frame shape of Salla's “Animated images” banner section, reserved before images load so the page does not jump.</td></tr>
+    <tr><td><code>photos_slider_fit</code></td><td>contain</td><td>“contain” shows the whole banner; “cover” fills the frame and may crop edges, including text inside the image.</td></tr>
+    <tr><td><code>squar_photo_bg_image_size</code></td><td>contain</td><td>Image fit in Salla's square photos section.</td></tr>
+    <tr><td><code>vertical_fixed_products</code></td><td>off</td><td>Vertical card layout in Salla's fixed products section.</td></tr>
+    <tr><td><code>is_more_button_enabled</code></td><td>not set</td><td>Shows the “View all” link of the <a href="#brands">Brands</a> component.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="components">The 11 homepage components</h2>
+<table>
+  <thead><tr><th>#</th><th>Component</th><th>Name in the editor</th><th>Best for</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td><a href="#enhanced-slider">Enhanced Animated Images</a></td><td lang="ar">صور متحركة (محسنة)</td><td>Opening hero with headline and button</td></tr>
+    <tr><td>2</td><td><a href="#photos-slider-with-text">Animated Images with Text</a></td><td lang="ar">صور متحركة مع نصوص</td><td>Campaign slides with centred text</td></tr>
+    <tr><td>3</td><td><a href="#main-links">Quick Links</a></td><td lang="ar">روابط سريعة</td><td>Shortcuts to categories or pages</td></tr>
+    <tr><td>4</td><td><a href="#featured-products">Featured products</a></td><td lang="ar">منتجات مميزة</td><td>Tabbed product groups</td></tr>
+    <tr><td>5</td><td><a href="#special-offer">Special offer + products</a></td><td lang="ar">عرض خاص + منتجات</td><td>One discounted product in the spotlight</td></tr>
+    <tr><td>6</td><td><a href="#special-product">Featured product + products</a></td><td lang="ar">منتج مميز + منتجات</td><td>A lead product for each tab</td></tr>
+    <tr><td>7</td><td><a href="#slider-products-with-header">Animated products with a background</a></td><td lang="ar">منتجات متحركة مع خلفية</td><td>A themed collection over a banner</td></tr>
+    <tr><td>8</td><td><a href="#enhanced-square-banners">Enhanced square images</a></td><td lang="ar">صور مربعة (محسنة)</td><td>Image tiles linking to categories</td></tr>
+    <tr><td>9</td><td><a href="#brands">Brands</a></td><td lang="ar">الماركات التجارية</td><td>Brand logos for branded catalogues</td></tr>
+    <tr><td>10</td><td><a href="#custom-testimonials">Custom testimonials</a></td><td lang="ar">آراء عملاء مخصصة</td><td>Real customer feedback</td></tr>
+    <tr><td>11</td><td><a href="#blog">Blog</a></td><td lang="ar">المدونة</td><td>Selected articles</td></tr>
+  </tbody>
+</table>
+
+<section class="component" aria-labelledby="enhanced-slider">
+<h3 id="enhanced-slider"><span class="comp-num">01</span> Enhanced Animated Images</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">صور متحركة (محسنة)</span></span><span class="chip"><code>home.enhanced-slider</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>A large opening slider. Each slide has an image or a silent background video, a prominent headline, a short text and an optional button.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Show inside container <code>in_container</code></td><td>No (off)</td><td>Shows the slider at page-content width with rounded corners instead of full screen width.</td></tr>
+    <tr><td>Autoplay <code>auto_play</code></td><td>No (on)</td><td>Moves to the next slide every few seconds. When off, shoppers use arrows or swipe.</td></tr>
+    <tr><td>Slides <code>slides</code></td><td>Yes</td><td>One row per slide, with the fields below.</td></tr>
+    <tr><td>› Banner image <code>image</code></td><td>Yes</td><td>Recommended size 900 × 600 px.</td></tr>
+    <tr><td>› Background video <code>video</code></td><td>No</td><td>A YouTube link or an MP4 / WebM file link. Plays muted instead of the image; the image shows until the video starts and replaces it for visitors who prefer reduced motion.</td></tr>
+    <tr><td>› Headline <code>title</code></td><td>No</td><td>Large text on the image with an entrance effect.</td></tr>
+    <tr><td>› Text <code>description</code></td><td>No</td><td>Smaller text under the headline.</td></tr>
+    <tr><td>› Button text <code>btnname</code></td><td>No</td><td>Leave empty to hide the button.</td></tr>
+    <tr><td>› Button link <code>url</code></td><td>No</td><td>The page the button opens.</td></tr>
+    <tr><td>› Remove dark overlay <code>without_overlay</code></td><td>No (off)</td><td>Removes the dimming layer behind the text. Keep it on when text sits on a busy image.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd><ul><li>Use it once, at the top of the page.</li><li>Keep two to four slides with one clear message each.</li><li>Keep important parts of the image away from the edges and leave room for the text.</li></ul></dd>
+  <dt>What it actually does</dt>
+  <dd>Text is laid over the image. The editor itself notes that this component is <strong>not suited to banners with text inside the image</strong>; for full banners use Salla's “Animated images” section, whose frame is controlled by <code>photos_slider_ratio</code> and <code>photos_slider_fit</code>.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>A strong first impression with your own message and a direct path to the page you want to promote.</dd>
+</dl>
+[[pending:The demo store does not have final hero artwork for this component yet. A genuine screenshot will be added with the final release.]]
+</section>
+
+<section class="component" aria-labelledby="photos-slider-with-text">
+<h3 id="photos-slider-with-text"><span class="comp-num">02</span> Animated Images with Text</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">صور متحركة مع نصوص</span></span><span class="chip"><code>home.photos-slider-with-text</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>A strip of image slides with a headline centred on the image, a smaller line of text and an optional button.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Show inside container <code>in_container</code></td><td>No (off)</td><td>Keeps the slides within the page-content width on both sides.</td></tr>
+    <tr><td>Autoplay <code>auto_play</code></td><td>No (on)</td><td>Moves to the next slide every few seconds and pauses while the visitor interacts with it.</td></tr>
+    <tr><td>Slides <code>slides</code></td><td>Yes</td><td>One row per slide.</td></tr>
+    <tr><td>› Banner image <code>image</code></td><td>Yes</td><td>Recommended size 1200 × 800 px.</td></tr>
+    <tr><td>› Background video <code>video</code></td><td>No</td><td>YouTube or MP4 / WebM link, played muted instead of the image (the image is kept for reduced-motion visitors).</td></tr>
+    <tr><td>› Headline <code>title</code></td><td>No</td><td>Shown in the middle of the image.</td></tr>
+    <tr><td>› Text <code>description</code></td><td>No</td><td>Shown under the headline in a smaller size.</td></tr>
+    <tr><td>› Button text / link <code>btnname</code>, <code>url</code></td><td>No</td><td>Empty button text hides the button.</td></tr>
+    <tr><td>› Remove dark overlay <code>without_overlay</code></td><td>No (off)</td><td>Removes the dimming layer.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>Seasonal campaigns, new collections or a short “how it works” sequence. Use images without embedded text so the headline stays readable.</dd>
+  <dt>What it actually does</dt>
+  <dd>Shows one slide at a time with centred text; autoplay pauses while the shopper is interacting.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>Tells a short story in the middle of the page without pushing products out of view.</dd>
+</dl>
+[[pending:The demo store does not have final campaign artwork for this component yet. A genuine screenshot will be added with the final release.]]
+</section>
+
+<section class="component" aria-labelledby="main-links">
+<h3 id="main-links"><span class="comp-num">03</span> Quick Links</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">روابط سريعة</span></span><span class="chip"><code>home.main-links</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>A row of round shortcuts with an icon or image and a title, leading to categories, pages or offers.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Title <code>title</code></td><td>No</td><td>Heading above the links.</td></tr>
+    <tr><td>Merge with previous component <code>merge_with_top_component</code></td><td>No (off)</td><td>Pulls the whole component up into the component above so both look like one unit. Useful right after Enhanced Animated Images.</td></tr>
+    <tr><td>Show arrows <code>show_controls</code></td><td>No (on)</td><td>Arrow buttons for scrolling the row.</td></tr>
+    <tr><td>Show category links <code>show_cats</code></td><td>No (off)</td><td>Use your categories instead of custom links, with the category image.</td></tr>
+    <tr><td>Categories <code>categories</code></td><td>When <code>show_cats</code> is on</td><td>The categories to show.</td></tr>
+    <tr><td>Links <code>links</code></td><td>Yes</td><td>One row per custom link.</td></tr>
+    <tr><td>› Icon <code>icon</code></td><td>No</td><td>Shown when the link has no image.</td></tr>
+    <tr><td>› Image <code>image</code></td><td>No</td><td>Replaces the icon and fills the circle. Recommended 200 × 200 px (square).</td></tr>
+    <tr><td>› Title / link <code>title</code>, <code>url</code></td><td>No</td><td>Label and destination.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>Place it under the hero and link your six to eight most visited categories. Use either icons or images for all links, not a mix.</dd>
+  <dt>What it actually does</dt>
+  <dd>Displays a scrollable row of tiles; on phones shoppers swipe through it.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>Shoppers reach the right category in one tap, which matters most on phones.</dd>
+</dl>
+[[shot:home-main-links|Quick Links with icons for product types.]]
+</section>
+
+<section class="component" aria-labelledby="featured-products">
+<h3 id="featured-products"><span class="comp-num">04</span> Featured products</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">منتجات مميزة</span></span><span class="chip"><code>home.featured-products</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>Product groups shown as tabs. Shoppers switch between groups by tapping the tab names.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Product tabs <code>items</code></td><td>Yes</td><td>One row per tab.</td></tr>
+    <tr><td>› Tab title <code>name</code></td><td>Yes</td><td>The tab label, for example “New arrivals”.</td></tr>
+    <tr><td>› Products from <code>type</code></td><td>Yes</td><td><strong>category</strong>, <strong>most_sales</strong> (best sellers), <strong>latest_products</strong>, <strong>chosen_products</strong>, <strong>top_rated_products</strong> or <strong>tag</strong>.</td></tr>
+    <tr><td>› Chosen products <code>chosen_products</code></td><td>For “chosen products”</td><td>Pick products by hand.</td></tr>
+    <tr><td>› Category <code>category</code></td><td>For “category”</td><td>The category to show.</td></tr>
+    <tr><td>› Tag <code>tag</code></td><td>For “tag”</td><td>Shows products that carry this tag.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>Two or three tabs, for example “Latest”, “Best sellers” and one category. Avoid tabs that might be empty, such as a tag no product uses.</dd>
+  <dt>What it actually does</dt>
+  <dd>Loads the products of the selected tab and shows them as product cards that follow your product card settings.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>Several product stories in one compact block, without making the page longer.</dd>
+</dl>
+[[shot:home-featured-products|Featured products showing a tab of products as cards.]]
+</section>
+
+<section class="component" aria-labelledby="special-offer">
+<h3 id="special-offer"><span class="comp-num">05</span> Special offer + products</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">عرض خاص + منتجات</span></span><span class="chip"><code>home.featured-products-special-offer</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>One discounted product shown prominently, with product tabs beside it.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Main product title <code>main_product_title</code></td><td>Yes</td><td>Heading for the highlighted offer.</td></tr>
+    <tr><td>Discounted product <code>main_product</code></td><td>No</td><td>When chosen, it is shown prominently next to cards for four products.</td></tr>
+    <tr><td>Product tabs <code>items</code></td><td>Yes</td><td>Same tab fields as <a href="#featured-products">Featured products</a>.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>Choose a product that really has a sale price in Salla. Use the tabs for related products.</dd>
+  <dt>What it actually does</dt>
+  <dd>Shows the selected product larger than the others with its real price and discount from Salla. The theme does not create discounts.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>Draws attention to one promotion while still offering alternatives.</dd>
+</dl>
+[[pending:A genuine screenshot will be added with the final release, using a real discounted product from the demo store.]]
+</section>
+
+<section class="component" aria-labelledby="special-product">
+<h3 id="special-product"><span class="comp-num">06</span> Featured product + products</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">منتج مميز + منتجات</span></span><span class="chip"><code>home.featured-products-special-product</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>Product tabs where each tab can have its own lead product.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Product tabs <code>items</code></td><td>Yes</td><td>Same tab fields as <a href="#featured-products">Featured products</a>, plus:</td></tr>
+    <tr><td>› Featured product <code>special_product</code></td><td>No</td><td>When chosen, it is shown prominently next to cards for three products of that tab.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>The editor recommends <strong>two tabs</strong> for this layout, for example “Software” and “Subscriptions”, each with its own lead product.</dd>
+  <dt>What it actually does</dt>
+  <dd>When the shopper changes tab, both the lead product and the cards change.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>Highlights a hero product per category without adding another block.</dd>
+</dl>
+[[pending:A genuine screenshot will be added with the final release, using real products from the demo store.]]
+</section>
+
+<section class="component" aria-labelledby="slider-products-with-header">
+<h3 id="slider-products-with-header"><span class="comp-num">07</span> Animated products with a background</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">منتجات متحركة مع خلفية</span></span><span class="chip"><code>home.slider-products-with-header</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>A product slider placed over a wide background image with a title and a short text.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Background image <code>background</code></td><td>Yes</td><td>Recommended size 1233 × 500 px.</td></tr>
+    <tr><td>Title <code>title</code></td><td>No</td><td>Shown on the background.</td></tr>
+    <tr><td>Text <code>description</code></td><td>No</td><td>Short supporting text.</td></tr>
+    <tr><td>Products <code>products</code></td><td>Yes</td><td>The products in the slider.</td></tr>
+    <tr><td>“View all” link <code>display_all_url</code></td><td>No</td><td>Leave empty to hide the “View all” button.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>A themed collection, such as “Back to school templates”, with a calm background that does not compete with the product cards.</dd>
+  <dt>What it actually does</dt>
+  <dd>Product cards overlap the bottom of the background and can be scrolled sideways.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>Turns a group of products into a visual campaign.</dd>
+</dl>
+[[shot:home-slider-products-with-header|Products sliding over a background image with a title and text.]]
+</section>
+
+<section class="component" aria-labelledby="enhanced-square-banners">
+<h3 id="enhanced-square-banners"><span class="comp-num">08</span> Enhanced square images</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">صور مربعة (محسنة)</span></span><span class="chip"><code>home.enhanced-square-banners</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>A grid of image tiles, each with an optional title, text and link.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Images <code>banners</code></td><td>Yes</td><td>One row per tile.</td></tr>
+    <tr><td>› Banner image <code>image</code></td><td>Yes</td><td>Recommended size 640 × 427 px.</td></tr>
+    <tr><td>› Link <code>url</code></td><td>No</td><td>Where the tile leads.</td></tr>
+    <tr><td>› Title <code>title</code></td><td>No</td><td>Large text on the image.</td></tr>
+    <tr><td>› Text <code>description</code></td><td>No</td><td>Smaller text under the title.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>Link categories or collections. Keep the subject in the centre of each image.</dd>
+  <dt>What it actually does</dt>
+  <dd>The editor warns that <strong>images are cropped at the edges</strong> to fit different screens. Design with margins on all sides so the important part stays visible.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>A visual entry point into your catalogue that looks good on phones and desktops.</dd>
+</dl>
+[[shot:home-enhanced-square-banners|Image tiles with titles and short texts linking to collections.]]
+</section>
+
+<section class="component" aria-labelledby="brands">
+<h3 id="brands"><span class="comp-num">09</span> Brands</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">الماركات التجارية</span></span><span class="chip"><code>home.brands</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>A grid of brand logos that link to each brand's page.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Title <code>title</code></td><td>No</td><td>Default: <span lang="ar">تصفح من خلال العلامات التجارية</span> (“Browse by brand”).</td></tr>
+    <tr><td>Brands <code>brands</code></td><td>Yes</td><td>The brands to show, from the brands defined in Salla.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>Use it only for brands you are entitled to sell, with clean logos on a transparent or white background.</dd>
+  <dt>What it actually does</dt>
+  <dd>Shows two logos per row on phones and four or five per row on larger screens. With the <code>is_more_button_enabled</code> setting on and a title present, a “View all” link opens the store's brands page. With no brands selected, nothing is shown.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>Shoppers looking for a specific vendor find it immediately.</dd>
+</dl>
+[[pending:The demo store has no real brand catalogue yet, and this guide does not show invented brands. A screenshot will be added once genuine brands are available.]]
+</section>
+
+<section class="component" aria-labelledby="custom-testimonials">
+<h3 id="custom-testimonials"><span class="comp-num">10</span> Custom testimonials</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">آراء عملاء مخصصة</span></span><span class="chip"><code>home.custom-testimonials</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>Customer quotes you enter yourself, each with a name, photo, star rating and text.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Reviews <code>items</code></td><td>No</td><td>Starts empty. One row per review.</td></tr>
+    <tr><td>› Customer name <code>name</code></td><td>No</td><td>As the customer agreed to be named.</td></tr>
+    <tr><td>› Customer photo <code>avatar</code></td><td>Yes</td><td>Recommended 68 × 68 px.</td></tr>
+    <tr><td>› Stars <code>stars</code></td><td>No (5)</td><td>Star rating shown with the review.</td></tr>
+    <tr><td>› Review text <code>text</code></td><td>No</td><td>The customer's words.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>Publish only genuine feedback from real customers, with their permission. Use the stars they actually gave.</dd>
+  <dt>What it actually does</dt>
+  <dd>NAQRA ships with <strong>no reviews</strong>. Until you add your own, the component has nothing to show.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>Real social proof near the end of the homepage, written in your customers' words.</dd>
+</dl>
+[[pending:NAQRA ships no reviews and this guide does not show invented ones. A screenshot will be added only with genuine customer feedback.]]
+</section>
+
+<section class="component" aria-labelledby="blog">
+<h3 id="blog"><span class="comp-num">11</span> Blog</h3>
+<div class="meta-row"><span class="chip">Editor: <span lang="ar">المدونة</span></span><span class="chip"><code>home.blog</code></span></div>
+<dl class="spec">
+  <dt>Purpose</dt>
+  <dd>Selected blog articles on the homepage.</dd>
+  <dt>Configuration fields</dt>
+  <dd>
+<table>
+  <thead><tr><th>Field</th><th>Required</th><th>Notes</th></tr></thead>
+  <tbody>
+    <tr><td>Title <code>title</code></td><td>No</td><td>Default: <span lang="ar">المدونة</span> (“Blog”). Leave empty to hide it.</td></tr>
+    <tr><td>Subtitle <code>description</code></td><td>No</td><td>Smaller text under the title. Leave empty to hide it.</td></tr>
+    <tr><td>Background colour <code>background_color</code></td><td>No</td><td>Default light grey <code>#f9fafb</code>.</td></tr>
+    <tr><td>Articles <code>posts</code></td><td>Yes</td><td>The articles to show.</td></tr>
+  </tbody>
+</table>
+  </dd>
+  <dt>Recommended usage</dt>
+  <dd>Three articles that help buyers: activation guides, comparisons or tips for using your products.</dd>
+  <dt>What it actually does</dt>
+  <dd>Each article shows its image, title, a short excerpt, the publication date and the author.</dd>
+  <dt>Merchant benefit</dt>
+  <dd>Answers buyers' questions before they ask, and builds trust in your expertise.</dd>
+</dl>
+[[shot:home-blog|The Blog component with three selected articles.]]
+</section>

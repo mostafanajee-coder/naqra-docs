@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAQRA theme documentation</title>
+<meta name="description" content="NAQRA is a Salla storefront theme built for digital commerce: software, digital codes, downloadable products, subscriptions and services. This guide walks you through every setting">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="../assets/brand/naqra-mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="../en/index.html">
+<link rel="alternate" hreflang="ar" href="../ar/index.html">
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('naqra-docs-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.setAttribute('data-theme',t)}catch(e){d.setAttribute('data-theme','light')}})();</script>
+<link rel="stylesheet" href="../assets/css/docs.css">
+<script defer src="../assets/js/search-en.js"></script>
+<script defer src="../assets/js/docs.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" data-menu-open aria-controls="sidebar" aria-expanded="false" aria-label="Open the section menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/brand/naqra-mark.svg" alt="" width="34" height="34"><span class="brand-name">NAQRA</span><span class="brand-sub">Docs</span></a>
+  <button class="search-trigger" type="button" data-search-open aria-label="Search the documentation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+  <div class="top-actions">
+    <a class="lang-switch" data-lang-switch href="../ar/index.html" hreflang="ar" lang="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lang-long">العربية</span><span class="lang-short">ع</span></a>
+    <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Toggle light and dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+  </div>
+</header>
+<div class="layout">
+  <nav id="sidebar" class="sidebar" aria-label="Documentation sections">
+    <div class="sidebar-head"><span class="brand"><img src="../assets/brand/naqra-mark.svg" alt="" width="30" height="30"><span class="brand-name">NAQRA</span></span>
+      <button class="icon-btn" type="button" data-menu-close aria-label="Close the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <p class="sidebar-title">Sections</p>
+    <ol class="nav-list">
+<li><a href="index.html" aria-current="page"><span class="nav-num">01</span><span>Introduction</span></a></li>
+<li><a href="getting-started.html"><span class="nav-num">02</span><span>Getting started</span></a></li>
+<li><a href="installation.html"><span class="nav-num">03</span><span>Installation and configuration</span></a></li>
+<li><a href="identity.html"><span class="nav-num">04</span><span>Store identity, colours and logos</span></a></li>
+<li><a href="header.html"><span class="nav-num">05</span><span>Header and navigation</span></a></li>
+<li><a href="homepage.html"><span class="nav-num">06</span><span>Homepage configuration</span></a></li>
+<li><a href="products.html"><span class="nav-num">07</span><span>Product and category pages</span></a></li>
+<li><a href="digital-products.html"><span class="nav-num">08</span><span>Digital-product configuration</span></a></li>
+<li><a href="cart.html"><span class="nav-num">09</span><span>Cart and purchasing</span></a></li>
+<li><a href="footer.html"><span class="nav-num">10</span><span>Footer, payment methods and trust badges</span></a></li>
+<li><a href="blog.html"><span class="nav-num">11</span><span>Blog</span></a></li>
+<li><a href="mobile.html"><span class="nav-num">12</span><span>Mobile experience</span></a></li>
+<li><a href="faq.html"><span class="nav-num">13</span><span>FAQ</span></a></li>
+<li><a href="troubleshooting.html"><span class="nav-num">14</span><span>Troubleshooting</span></a></li>
+<li><a href="support.html"><span class="nav-num">15</span><span>Support</span></a></li>
+    </ol>
+    <p class="sidebar-note"><strong>About this guide:</strong> it documents the NAQRA release candidate. Screenshots tagged “Pre-release capture” will be refreshed at final release.</p>
+  </nav>
+  <div class="scrim" hidden></div>
+  <main id="content" class="main" tabindex="-1">
+    <article class="doc">
+      
+      
+      <details class="toc-inline"><summary>On this page</summary><ul><li class="l2"><a href="#what-is-naqra">What NAQRA is</a></li>
+<li class="l2"><a href="#highlights">What you get</a></li>
+<li class="l2"><a href="#principles">How the theme treats your data</a></li>
+<li class="l2"><a href="#how-to-use">How this guide is organised</a></li>
+<li class="l2"><a href="#about-screenshots">About the screenshots</a></li>
+<li class="l2"><a href="#terms">Terms used in this guide</a></li></ul></details>
+<section class="hero" aria-labelledby="hero-title">
+  <img class="hero-mark" src="../assets/brand/naqra-mark.svg" alt="" width="56" height="56">
+  <p class="eyebrow">Theme documentation</p>
+  <h1 id="hero-title">Set up your store with NAQRA</h1>
+  <p class="lead">NAQRA is a Salla storefront theme built for digital commerce: software, digital codes, downloadable products, subscriptions and services. This guide walks you through every setting, homepage component and product-page tool the theme actually offers, in Arabic and English.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="getting-started.html">Start the setup</a>
+    <a class="btn btn-ghost" href="homepage.html">Homepage components</a>
+    <a class="btn btn-ghost" href="digital-products.html#smart-components">Smart components</a>
+  </div>
+  <div class="hero-stats">
+    <div><strong>11</strong><span>homepage components</span></div>
+    <div><strong>6</strong><span>rule-based product tools</span></div>
+    <div><strong>2</strong><span>languages, RTL and LTR</span></div>
+    <div><strong>15</strong><span>guide sections</span></div>
+  </div>
+</section>
+
+<h2 id="what-is-naqra">What NAQRA is<a class="anchor" href="#what-is-naqra" aria-label="Direct link to this part">#</a></h2>
+<p>NAQRA (نقرة) is a theme for stores on the Salla platform. It runs on Salla's React storefront engine, so pages are rendered on the server and stay fast on phones. The design is Arabic-first: Arabic pages read right-to-left and English pages read left-to-right with the same features in both languages.</p>
+<p>The theme focuses on stores that sell digital goods. It shows the product type that Salla records for each product, explains delivery in the merchant's own words and lets shoppers move between related editions or plans, but only when the merchant has entered that information.</p>
+
+<h2 id="highlights">What you get<a class="anchor" href="#highlights" aria-label="Direct link to this part">#</a></h2>
+<div class="cards">
+  <a class="card" href="homepage.html"><span class="card-kicker">Homepage</span><span class="card-title">11 configurable components</span><p>Hero sliders, quick links, tabbed product groups, offers, banners, brands, testimonials and blog posts.</p></a>
+  <a class="card" href="digital-products.html#smart-components"><span class="card-kicker">Product page</span><span class="card-title">6 smart components</span><p>Option picker, licence advisor, compatibility checker, edition table, delivery guide and trust panel.</p></a>
+  <a class="card" href="identity.html"><span class="card-kicker">Identity</span><span class="card-title">Your colour, your logo</span><p>Your store colour leads. Contrast is kept readable, and logos get a light or dark backing plate when needed.</p></a>
+  <a class="card" href="header.html"><span class="card-kicker">Navigation</span><span class="card-title">Full or lite header</span><p>Categories menu, visible search, a “More” menu, optional sticky bar and a dark top bar.</p></a>
+  <a class="card" href="mobile.html"><span class="card-kicker">Mobile</span><span class="card-title">Built for phones</span><p>Bottom navigation bar, menu drawer, search screen and a sticky add-to-cart bar.</p></a>
+  <a class="card" href="footer.html"><span class="card-kicker">Trust</span><span class="card-title">Real store data only</span><p>Tax number, business registration, payment methods and contacts appear only when your store has them.</p></a>
+</div>
+
+<h2 id="principles">How the theme treats your data<a class="anchor" href="#principles" aria-label="Direct link to this part">#</a></h2>
+<p>NAQRA follows one rule across every page: <strong>it shows only what your store configured</strong>.</p>
+<ul>
+  <li>No sample reviews, ratings, certificates or guarantees are added by the theme. The testimonials component and the trust panel start empty.</li>
+  <li>Compatibility, licence terms and delivery times are never guessed from product titles. If you have not stated them, the shopper is told that the information is not available and is asked to contact the store.</li>
+  <li>The six smart components follow the rules you write. They are <strong>not artificial intelligence</strong>: the same data always gives the same result.</li>
+  <li>Badges come from the product data in Salla: the product type (for example “Digital product” or “Digital code”) and a discount percentage only when there is a real sale price.</li>
+</ul>
+
+<h2 id="how-to-use">How this guide is organised<a class="anchor" href="#how-to-use" aria-label="Direct link to this part">#</a></h2>
+<p>Sections follow the order in which most merchants set up a store. You can read them in order or jump straight to what you need. Use the search box at the top (press <kbd>/</kbd>) to find a setting by its name or ID.</p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
+  <thead><tr><th>If you want to…</th><th>Go to</th></tr></thead>
+  <tbody>
+    <tr><td>Activate the theme and learn the theme editor</td><td><a href="installation.html">Installation and configuration</a></td></tr>
+    <tr><td>Follow a short first-day checklist</td><td><a href="getting-started.html">Getting started</a></td></tr>
+    <tr><td>Set colours and make your logo readable on light and dark bars</td><td><a href="identity.html">Store identity, colours and logos</a></td></tr>
+    <tr><td>Build the homepage</td><td><a href="homepage.html">Homepage configuration</a></td></tr>
+    <tr><td>Configure product cards, categories and the product page</td><td><a href="products.html">Product and category pages</a></td></tr>
+    <tr><td>Set up digital products and the smart components</td><td><a href="digital-products.html">Digital-product configuration</a></td></tr>
+    <tr><td>Fix something that does not look right</td><td><a href="troubleshooting.html">Troubleshooting</a></td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="about-screenshots">About the screenshots<a class="anchor" href="#about-screenshots" aria-label="Direct link to this part">#</a></h2>
+<p>Screenshots in this guide were taken from a NAQRA demo store running the release-candidate build of the theme. They show real storefront output, not mock-ups. Your store will look different because it uses your own products, images, colours and menus.</p>
+<div class="callout"><div><p>Screenshots tagged <span class="sync-tag">Pre-release capture</span> will be replaced after the final release. Where a component could not be shown with genuine store data, the guide says so instead of showing an invented example.</p></div></div>
+
+<h2 id="terms">Terms used in this guide<a class="anchor" href="#terms" aria-label="Direct link to this part">#</a></h2>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
+  <thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+  <tbody>
+    <tr><td>Theme editor</td><td>The Salla screen where you customise the active theme: general settings, homepage components, colours and fonts.</td></tr>
+    <tr><td>Setting</td><td>A store-wide option in the theme editor, such as <code>header_layout</code>. Each one is listed with its ID so you can search for it.</td></tr>
+    <tr><td>Component</td><td>A homepage section you add, order and configure, such as “Featured products”.</td></tr>
+    <tr><td>Collection</td><td>A setting that holds a list of rows you add one by one, such as the delivery guides.</td></tr>
+    <tr><td>Group key</td><td>A short text you type on related products (for example <code>office</code>) so the smart components know which products belong together.</td></tr>
+    <tr><td>Product page</td><td>The page of a single product, sometimes called the product details page.</td></tr>
+  </tbody>
+</table></div>
+
+      <nav class="pager" aria-label="Previous / Next"><a class="next" href="getting-started.html" rel="next"><small>Next</small><span>Getting started</span></a></nav>
+    </article>
+    <footer class="site-foot">
+      <span>NAQRA theme documentation for Salla stores</span>
+      <span><a href="support.html">Official support</a> · <a href="https://actechsit.com/#support" rel="noopener">actechsit.com</a></span>
+    </footer>
+  </main>
+  <aside class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <ul><li class="l2"><a href="#what-is-naqra">What NAQRA is</a></li>
+<li class="l2"><a href="#highlights">What you get</a></li>
+<li class="l2"><a href="#principles">How the theme treats your data</a></li>
+<li class="l2"><a href="#how-to-use">How this guide is organised</a></li>
+<li class="l2"><a href="#about-screenshots">About the screenshots</a></li>
+<li class="l2"><a href="#terms">Terms used in this guide</a></li></ul>
+  </aside>
+</div>
+<dialog id="site-search" class="search-dialog" aria-label="Search the documentation">
+  <div class="search-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input type="search" placeholder="Search a setting, component or problem…" aria-label="Search the documentation" aria-controls="site-search-results" autocomplete="off" spellcheck="false">
+    <button class="search-close" type="button" data-search-close>Close</button>
+  </div>
+  <p class="search-status" role="status" aria-live="polite"></p>
+  <ul id="site-search-results" class="search-results" role="listbox" aria-label="Search the documentation"></ul>
+  <div class="search-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> to move</span> <span><kbd>Enter</kbd> to open</span> <span><kbd>Esc</kbd> to close</span></div>
+</dialog>
+</body>
+</html>

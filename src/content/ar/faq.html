@@ -1,0 +1,61 @@
+<p class="lead">إجابات مختصرة على أكثر أسئلة التجار شيوعًا حول نقرة.</p>
+
+<h2 id="faq-general">أسئلة عامة</h2>
+
+<details class="faq"><summary><h3 id="faq-languages">هل يدعم نقرة العربية والإنجليزية؟</h3></summary><div class="faq-body">
+<p>نعم. الصفحات العربية تُقرأ من اليمين لليسار والإنجليزية من اليسار لليمين، بالمزايا نفسها. النصوص في الحقول متعددة اللغات تظهر باللغة المطابقة. راجع <a href="installation.html#languages">اللغات واتجاه الصفحة</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-ai">هل تستخدم المكونات الذكية الذكاء الاصطناعي؟</h3></summary><div class="faq-body">
+<p>لا. هي قائمة على القواعد: تعرض ما أدخلته وتطبّق قواعد ثابتة، فتعطي البيانات نفسها النتيجة نفسها دائمًا. راجع <a href="digital-products.html#smart-components">المكونات الذكية</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-screenshots">هل سيبدو متجري مثل لقطات الشاشة؟</h3></summary><div class="faq-body">
+<p>التخطيط نعم، لكن متجرك يستخدم منتجاتك وصورك وألوانك وقوائمك. اللقطات الموسومة «لقطة ما قبل الإصدار» ستُحدَّث بعد الإصدار النهائي.</p>
+</div></details>
+
+<h2 id="faq-design">التصميم</h2>
+
+<details class="faq"><summary><h3 id="faq-colour">هل أستطيع استخدام لون علامتي؟</h3></summary><div class="faq-body">
+<p>نعم، ولونك له الأولوية دائمًا على الأزرق المرجعي في نقرة. ويعدّل الثيم درجات النصوص تلقائيًا لتبقى مقروءة. راجع <a href="identity.html#store-colour">لون المتجر</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-white-logo">شعاري الأبيض يختفي على رأس الصفحة الفاتح، ماذا أفعل؟</h3></summary><div class="faq-body">
+<p>اضبط <code>logo_light_surface_mode</code> على <strong>لوح تباين داكن</strong>. وللشعار الداكن على شريط داكن اضبط <code>logo_dark_surface_mode</code> على <strong>لوح تباين فاتح</strong>. راجع <a href="identity.html#logos">الشعار</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-dark">هل يجعل الشريط العلوي الداكن المتجر كله داكنًا؟</h3></summary><div class="faq-body">
+<p>لا. <code>topnav_is_dark</code> يغيّر الشريط العلوي والرئيسي وقائمة الجوال والأوراق السفلية، و<code>footer_is_dark</code> يغيّر التذييل، وتبقى قوائم المنتجات وصفحاتها فاتحة.</p>
+</div></details>
+
+<h2 id="faq-content">المحتوى والمنتجات</h2>
+
+<details class="faq"><summary><h3 id="faq-testimonials">لماذا لا توجد آراء عملاء في صفحتي الرئيسية؟</h3></summary><div class="faq-body">
+<p>لا يأتي نقرة بأي آراء. أضف آراء عملاء حقيقية إلى مكوّن <a href="homepage.html#custom-testimonials">آراء عملاء مخصصة</a>، ويحتاج كل رأي إلى صورة للعميل.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-smart-missing">أضفت بيانات مكوّن ذكي لكن لا يظهر شيء.</h3></summary><div class="faq-body">
+<p>لكل مكوّن متطلبات؛ فالاختيار الذكي مثلًا يحتاج منتجين في المجموعة نفسها بقيمة مختلفة واحدة على الأقل. راجع متطلبات كل مكوّن في <a href="digital-products.html#smart-components">المكونات الذكية</a> و<a href="troubleshooting.html#smart-issues">جدول حل المشكلات</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-guarantees">هل سيعرض الثيم مدة تسليم أو توافقًا لم أدخله؟</h3></summary><div class="faq-body">
+<p>لا. بدون بياناتك يُبلَّغ العميل بأن المعلومة غير متاحة ويُطلب منه التواصل مع المتجر، ولا يُستنتج شيء من أسماء المنتجات.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-view-all">كيف أخفي «عرض الكل» في مكوّن منتجات متحركة مع خلفية؟</h3></summary><div class="faq-body">
+<p>اترك حقل <code>display_all_url</code> فارغًا. راجع <a href="homepage.html#slider-products-with-header">مرجع المكوّن</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-video">هل يمكن استخدام فيديو في المعرض الافتتاحي؟</h3></summary><div class="faq-body">
+<p>نعم. في «صور متحركة (محسنة)» و«صور متحركة مع نصوص» تقبل كل شريحة رابط يوتيوب أو ملف MP4 / WebM يُعرض بلا صوت. وتبقى صورة الشريحة إلزامية وتظهر للزوار الذين فعّلوا تقليل الحركة.</p>
+</div></details>
+
+<h2 id="faq-commerce">إتمام الطلب والدفع</h2>
+
+<details class="faq"><summary><h3 id="faq-payments">هل يعالج نقرة المدفوعات؟</h3></summary><div class="faq-body">
+<p>لا. إتمام الطلب والدفع تقدّمهما سلة، وتُضبط طرق الدفع من لوحة تحكم سلة وتظهر شعاراتها في التذييل.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-coupon">لماذا لا يظهر حقل الكوبون في السلة؟</h3></summary><div class="faq-body">
+<p>يظهر حقل الكوبون فقط عندما تكون الكوبونات مفعّلة لمتجرك في سلة.</p>
+</div></details>

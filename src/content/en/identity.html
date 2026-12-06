@@ -1,0 +1,57 @@
+<p class="lead">How NAQRA combines your brand colour with its own neutral design system, and how to keep your logo sharp on light and dark bars.</p>
+
+<h2 id="identity-system">The NAQRA design system</h2>
+<p>NAQRA's visual identity, called <strong>Obsidian X</strong>, gives the store a calm neutral structure so your products and your brand colour stand out.</p>
+<table>
+  <thead><tr><th>Role</th><th>Colour</th><th>Where it is used</th></tr></thead>
+  <tbody>
+    <tr><td>Dark chrome</td><td><code>#0B0D10</code></td><td>Dark top bar, dark footer and dark mobile surfaces, when you turn them on.</td></tr>
+    <tr><td>Dark raised surface</td><td><code>#16181D</code></td><td>Panels and controls placed on dark chrome.</td></tr>
+    <tr><td>Light canvas</td><td><code>#F8FAFC</code></td><td>Page background behind the catalogue.</td></tr>
+    <tr><td>Card surface</td><td><code>#FFFFFF</code></td><td>Product cards and content panels.</td></tr>
+    <tr><td>Signal accent</td><td><code>#34D399</code> on dark, <code>#047857</code> on light</td><td>Small status signals such as availability.</td></tr>
+    <tr><td>Reference blue</td><td><code>#1D4ED8</code> on light, <code>#60A5FA</code> on dark</td><td>Used only when the store has no colour of its own.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="store-colour">Your store colour</h2>
+<p>Set your brand colour in the theme editor's colour option. NAQRA uses it for buttons, links, active tabs, focus rings and highlights. <strong>Your colour always takes precedence</strong> over the reference blue.</p>
+<p>Because a brand colour can be very light or very dark, NAQRA automatically adjusts the shade it uses for text and outlines so they stay readable on both light and dark surfaces. Your chosen colour itself is not changed in Salla.</p>
+<div class="callout tip"><div><p>Mid-tone, saturated colours give the best results. After changing the colour, check a product page (buttons), the cart (totals and links) and the dark top bar if you use it.</p></div></div>
+
+<h2 id="fonts">Fonts</h2>
+<p>NAQRA supports Salla's font option. Choose the store font in the theme editor; it applies to Arabic and English pages. Choose a font with good Arabic coverage if most of your shoppers read Arabic.</p>
+
+<h2 id="logos">Logos on light and dark surfaces</h2>
+<p>Upload your logo in Salla's store settings. NAQRA never recolours or inverts it. Instead, two options decide whether a subtle backing plate is placed behind the logo:</p>
+<table>
+  <thead><tr><th>Setting</th><th>Option</th><th>Use it when</th></tr></thead>
+  <tbody>
+    <tr><td rowspan="2"><code>logo_light_surface_mode</code><br><small>logo on light header and footer</small></td><td><strong>transparent</strong> (default)</td><td>Your logo is dark or has its own filled background.</td></tr>
+    <tr><td><strong>dark-plate</strong></td><td>Your logo is white or very light with a transparent background; a dark plate keeps it visible.</td></tr>
+    <tr><td rowspan="2"><code>logo_dark_surface_mode</code><br><small>logo on dark header and footer</small></td><td><strong>surface</strong> (default)</td><td>Your logo is dark or filled; a light plate keeps it visible on dark bars.</td></tr>
+    <tr><td><strong>transparent</strong></td><td>Your logo is already white or light.</td></tr>
+  </tbody>
+</table>
+<p>The dark options apply only where a dark surface is used: the dark top bar (<code>topnav_is_dark</code>) and the dark footer (<code>footer_is_dark</code>).</p>
+<p>On very narrow phones (399&nbsp;px wide or less) the header limits the logo width so the search and cart buttons keep their space, down to 320&nbsp;px screens.</p>
+[[shot:header-desktop|The full header on a light bar: logo, Categories button, search field and the main menu.]]
+
+<h2 id="dark-chrome">Dark top bar and dark footer</h2>
+<p>NAQRA can place the store's chrome, not the catalogue, on its dark surface:</p>
+<ul>
+  <li><code>topnav_is_dark</code> makes the top bar, the main bar, the mobile menu drawer and the mobile bottom sheets dark. The categories dropdowns stay light so category images remain clear.</li>
+  <li><code>footer_is_dark</code> puts the whole footer on the dark surface.</li>
+</ul>
+<p>Product listings and product pages stay on the light canvas in both cases.</p>
+[[shots]]
+[[shot:mobile-home-dark|Phone home page with the dark top bar turned on.]]
+[[shot:mobile-drawer-dark|The mobile menu drawer follows the dark top bar.]]
+[[/shots]]
+
+<h2 id="identity-checklist">Identity checklist</h2>
+<ul>
+  <li>The logo is visible on every surface you use. Test both the light and the dark bar if you switch between them.</li>
+  <li>Buttons and links are clearly readable in your colour.</li>
+  <li>Category images in the menu look sharp, since the menu shows them at small sizes.</li>
+</ul>

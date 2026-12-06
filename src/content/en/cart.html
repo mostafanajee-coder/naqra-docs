@@ -1,0 +1,41 @@
+<p class="lead">What happens from “Add to cart” to the thank-you page, which parts NAQRA controls and which are handled by Salla's checkout.</p>
+
+<h2 id="add-to-cart">Adding products to the cart</h2>
+<ul>
+  <li>Shoppers add products to the cart from the product page, after choosing the quantity and any options.</li>
+  <li>Required options must be completed first. Otherwise the shopper sees “Complete the required product options first.”</li>
+  <li>With <code>enable_add_product_toast</code> on (default), a confirmation appears after adding, so the shopper can keep browsing or go to the cart.</li>
+  <li>With <code>sticky_add_to_cart</code> on (default), the quantity and add-to-cart button stay fixed at the bottom of the screen on phones.</li>
+</ul>
+
+<h2 id="cart-page">The cart page</h2>
+<p>The cart page, titled “Shopping cart”, shows the number of items and a summary with the total.</p>
+<table>
+  <thead><tr><th>Element</th><th>Behaviour</th></tr></thead>
+  <tbody>
+    <tr><td>Items</td><td>A table with Products, Quantity and Total columns on desktop; compact cards on phones.</td></tr>
+    <tr><td>Quantity</td><td>Plus and minus buttons sized for touch. While the cart updates the page says “Updating your cart…”. If an update fails, the shopper is told and the cart stays unchanged.</td></tr>
+    <tr><td>Product options</td><td>Options chosen for each item are listed; long lists follow <code>product_options_collapsible</code>.</td></tr>
+    <tr><td>Coupon</td><td>“Have a coupon?” field, shown when coupons are enabled for the store in Salla. Applied, rejected and removed states each have a clear message.</td></tr>
+    <tr><td>Offers</td><td>Salla offers and conditional offers that apply to the cart are shown with the items.</td></tr>
+    <tr><td>Shipping</td><td>For carts that need no shipping: “This order doesn't need shipping.” Otherwise: “Shipping, if any, is set at checkout.”</td></tr>
+    <tr><td>Checkout</td><td>The “Complete order” button takes the shopper to Salla's checkout.</td></tr>
+  </tbody>
+</table>
+<div class="callout"><div><p>If the cart service cannot be reached, the shopper sees “The cart service isn't available right now. Refresh the page or try again later.” If a saved cart has expired, NAQRA starts a fresh cart instead of showing an error.</p></div></div>
+[[pending:Cart screenshots require real purchases in the demo store. They will be added with the final release.]]
+
+<h2 id="checkout">Checkout and payment</h2>
+<p>Checkout, payment, shipping options, invoices and order confirmation emails are provided by <strong>Salla</strong>, not by the theme. Configure payment methods, shipping and taxes in your Salla dashboard. The payment methods you enable are shown in the footer; see <a href="footer.html#payment-methods">Payment methods</a>.</p>
+
+<h2 id="thank-you">Thank-you page</h2>
+<p>After a successful order the shopper sees a confirmation with:</p>
+<ul>
+  <li>the order number and the email address the confirmation was sent to, with an option to resend the invoice email;</li>
+  <li>links to view the order details and the invoice;</li>
+  <li>cashback or loyalty points earned, when those Salla features are active;</li>
+  <li>a <strong>Continue shopping</strong> button and a link to the customer's orders.</li>
+</ul>
+
+<h2 id="customer-orders">Customer orders</h2>
+<p>Customers find their orders in their account under “My orders”. Each order shows its status; orders with digital items include the <a href="digital-products.html#order-digital-panel">Digital content panel</a>.</p>

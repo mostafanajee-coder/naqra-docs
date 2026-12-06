@@ -1,0 +1,61 @@
+<p class="lead">Short answers to the questions merchants ask most often about NAQRA.</p>
+
+<h2 id="faq-general">General</h2>
+
+<details class="faq"><summary><h3 id="faq-languages">Does NAQRA support Arabic and English?</h3></summary><div class="faq-body">
+<p>Yes. Arabic pages read right-to-left and English pages left-to-right, with the same features in both. Text you enter in multilingual fields appears in the matching language. See <a href="installation.html#languages">Languages and direction</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-ai">Do the smart components use artificial intelligence?</h3></summary><div class="faq-body">
+<p>No. They are rule-based: they show what you entered and apply fixed rules, so the same data always gives the same result. See <a href="digital-products.html#smart-components">Smart components</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-screenshots">Will my store look like the screenshots?</h3></summary><div class="faq-body">
+<p>The layout will, but your store uses your own products, images, colours and menus. Screenshots tagged “Pre-release capture” will be refreshed after the final release.</p>
+</div></details>
+
+<h2 id="faq-design">Design</h2>
+
+<details class="faq"><summary><h3 id="faq-colour">Can I use my own brand colour?</h3></summary><div class="faq-body">
+<p>Yes, and it always takes precedence over NAQRA's reference blue. The theme adjusts text shades automatically so they stay readable. See <a href="identity.html#store-colour">Store colour</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-white-logo">My white logo disappears on the light header. What do I do?</h3></summary><div class="faq-body">
+<p>Set <code>logo_light_surface_mode</code> to <strong>dark-plate</strong>. For a dark logo on a dark bar, set <code>logo_dark_surface_mode</code> to <strong>surface</strong>. See <a href="identity.html#logos">Logos</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-dark">Does the dark top bar make the whole store dark?</h3></summary><div class="faq-body">
+<p>No. <code>topnav_is_dark</code> changes the top bar, main bar, mobile drawer and bottom sheets. <code>footer_is_dark</code> changes the footer. Product listings and product pages stay light.</p>
+</div></details>
+
+<h2 id="faq-content">Content and products</h2>
+
+<details class="faq"><summary><h3 id="faq-testimonials">Why are there no testimonials on my homepage?</h3></summary><div class="faq-body">
+<p>NAQRA ships no reviews. Add genuine customer feedback to the <a href="homepage.html#custom-testimonials">Custom testimonials</a> component; each review needs a customer photo.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-smart-missing">I added smart component data but nothing appears.</h3></summary><div class="faq-body">
+<p>Each component has prerequisites. For example, Smart Select needs two products in the same group with at least one differing value. Check the prerequisites of each component in <a href="digital-products.html#smart-components">Smart components</a> and the <a href="troubleshooting.html#smart-issues">troubleshooting table</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-guarantees">Will the theme show delivery times or compatibility I did not enter?</h3></summary><div class="faq-body">
+<p>No. Without your data, shoppers are told that the information is not available and are asked to contact the store. Nothing is inferred from product names.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-view-all">How do I hide “View all” in Animated products with a background?</h3></summary><div class="faq-body">
+<p>Leave the <code>display_all_url</code> field empty. See <a href="homepage.html#slider-products-with-header">the component reference</a>.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-video">Can the hero use a video?</h3></summary><div class="faq-body">
+<p>Yes. In Enhanced Animated Images and Animated Images with Text, each slide accepts a YouTube link or an MP4 / WebM file link, played muted. The slide image is still required and is shown to visitors who prefer reduced motion.</p>
+</div></details>
+
+<h2 id="faq-commerce">Checkout and payments</h2>
+
+<details class="faq"><summary><h3 id="faq-payments">Does NAQRA process payments?</h3></summary><div class="faq-body">
+<p>No. Checkout and payment are provided by Salla. Payment methods are set in your Salla dashboard and their logos appear in the footer.</p>
+</div></details>
+
+<details class="faq"><summary><h3 id="faq-coupon">Why is there no coupon field in the cart?</h3></summary><div class="faq-body">
+<p>The coupon field is shown only when coupons are enabled for your store in Salla.</p>
+</div></details>

@@ -1,0 +1,35 @@
+<p class="lead">Footer layouts, what the footer shows, and how payment methods and official trust information appear, always from your store's real data.</p>
+
+<h2 id="footer-layouts">Footer layouts</h2>
+<table>
+  <thead><tr><th>Setting</th><th>Options</th><th>Effect</th></tr></thead>
+  <tbody>
+    <tr><td><code>footer_layout</code></td><td><strong>columns</strong> (default, recommended), centered</td><td>“columns” places your brand (logo, description, social links) beside the important links, contacts and app columns. “centered” stacks the same elements in one centred column with the links in a single row.</td></tr>
+    <tr><td><code>footer_is_dark</code></td><td>on / off (default)</td><td>Puts the footer on the dark surface. The logo follows <code>logo_dark_surface_mode</code>; see <a href="identity.html#logos">Logos</a>.</td></tr>
+  </tbody>
+</table>
+
+<h2 id="footer-content">What the footer shows</h2>
+<ul>
+  <li><strong>Brand:</strong> logo, store description and social links.</li>
+  <li><strong>Important links:</strong> the store's footer menu from Salla.</li>
+  <li><strong>Contacts:</strong> the contact details saved in Salla. A number saved as both phone and mobile is shown once; a Telegram account is shown as <code>@handle</code>.</li>
+  <li><strong>Apps:</strong> app download buttons, only if your store has app links.</li>
+  <li><strong>Trust band:</strong> tax number and certificate, business registration badge and payment methods (see below).</li>
+  <li><strong>Copyright</strong> line.</li>
+</ul>
+<div class="callout"><div><p>Nothing appears that your store has not configured. An empty footer menu, for example, hides the links column instead of showing placeholders.</p></div></div>
+[[pending:The demo store footer shows the store's own contact details, so it is not reproduced here. A screenshot will be added with the final release.]]
+
+<h2 id="payment-methods">Payment methods</h2>
+<p>The footer shows the logos of the payment methods enabled for your store in Salla. To change them, update your payment settings in the Salla dashboard; the footer follows automatically.</p>
+
+<h2 id="trust-badges">Tax number and business registration</h2>
+<ul>
+  <li><strong>Tax number:</strong> shown when saved in Salla. If you uploaded the tax certificate, shoppers can open it in a viewer.</li>
+  <li><strong>Saudi Business Center (SBC):</strong> the registration badge and its link, when your store has one in Salla.</li>
+</ul>
+<p>For product-level commitments such as support hours or refund terms, use the <a href="digital-products.html#trust-panel">Digital Trust Panel</a>. NAQRA never adds badges, certificates or guarantees of its own.</p>
+
+<h2 id="footer-mobile">The footer on phones</h2>
+<p>On phones the full footer is shown on every page, above the bottom navigation bar. The account sheet also lists your contacts and an “Important links” entry, which is hidden when the footer menu is empty. The important-links sheet shows a loading state, an error with “Try again”, or an empty state, never a blank screen.</p>

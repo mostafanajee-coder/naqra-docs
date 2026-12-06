@@ -1,0 +1,124 @@
+<p class="lead">طريقة تفعيل نقرة، وكيف يُنظَّم محرر الثيم، ومرجع لكل إعداد عام يوفّره الثيم.</p>
+
+<h2 id="activate">تفعيل الثيم</h2>
+<ol>
+  <li>سجّل الدخول إلى لوحة تحكم سلة.</li>
+  <li>افتح قسم تصميم المتجر الذي تعرض فيه سلة الثيمات.</li>
+  <li>ابحث عن <strong>نقرة (NAQRA)</strong> وثبّته أو فعّله.</li>
+  <li>اختر <strong>تخصيص</strong> لفتح محرر الثيم.</li>
+</ol>
+<div class="callout"><div><p>قد تُحدّث سلة أسماء قوائم لوحة التحكم. إن اختلف اسم عمّا في هذا الدليل، فابحث عن قسم الثيمات أو تصميم المتجر. شراء الثيم والفوترة والنشر تتم عبر سلة.</p></div></div>
+<div class="callout tip"><div><p>قبل تغيير ثيم متجر يعمل، استخدم معاينة سلة لمراجعة الصفحة الرئيسية وتصنيف ومنتج والسلة.</p></div></div>
+
+<h2 id="theme-editor">العمل في محرر الثيم</h2>
+<p>خيارات نقرة موزّعة على ثلاثة أماكن:</p>
+<table>
+  <thead><tr><th>المكان</th><th>ما تضبطه فيه</th><th>الشرح في</th></tr></thead>
+  <tbody>
+    <tr><td>إعدادات الثيم</td><td>الخيارات العامة: بطاقات المنتجات، رأس الصفحة، عرض الصفحة الرئيسية، التذييل، صفحة المنتج، والمكونات الذكية الستة.</td><td><a href="#settings-reference">مرجع الإعدادات</a> أدناه</td></tr>
+    <tr><td>الصفحة الرئيسية</td><td>مكونات الصفحة الرئيسية: إضافتها وحذفها وترتيبها وتعبئتها.</td><td><a href="homepage.html">إعداد الصفحة الرئيسية</a></td></tr>
+    <tr><td>الألوان والخطوط</td><td>لون علامتك وخط المتجر، ويقرؤهما نقرة من سلة.</td><td><a href="identity.html">هوية المتجر</a></td></tr>
+  </tbody>
+</table>
+<p>يذكر هذا الدليل اسم كل خيار كما يظهر في المحرر مع معرّفه البرمجي لتسهيل المطابقة والبحث.</p>
+
+<h2 id="settings-reference">مرجع الإعدادات</h2>
+<p>جميع الإعدادات العامة في نقرة مرتبة كما تظهر في المحرر. القيمة الافتراضية هي ما يحصل عليه المتجر إن لم يغيّر الخيار.</p>
+
+<h3 id="settings-cards">بطاقات المنتجات</h3>
+<table>
+  <thead><tr><th>اسم الخيار في المحرر</th><th>المعرّف</th><th>الخيارات</th><th>الافتراضي</th></tr></thead>
+  <tbody>
+    <tr><td>شكل بطاقة المنتج</td><td><code>product_card_layout</code></td><td>عمودي، أفقي</td><td>عمودي</td></tr>
+    <tr><td>شكل صورة بطاقة المنتج</td><td><code>product_card_img_ratio</code></td><td>حسب شكل الصورة، مربعة (1:1)، مستطيلة أفقية (4:3)، طولية (3:4)</td><td>حسب شكل الصورة</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-header">رأس الصفحة</h3>
+<table>
+  <thead><tr><th>اسم الخيار في المحرر</th><th>المعرّف</th><th>الخيارات</th><th>الافتراضي</th></tr></thead>
+  <tbody>
+    <tr><td>تخطيط رأس الصفحة</td><td><code>header_layout</code></td><td>الكامل، المبسّط</td><td>الكامل</td></tr>
+    <tr><td>عرض القائمة الرئيسية في سطر واحد مع قائمة «المزيد»</td><td><code>enable_more_menu</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+    <tr><td>عرض معلومات المتجر أسفل الشريط الرئيسي</td><td><code>header_show_store_info</code></td><td>تشغيل / إيقاف (للرأس المبسّط فقط)</td><td>إيقاف</td></tr>
+    <tr><td>عرض معلومات المتجر في الصفحة الرئيسية فقط</td><td><code>header_store_info_home_only</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+    <tr><td>تثبت القائمة الرئيسية أعلى الصفحة عند التمرير لأسفل</td><td><code>header_is_sticky</code></td><td>تشغيل / إيقاف</td><td>إيقاف</td></tr>
+    <tr><td>شريط علوي داكن</td><td><code>topnav_is_dark</code></td><td>تشغيل / إيقاف</td><td>إيقاف</td></tr>
+    <tr><td>خلفية الشعار على الشريط والتذييل الفاتح</td><td><code>logo_light_surface_mode</code></td><td>شفاف بدون خلفية، لوح تباين داكن</td><td>شفاف</td></tr>
+    <tr><td>خلفية الشعار على الشريط والتذييل الداكن</td><td><code>logo_dark_surface_mode</code></td><td>لوح تباين فاتح، شفاف بدون خلفية</td><td>لوح تباين فاتح</td></tr>
+    <tr><td>عرض روابط الصفحات الهامة في الشريط العلوي</td><td><code>important_links</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-home">عرض الصفحة الرئيسية</h3>
+<table>
+  <thead><tr><th>اسم الخيار في المحرر</th><th>المعرّف</th><th>الخيارات</th><th>الافتراضي</th></tr></thead>
+  <tbody>
+    <tr><td>طريقة عرض الصور في قسم قائمة عناصر</td><td><code>squar_photo_bg_image_size</code></td><td>تغطية (Cover)، كاملة في المنتصف (Contain)</td><td>Contain</td></tr>
+    <tr><td>شكل بنرات الصور المتحركة</td><td><code>photos_slider_ratio</code></td><td>عريض 16:9، مستطيل 4:3، مربع 1:1، شريط عريض 3:1</td><td>16:9</td></tr>
+    <tr><td>عرض بنرات الصور المتحركة</td><td><code>photos_slider_fit</code></td><td>كاملة دون قص (Contain)، تغطية الإطار (Cover)</td><td>Contain</td></tr>
+    <tr><td>وضع عمودي للمنتجات في مربع المنتجات الثابتة</td><td><code>vertical_fixed_products</code></td><td>تشغيل / إيقاف</td><td>إيقاف</td></tr>
+    <tr><td>عرض (زر الكل) في الصفحة الرئيسية</td><td><code>is_more_button_enabled</code></td><td>تشغيل / إيقاف</td><td>غير محدد</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-footer">التذييل</h3>
+<table>
+  <thead><tr><th>اسم الخيار في المحرر</th><th>المعرّف</th><th>الخيارات</th><th>الافتراضي</th></tr></thead>
+  <tbody>
+    <tr><td>تذييل داكن</td><td><code>footer_is_dark</code></td><td>تشغيل / إيقاف</td><td>إيقاف</td></tr>
+    <tr><td>تخطيط تذييل الصفحة</td><td><code>footer_layout</code></td><td>أعمدة، في المنتصف</td><td>أعمدة</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-product">صفحة المنتج</h3>
+<table>
+  <thead><tr><th>اسم الخيار في المحرر</th><th>المعرّف</th><th>الخيارات</th><th>الافتراضي</th></tr></thead>
+  <tbody>
+    <tr><td>إظهار مسار التنقل في صفحة المنتج</td><td><code>product_show_breadcrumbs</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+    <tr><td>إظهار مسار التنقل في صفحة قائمة المنتجات</td><td><code>product_index_show_breadcrumbs</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+    <tr><td>تفعيل إشعار الإضافة للسلة المحسن</td><td><code>enable_add_product_toast</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+    <tr><td>إظهار زر «أعلمني عند التوفر» في بطاقة المنتج</td><td><code>notify_when_available_in_card</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+    <tr><td>تثبيت زر الإضافة والكمية أسفل شاشة الجوال</td><td><code>sticky_add_to_cart</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+    <tr><td>عرض خيارات المنتج في لوحة قابلة للطي</td><td><code>product_options_collapsible</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+    <tr><td>اظهار الوسوم</td><td><code>show_tags</code></td><td>تشغيل / إيقاف</td><td>تشغيل</td></tr>
+    <tr><td>طريقة عرض الصور في سليدر صور المنتج</td><td><code>slider_background_size</code></td><td>تغطية (Cover)، كاملة في المنتصف (Contain)</td><td>Contain</td></tr>
+    <tr><td>تكبير الصور في سليدر صور المنتج</td><td><code>imageZoom</code></td><td>تشغيل / إيقاف</td><td>إيقاف</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-smart">المكونات الذكية (صفحة المنتج)</h3>
+<table>
+  <thead><tr><th>اسم الخيار في المحرر</th><th>المعرّف</th><th>النوع</th><th>الافتراضي</th></tr></thead>
+  <tbody>
+    <tr><td>الاختيار الذكي بين المنتجات</td><td><code>naqra_select_items</code></td><td>مجموعة صفوف</td><td>فارغ</td></tr>
+    <tr><td>قواعد مساعد اختيار الترخيص</td><td><code>naqra_licence_rules</code></td><td>مجموعة صفوف</td><td>فارغ</td></tr>
+    <tr><td>توافق المنصات</td><td><code>naqra_compatibility</code></td><td>مجموعة صفوف</td><td>فارغ</td></tr>
+    <tr><td>مقارنة الإصدارات</td><td><code>naqra_editions</code></td><td>مجموعة صفوف</td><td>فارغ</td></tr>
+    <tr><td>دليل التسليم والتفعيل</td><td><code>naqra_delivery_guides</code></td><td>مجموعة صفوف</td><td>فارغ</td></tr>
+    <tr><td>عنوان لوحة الثقة (اختياري)</td><td><code>naqra_trust_title</code></td><td>نص</td><td>فارغ</td></tr>
+    <tr><td>لوحة الثقة</td><td><code>naqra_trust_items</code></td><td>مجموعة صفوف</td><td>فارغ</td></tr>
+  </tbody>
+</table>
+<p>تجد شرح كل مكوّن ذكي مع أمثلة في <a href="digital-products.html#smart-components">إعداد المنتجات الرقمية</a>.</p>
+
+<h2 id="platform-features">مزايا سلة التي يدعمها الثيم</h2>
+<p>إلى جانب إعداداته الخاصة، يدعم نقرة مزايا واجهة المتجر التالية من سلة:</p>
+<ul>
+  <li><strong>لون المتجر</strong> و<strong>الخطوط</strong> من محرر الثيم.</li>
+  <li><strong>القائمة الضخمة (Mega menu)</strong> و<strong>صور القوائم</strong> لقائمة التصنيفات.</li>
+  <li><strong>مسار التنقل</strong> في صفحات المنتجات والقوائم.</li>
+  <li><strong>فلاتر المنتجات</strong> في صفحات التصنيفات والقوائم.</li>
+  <li><strong>توحيد ارتفاع البطاقات</strong> في صفوف المنتجات.</li>
+</ul>
+
+<h2 id="languages">اللغات واتجاه الصفحة</h2>
+<p>يدعم نقرة العربية والإنجليزية، ويتبع اتجاه الصفحة لغة العميل: من اليمين لليسار للعربية، ومن اليسار لليمين للإنجليزية. النصوص التي تكتبها في الحقول متعددة اللغات (تبويبا العربية والإنجليزية في المحرر) تظهر باللغة المطابقة.</p>
+<div class="callout"><div><p>في المكونات الذكية، إن عبّأت حقلًا متعدد اللغات بلغة واحدة فقط، يُعرض النص نفسه في اللغتين بدل ترك الحقل فارغًا.</p></div></div>
+
+<h2 id="before-publishing">قبل نشر التغييرات</h2>
+<ul>
+  <li>احفظ في محرر الثيم وأعد تحميل المتجر في نافذة تصفح خاصة لترى ما يراه العميل.</li>
+  <li>راجع صفحة من كل نوع: الرئيسية، تصنيف، منتج، السلة، المدونة، وصفحة تعريفية.</li>
+  <li>بدّل لغة المتجر وكرّر المراجعة على الجوال. راجع <a href="mobile.html#testing">اختبار المتجر على الجوال</a>.</li>
+</ul>

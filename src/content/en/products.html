@@ -1,0 +1,74 @@
+<p class="lead">Product cards, category and listing pages, and the product page: what each setting controls and what shoppers see.</p>
+
+<h2 id="product-cards">Product cards</h2>
+<p>Product cards appear in homepage components, categories, search results and related products. Two settings shape them:</p>
+<table>
+  <thead><tr><th>Setting</th><th>Options</th><th>Effect</th></tr></thead>
+  <tbody>
+    <tr><td><code>product_card_layout</code></td><td>vertical (default), horizontal</td><td>Applies to cards in homepage components and is the starting view on listing pages. Shoppers can switch the listing view.</td></tr>
+    <tr><td><code>product_card_img_ratio</code></td><td>auto (default), square 1:1, landscape 4:3, portrait 3:4</td><td>Image frame on vertical cards. With “auto” the frame follows the image, and cards in the same row match the tallest image, so shorter images are cropped. Pick a fixed ratio if your images vary.</td></tr>
+    <tr><td><code>notify_when_available_in_card</code></td><td>on (default) / off</td><td>Shows a “Notify me when available” button on cards of out-of-stock products, when the product allows availability notifications in Salla.</td></tr>
+  </tbody>
+</table>
+
+<h3 id="badges">Badges and labels</h3>
+<p>Card badges come only from Salla product data:</p>
+<ul>
+  <li><strong>Product type:</strong> “Digital product”, “Digital code” or “Service”, from the type you set in Salla.</li>
+  <li><strong>Discount:</strong> a whole percentage (1% to 99%) shown only when the product has a real sale price lower than its regular price.</li>
+  <li><strong>Stock:</strong> “Out of stock” when the product is unavailable, replacing the buy button.</li>
+</ul>
+<div class="callout"><div><p>The theme does not invent labels such as “Best seller” or “Limited time”. If you want a label, use Salla's product data or a component title.</p></div></div>
+
+<h2 id="category-pages">Category and listing pages</h2>
+<p>Category pages, search results and other product lists share the same layout:</p>
+<ul>
+  <li>A category header with the category image, name, description and product count.</li>
+  <li>Links to subcategories when the category has them.</li>
+  <li>A toolbar with the number of products, a grid / list switch (the shopper's choice is remembered on that device) and sorting.</li>
+  <li>Salla's product filters: a side panel on desktop and a bottom sheet on phones.</li>
+  <li>Breadcrumbs, controlled by <code>product_index_show_breadcrumbs</code> (on by default).</li>
+</ul>
+<p><strong>Accurate counts:</strong> an unfiltered category shows its exact product count. Where Salla does not provide a total (for example a filtered list spread over several pages), NAQRA shows the count with a plus sign, such as “12+ products”, instead of guessing.</p>
+[[shot:category-desktop|A category page: header with image and count, the view switch, sorting and product cards with discount and stock labels.]]
+
+<h2 id="product-page">The product page</h2>
+<p>The product page shows, in reading order: breadcrumbs, the image gallery, the product type and availability, the name, price, quantity, purchase buttons, options, the description, tags and, when you configure them, the smart components.</p>
+[[shot:product-desktop|Product page: gallery, type badge, availability, price, quantity and the purchase buttons.]]
+
+<h3 id="product-page-settings">Product page settings</h3>
+<table>
+  <thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>product_show_breadcrumbs</code></td><td>on</td><td>Shows the Home › Category › Product path.</td></tr>
+    <tr><td><code>slider_background_size</code></td><td>contain</td><td>“contain” shows the whole image in the gallery; “cover” fills the frame and may crop.</td></tr>
+    <tr><td><code>imageZoom</code></td><td>off</td><td>Lets shoppers zoom gallery images to see details.</td></tr>
+    <tr><td><code>product_options_collapsible</code></td><td>on</td><td>Shows product options as a one-line summary the shopper opens when needed, on the product page and in the cart. Products with two options or fewer always show their options in full.</td></tr>
+    <tr><td><code>show_tags</code></td><td>on</td><td>Shows the product's tags.</td></tr>
+    <tr><td><code>sticky_add_to_cart</code></td><td>on</td><td>On phones, keeps quantity and the add-to-cart button fixed at the bottom of the screen.</td></tr>
+    <tr><td><code>enable_add_product_toast</code></td><td>on</td><td>Shows an improved confirmation after a product is added to the cart.</td></tr>
+  </tbody>
+</table>
+
+<h3 id="purchase-area">Purchase area</h3>
+<ul>
+  <li><strong>Quantity and Add to cart</strong> are always shown for products that can be bought.</li>
+  <li><strong>Buy now</strong> appears when Salla's quick-buy option is available for the store and product.</li>
+  <li><strong>Required options</strong>, such as a player ID or an account email, are marked. If the shopper tries to continue without them, the page says “Complete the required product options first.”</li>
+  <li><strong>Out of stock</strong> products show their status, and a notify button when the product allows it.</li>
+</ul>
+
+<h3 id="descriptions">Product descriptions and embeds</h3>
+<p>Descriptions are cleaned before display for safety. In <strong>product descriptions</strong>, recognised HTTPS embeds from YouTube, Vimeo and Google Maps are kept and displayed safely; other embedded frames are removed. Put other content as normal links.</p>
+
+<h3 id="smart-placement">Where the smart components appear</h3>
+<p>When configured, NAQRA's smart components appear on the product page in this order:</p>
+<ol>
+  <li><a href="digital-products.html#smart-select">Smart Select</a>: right after the purchase form.</li>
+  <li><a href="digital-products.html#license-advisor">License Advisor</a> and <a href="digital-products.html#trust-panel">Trust Panel</a>: after the product summary, full width.</li>
+  <li><a href="digital-products.html#platform-compatibility">Platform Compatibility</a>: before the description.</li>
+  <li><a href="digital-products.html#edition-comparison">Edition Comparison</a> and <a href="digital-products.html#delivery-guide">Delivery Guide</a>: after the product details.</li>
+</ol>
+
+<h2 id="stock-and-status">Stock and status</h2>
+<p>Availability comes from Salla. NAQRA shows the product as available, out of stock, out of stock with notification, or open for pre-order, according to the product's status in your dashboard.</p>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting — NAQRA theme documentation</title>
+<meta name="description" content="Symptoms, likely causes and fixes, grouped by area. Most issues come from a setting or from incomplete data rather than from the theme itself.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0B0D10">
+<link rel="icon" href="../assets/brand/naqra-mark.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="en" href="../en/troubleshooting.html">
+<link rel="alternate" hreflang="ar" href="../ar/troubleshooting.html">
+<script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('naqra-docs-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.setAttribute('data-theme',t)}catch(e){d.setAttribute('data-theme','light')}})();</script>
+<link rel="stylesheet" href="../assets/css/docs.css">
+<script defer src="../assets/js/search-en.js"></script>
+<script defer src="../assets/js/docs.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" data-menu-open aria-controls="sidebar" aria-expanded="false" aria-label="Open the section menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="../assets/brand/naqra-mark.svg" alt="" width="34" height="34"><span class="brand-name">NAQRA</span><span class="brand-sub">Docs</span></a>
+  <button class="search-trigger" type="button" data-search-open aria-label="Search the documentation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search the docs</span><kbd>/</kbd></button>
+  <div class="top-actions">
+    <a class="lang-switch" data-lang-switch href="../ar/troubleshooting.html" hreflang="ar" lang="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lang-long">العربية</span><span class="lang-short">ع</span></a>
+    <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Toggle light and dark mode" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+  </div>
+</header>
+<div class="layout">
+  <nav id="sidebar" class="sidebar" aria-label="Documentation sections">
+    <div class="sidebar-head"><span class="brand"><img src="../assets/brand/naqra-mark.svg" alt="" width="30" height="30"><span class="brand-name">NAQRA</span></span>
+      <button class="icon-btn" type="button" data-menu-close aria-label="Close the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <p class="sidebar-title">Sections</p>
+    <ol class="nav-list">
+<li><a href="index.html"><span class="nav-num">01</span><span>Introduction</span></a></li>
+<li><a href="getting-started.html"><span class="nav-num">02</span><span>Getting started</span></a></li>
+<li><a href="installation.html"><span class="nav-num">03</span><span>Installation and configuration</span></a></li>
+<li><a href="identity.html"><span class="nav-num">04</span><span>Store identity, colours and logos</span></a></li>
+<li><a href="header.html"><span class="nav-num">05</span><span>Header and navigation</span></a></li>
+<li><a href="homepage.html"><span class="nav-num">06</span><span>Homepage configuration</span></a></li>
+<li><a href="products.html"><span class="nav-num">07</span><span>Product and category pages</span></a></li>
+<li><a href="digital-products.html"><span class="nav-num">08</span><span>Digital-product configuration</span></a></li>
+<li><a href="cart.html"><span class="nav-num">09</span><span>Cart and purchasing</span></a></li>
+<li><a href="footer.html"><span class="nav-num">10</span><span>Footer, payment methods and trust badges</span></a></li>
+<li><a href="blog.html"><span class="nav-num">11</span><span>Blog</span></a></li>
+<li><a href="mobile.html"><span class="nav-num">12</span><span>Mobile experience</span></a></li>
+<li><a href="faq.html"><span class="nav-num">13</span><span>FAQ</span></a></li>
+<li><a href="troubleshooting.html" aria-current="page"><span class="nav-num">14</span><span>Troubleshooting</span></a></li>
+<li><a href="support.html"><span class="nav-num">15</span><span>Support</span></a></li>
+    </ol>
+    <p class="sidebar-note"><strong>About this guide:</strong> it documents the NAQRA release candidate. Screenshots tagged “Pre-release capture” will be refreshed at final release.</p>
+  </nav>
+  <div class="scrim" hidden></div>
+  <main id="content" class="main" tabindex="-1">
+    <article class="doc">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Docs</a><span aria-hidden="true">/</span><span>Troubleshooting</span></nav>
+      <header class="doc-head"><p class="eyebrow">Section 14</p><h1>Troubleshooting</h1><p class="lead">Symptoms, likely causes and fixes, grouped by area. Most issues come from a setting or from incomplete data rather than from the theme itself.</p></header>
+      <details class="toc-inline"><summary>On this page</summary><ul><li class="l2"><a href="#first-steps">First steps</a></li>
+<li class="l2"><a href="#header-issues">Header and logo</a></li>
+<li class="l2"><a href="#home-issues">Homepage</a></li>
+<li class="l2"><a href="#product-issues">Product cards and product page</a></li>
+<li class="l2"><a href="#smart-issues">Smart components</a></li>
+<li class="l2"><a href="#cart-issues">Cart</a></li>
+<li class="l2"><a href="#still-stuck">Still stuck?</a></li></ul></details>
+
+
+<h2 id="first-steps">First steps<a class="anchor" href="#first-steps" aria-label="Direct link to this part">#</a></h2>
+<ol>
+  <li>Save in the theme editor, then reload the storefront in a private window.</li>
+  <li>Check the page in both languages; a field filled in one language only may look different.</li>
+  <li>Compare the setting with its default in the <a href="installation.html#settings-reference">settings reference</a>.</li>
+</ol>
+
+<h2 id="header-issues">Header and logo<a class="anchor" href="#header-issues" aria-label="Direct link to this part">#</a></h2>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
+  <thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+  <tbody>
+    <tr><td>White logo invisible on a light bar</td><td><code>logo_light_surface_mode</code> is transparent.</td><td>Choose <strong>dark-plate</strong>.</td></tr>
+    <tr><td>Dark logo invisible on the dark bar or footer</td><td><code>logo_dark_surface_mode</code> is transparent.</td><td>Choose <strong>surface</strong>.</td></tr>
+    <tr><td>Main menu wraps onto two lines</td><td><code>enable_more_menu</code> is off, or labels are long.</td><td>Turn it on, or shorten labels.</td></tr>
+    <tr><td>Store information under the logo does not show</td><td>It works with the <strong>lite</strong> header only, or it is limited to the homepage.</td><td>Use the lite header and check <code>header_store_info_home_only</code>.</td></tr>
+    <tr><td>Header does not stay on top while scrolling</td><td><code>header_is_sticky</code> is off.</td><td>Turn it on (not recommended with very long dropdowns).</td></tr>
+    <tr><td>Important links missing from the top bar</td><td><code>important_links</code> is off, or the footer menu is empty.</td><td>Turn it on and add links to the footer menu in Salla.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="home-issues">Homepage<a class="anchor" href="#home-issues" aria-label="Direct link to this part">#</a></h2>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
+  <thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+  <tbody>
+    <tr><td>Hero image cropped or text hard to read</td><td>Image far from the recommended size, or a busy image.</td><td>Use 900 × 600 px (Enhanced Animated Images) or 1200 × 800 px (Animated Images with Text) and keep the dark overlay.</td></tr>
+    <tr><td>Banner text inside the image is cut off</td><td>Banners with embedded text in a slider made for overlaid text.</td><td>Use Salla's “Animated images” section with <code>photos_slider_fit</code> set to contain.</td></tr>
+    <tr><td>Square image tiles lose their edges</td><td>Tiles are cropped at the edges by design.</td><td>Keep the subject centred, with margins, at 640 × 427 px.</td></tr>
+    <tr><td>A product tab is empty</td><td>The category or tag has no products, or no products were chosen.</td><td>Pick a category or tag that has products.</td></tr>
+    <tr><td>“View all” missing in Animated products with a background</td><td><code>display_all_url</code> is empty.</td><td>Choose a link.</td></tr>
+    <tr><td>“View all” missing in Brands</td><td><code>is_more_button_enabled</code> is off, or the component has no title.</td><td>Turn it on and keep a title.</td></tr>
+    <tr><td>Testimonials not shown</td><td>No reviews have been added (NAQRA ships none).</td><td>Add genuine reviews; the editor asks for a 68 × 68 px photo for each.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="product-issues">Product cards and product page<a class="anchor" href="#product-issues" aria-label="Direct link to this part">#</a></h2>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
+  <thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+  <tbody>
+    <tr><td>Card images cropped unevenly</td><td><code>product_card_img_ratio</code> is auto and images have different shapes.</td><td>Choose square, landscape or portrait.</td></tr>
+    <tr><td>No “Notify me” button on out-of-stock cards</td><td>Setting off, or the product does not allow notifications in Salla.</td><td>Turn on <code>notify_when_available_in_card</code> and set the product to notify when available.</td></tr>
+    <tr><td>Wrong badge on a product</td><td>The product type in Salla is wrong.</td><td>Change the product type in Salla.</td></tr>
+    <tr><td>No discount percentage</td><td>The product has no sale price lower than its regular price.</td><td>Set a real sale price in Salla.</td></tr>
+    <tr><td>Breadcrumbs missing</td><td>Breadcrumb settings are off.</td><td>Turn on <code>product_show_breadcrumbs</code> / <code>product_index_show_breadcrumbs</code>.</td></tr>
+    <tr><td>Embedded video missing from a page</td><td>Embeds are kept only in product descriptions, and only from YouTube, Vimeo and Google Maps over HTTPS.</td><td>Use a normal link elsewhere.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="smart-issues">Smart components<a class="anchor" href="#smart-issues" aria-label="Direct link to this part">#</a></h2>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
+  <thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+  <tbody>
+    <tr><td>Smart Select not shown</td><td>Fewer than two products in the group, or no dimension with two different values.</td><td>Add another product to the same group with a differing value.</td></tr>
+    <tr><td>A product missing from Smart Select</td><td>The product appears in two rows with different values.</td><td>Keep one row per product.</td></tr>
+    <tr><td>License Advisor not shown</td><td>Fewer than two valid products in the group.</td><td>Add rules for at least two products; check that min devices ≤ max devices.</td></tr>
+    <tr><td>License Advisor recommends the wrong product</td><td>Rule order: the first match wins.</td><td>Move specific rules above general ones.</td></tr>
+    <tr><td>Compatibility shows a conflict</td><td>The same product and platform are both compatible and incompatible.</td><td>Delete or correct one statement.</td></tr>
+    <tr><td>Compatibility says “No compatibility information”</td><td>No statement for this product and platform.</td><td>Add a statement, or leave it so shoppers contact you.</td></tr>
+    <tr><td>Edition table shows “Unconfirmed”</td><td>A feature is listed twice with different values in one edition.</td><td>Keep one line per feature.</td></tr>
+    <tr><td>Edition table shows “Not specified”</td><td>The edition does not list that feature.</td><td>Add the feature line to that edition.</td></tr>
+    <tr><td>Delivery details “not confirmed”</td><td>Two different guides cover the same product.</td><td>Keep one guide per product.</td></tr>
+    <tr><td>Trust item not shown</td><td>No title, or its product list has no valid product.</td><td>Add a title; leave products empty for all products.</td></tr>
+    <tr><td>Link missing from a guide or trust item</td><td>The link does not start with <code>https://</code>, <code>http://</code> or <code>/</code>.</td><td>Use a full address or a store path.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="cart-issues">Cart<a class="anchor" href="#cart-issues" aria-label="Direct link to this part">#</a></h2>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
+  <thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+  <tbody>
+    <tr><td>“Complete the required product options first.”</td><td>A required option is empty.</td><td>The shopper fills it in; check that the option really must be required.</td></tr>
+    <tr><td>No coupon field</td><td>Coupons are not enabled for the store.</td><td>Enable coupons in Salla.</td></tr>
+    <tr><td>“The cart service isn't available right now.”</td><td>Temporary connection problem with Salla.</td><td>Ask the shopper to refresh; contact Salla if it persists.</td></tr>
+  </tbody>
+</table></div>
+
+<h2 id="still-stuck">Still stuck?<a class="anchor" href="#still-stuck" aria-label="Direct link to this part">#</a></h2>
+<p>Collect the details listed in <a href="support.html#before-contacting">Before contacting support</a> and get in touch.</p>
+
+      <nav class="pager" aria-label="Previous / Next"><a class="prev" href="faq.html" rel="prev"><small>Previous</small><span>FAQ</span></a><a class="next" href="support.html" rel="next"><small>Next</small><span>Support</span></a></nav>
+    </article>
+    <footer class="site-foot">
+      <span>NAQRA theme documentation for Salla stores</span>
+      <span><a href="support.html">Official support</a> · <a href="https://actechsit.com/#support" rel="noopener">actechsit.com</a></span>
+    </footer>
+  </main>
+  <aside class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <ul><li class="l2"><a href="#first-steps">First steps</a></li>
+<li class="l2"><a href="#header-issues">Header and logo</a></li>
+<li class="l2"><a href="#home-issues">Homepage</a></li>
+<li class="l2"><a href="#product-issues">Product cards and product page</a></li>
+<li class="l2"><a href="#smart-issues">Smart components</a></li>
+<li class="l2"><a href="#cart-issues">Cart</a></li>
+<li class="l2"><a href="#still-stuck">Still stuck?</a></li></ul>
+  </aside>
+</div>
+<dialog id="site-search" class="search-dialog" aria-label="Search the documentation">
+  <div class="search-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input type="search" placeholder="Search a setting, component or problem…" aria-label="Search the documentation" aria-controls="site-search-results" autocomplete="off" spellcheck="false">
+    <button class="search-close" type="button" data-search-close>Close</button>
+  </div>
+  <p class="search-status" role="status" aria-live="polite"></p>
+  <ul id="site-search-results" class="search-results" role="listbox" aria-label="Search the documentation"></ul>
+  <div class="search-foot"><span><kbd>↑</kbd> <kbd>↓</kbd> to move</span> <span><kbd>Enter</kbd> to open</span> <span><kbd>Esc</kbd> to close</span></div>
+</dialog>
+</body>
+</html>

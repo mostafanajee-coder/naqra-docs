@@ -1,0 +1,124 @@
+<p class="lead">How to activate NAQRA, how the theme editor is organised, and a reference of every store-wide setting the theme declares.</p>
+
+<h2 id="activate">Activate the theme</h2>
+<ol>
+  <li>Sign in to your Salla dashboard.</li>
+  <li>Open the store design section where Salla lists your themes.</li>
+  <li>Find <strong>NAQRA (نقرة)</strong> and install or activate it.</li>
+  <li>Choose <strong>Customise</strong> to open the theme editor.</li>
+</ol>
+<div class="callout"><div><p>Salla names its dashboard menus and may update them. If a label differs from this guide, look for the theme or store design area of your dashboard. Billing, theme purchase and publishing are handled by Salla.</p></div></div>
+<div class="callout tip"><div><p>Before switching an active store to a new theme, use Salla's preview to check the homepage, a category, a product and the cart.</p></div></div>
+
+<h2 id="theme-editor">Working in the theme editor</h2>
+<p>NAQRA's options are in three places:</p>
+<table>
+  <thead><tr><th>Area</th><th>What you set there</th><th>Covered in</th></tr></thead>
+  <tbody>
+    <tr><td>Theme settings</td><td>Store-wide options: product cards, header, homepage display, footer, product page and the six smart components.</td><td><a href="#settings-reference">Settings reference</a> below</td></tr>
+    <tr><td>Homepage</td><td>The components on the home page: add, remove, reorder and fill them.</td><td><a href="homepage.html">Homepage configuration</a></td></tr>
+    <tr><td>Colours and fonts</td><td>Your brand colour and the store font, which NAQRA reads from Salla.</td><td><a href="identity.html">Store identity</a></td></tr>
+  </tbody>
+</table>
+<p>Labels in the theme editor are shown in Arabic. This guide lists each label next to its setting ID so you can match them.</p>
+
+<h2 id="settings-reference">Settings reference</h2>
+<p>All store-wide settings declared by NAQRA, grouped as they appear in the editor. Defaults are what a store gets if it never changed the option.</p>
+
+<h3 id="settings-cards">Product cards</h3>
+<table>
+  <thead><tr><th>Setting</th><th>Editor label</th><th>Options</th><th>Default</th></tr></thead>
+  <tbody>
+    <tr><td><code>product_card_layout</code></td><td lang="ar">شكل بطاقة المنتج</td><td>vertical, horizontal</td><td>vertical</td></tr>
+    <tr><td><code>product_card_img_ratio</code></td><td lang="ar">شكل صورة بطاقة المنتج</td><td>auto, square (1:1), landscape (4:3), portrait (3:4)</td><td>auto</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-header">Header</h3>
+<table>
+  <thead><tr><th>Setting</th><th>Editor label</th><th>Options</th><th>Default</th></tr></thead>
+  <tbody>
+    <tr><td><code>header_layout</code></td><td lang="ar">تخطيط رأس الصفحة</td><td>default (full), lite</td><td>default</td></tr>
+    <tr><td><code>enable_more_menu</code></td><td lang="ar">عرض القائمة الرئيسية في سطر واحد مع قائمة «المزيد»</td><td>on / off</td><td>on</td></tr>
+    <tr><td><code>header_show_store_info</code></td><td lang="ar">عرض معلومات المتجر أسفل الشريط الرئيسي</td><td>on / off (lite header only)</td><td>off</td></tr>
+    <tr><td><code>header_store_info_home_only</code></td><td lang="ar">عرض معلومات المتجر في الصفحة الرئيسية فقط</td><td>on / off</td><td>on</td></tr>
+    <tr><td><code>header_is_sticky</code></td><td lang="ar">تثبت القائمة الرئيسية أعلى الصفحة عند التمرير لأسفل</td><td>on / off</td><td>off</td></tr>
+    <tr><td><code>topnav_is_dark</code></td><td lang="ar">شريط علوي داكن</td><td>on / off</td><td>off</td></tr>
+    <tr><td><code>logo_light_surface_mode</code></td><td lang="ar">خلفية الشعار على الشريط والتذييل الفاتح</td><td>transparent, dark-plate</td><td>transparent</td></tr>
+    <tr><td><code>logo_dark_surface_mode</code></td><td lang="ar">خلفية الشعار على الشريط والتذييل الداكن</td><td>surface, transparent</td><td>surface</td></tr>
+    <tr><td><code>important_links</code></td><td lang="ar">عرض روابط الصفحات الهامة في الشريط العلوي</td><td>on / off</td><td>on</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-home">Homepage display</h3>
+<table>
+  <thead><tr><th>Setting</th><th>Editor label</th><th>Options</th><th>Default</th></tr></thead>
+  <tbody>
+    <tr><td><code>squar_photo_bg_image_size</code></td><td lang="ar">طريقة عرض الصور في قسم قائمة عناصر</td><td>cover, contain</td><td>contain</td></tr>
+    <tr><td><code>photos_slider_ratio</code></td><td lang="ar">شكل بنرات الصور المتحركة</td><td>16x9, 4x3, 1x1, 3x1</td><td>16x9</td></tr>
+    <tr><td><code>photos_slider_fit</code></td><td lang="ar">عرض بنرات الصور المتحركة</td><td>contain, cover</td><td>contain</td></tr>
+    <tr><td><code>vertical_fixed_products</code></td><td lang="ar">وضع عمودي للمنتجات في مربع المنتجات الثابتة في الصفحة الرئيسية</td><td>on / off</td><td>off</td></tr>
+    <tr><td><code>is_more_button_enabled</code></td><td lang="ar">عرض (زر الكل) في الصفحة الرئيسية</td><td>on / off</td><td>not set</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-footer">Footer</h3>
+<table>
+  <thead><tr><th>Setting</th><th>Editor label</th><th>Options</th><th>Default</th></tr></thead>
+  <tbody>
+    <tr><td><code>footer_is_dark</code></td><td lang="ar">تذييل داكن</td><td>on / off</td><td>off</td></tr>
+    <tr><td><code>footer_layout</code></td><td lang="ar">تخطيط تذييل الصفحة</td><td>columns, centered</td><td>columns</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-product">Product page</h3>
+<table>
+  <thead><tr><th>Setting</th><th>Editor label</th><th>Options</th><th>Default</th></tr></thead>
+  <tbody>
+    <tr><td><code>product_show_breadcrumbs</code></td><td lang="ar">إظهار مسار التنقل في صفحة المنتج</td><td>on / off</td><td>on</td></tr>
+    <tr><td><code>product_index_show_breadcrumbs</code></td><td lang="ar">إظهار مسار التنقل في صفحة قائمة المنتجات</td><td>on / off</td><td>on</td></tr>
+    <tr><td><code>enable_add_product_toast</code></td><td lang="ar">تفعيل إشعار الإضافة للسلة المحسن</td><td>on / off</td><td>on</td></tr>
+    <tr><td><code>notify_when_available_in_card</code></td><td lang="ar">إظهار زر "أعلمني عند التوفر" في بطاقة المنتج</td><td>on / off</td><td>on</td></tr>
+    <tr><td><code>sticky_add_to_cart</code></td><td lang="ar">تثبيت زر الإضافة والكمية أسفل شاشة الجوال</td><td>on / off</td><td>on</td></tr>
+    <tr><td><code>product_options_collapsible</code></td><td lang="ar">عرض خيارات المنتج في لوحة قابلة للطي</td><td>on / off</td><td>on</td></tr>
+    <tr><td><code>show_tags</code></td><td lang="ar">اظهار الوسوم</td><td>on / off</td><td>on</td></tr>
+    <tr><td><code>slider_background_size</code></td><td lang="ar">طريقة عرض الصور في سليدر صور المنتج</td><td>cover, contain</td><td>contain</td></tr>
+    <tr><td><code>imageZoom</code></td><td lang="ar">تكبير الصور في سليدر صور المنتج</td><td>on / off</td><td>off</td></tr>
+  </tbody>
+</table>
+
+<h3 id="settings-smart">Smart components (product page)</h3>
+<table>
+  <thead><tr><th>Setting</th><th>Editor label</th><th>Type</th><th>Default</th></tr></thead>
+  <tbody>
+    <tr><td><code>naqra_select_items</code></td><td lang="ar">الاختيار الذكي بين المنتجات</td><td>collection</td><td>empty</td></tr>
+    <tr><td><code>naqra_licence_rules</code></td><td lang="ar">قواعد مساعد اختيار الترخيص</td><td>collection</td><td>empty</td></tr>
+    <tr><td><code>naqra_compatibility</code></td><td lang="ar">توافق المنصات</td><td>collection</td><td>empty</td></tr>
+    <tr><td><code>naqra_editions</code></td><td lang="ar">مقارنة الإصدارات</td><td>collection</td><td>empty</td></tr>
+    <tr><td><code>naqra_delivery_guides</code></td><td lang="ar">دليل التسليم والتفعيل</td><td>collection</td><td>empty</td></tr>
+    <tr><td><code>naqra_trust_title</code></td><td lang="ar">عنوان لوحة الثقة (اختياري)</td><td>text</td><td>empty</td></tr>
+    <tr><td><code>naqra_trust_items</code></td><td lang="ar">لوحة الثقة</td><td>collection</td><td>empty</td></tr>
+  </tbody>
+</table>
+<p>Each smart component is explained with examples in <a href="digital-products.html#smart-components">Digital-product configuration</a>.</p>
+
+<h2 id="platform-features">Salla features the theme supports</h2>
+<p>Besides its own settings, NAQRA declares support for these Salla storefront features:</p>
+<ul>
+  <li><strong>Store colour</strong> and <strong>fonts</strong> chosen in the theme editor.</li>
+  <li><strong>Mega menu</strong> and <strong>menu images</strong> for the categories menu.</li>
+  <li><strong>Breadcrumbs</strong> on product and listing pages.</li>
+  <li><strong>Product filters</strong> on category and listing pages.</li>
+  <li><strong>Equal card heights</strong> in product rows.</li>
+</ul>
+
+<h2 id="languages">Languages and direction</h2>
+<p>NAQRA supports Arabic and English. The page direction follows the shopper's language: right-to-left for Arabic and left-to-right for English. Text you enter in multilingual fields (Arabic and English tabs in the editor) is shown in the matching language.</p>
+<div class="callout"><div><p>In NAQRA's smart components, if you fill a multilingual field in one language only, that text is shown in both languages rather than leaving the field blank.</p></div></div>
+
+<h2 id="before-publishing">Before you publish changes</h2>
+<ul>
+  <li>Save in the theme editor and reload the storefront in a private window to see what shoppers see.</li>
+  <li>Check one page of each type: home, category, product, cart, blog and an informational page.</li>
+  <li>Switch the store language and repeat on a phone. See <a href="mobile.html#testing">Testing on a phone</a>.</li>
+</ul>
