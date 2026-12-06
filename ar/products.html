@@ -48,7 +48,7 @@
 <li><a href="troubleshooting.html"><span class="nav-num">14</span><span>حل المشكلات</span></a></li>
 <li><a href="support.html"><span class="nav-num">15</span><span>الدعم</span></a></li>
     </ol>
-    <p class="sidebar-note"><strong>عن هذا الدليل:</strong> يوثّق نسخة المرشّح للإصدار من نقرة. اللقطات الموسومة «لقطة ما قبل الإصدار» ستُحدَّث عند الإصدار النهائي.</p>
+    <p class="sidebar-note"><strong>عن هذا الدليل:</strong> يوثّق الإصدار المعتمد من نقرة. وحيث لا تتوفر لقطة حقيقية لمكوّن، يوضّح الدليل السبب بدل عرض مثال مُختلَق.</p>
   </nav>
   <div class="scrim" hidden></div>
   <main id="content" class="main" tabindex="-1">
@@ -96,11 +96,11 @@
   <li>مسار التنقل، ويتحكم فيه <code>product_index_show_breadcrumbs</code> (مفعّل افتراضيًا).</li>
 </ul>
 <p><strong>أعداد دقيقة:</strong> التصنيف بلا فلاتر يعرض عدد منتجاته الدقيق. وحيث لا توفّر سلة إجماليًا (كقائمة مفلترة موزّعة على عدة صفحات)، يعرض نقرة العدد مع علامة زائد مثل «12+ منتج» بدل التخمين.</p>
-<figure class="shot" data-sync="pending-final-release"><a href="../assets/screenshots/category-desktop-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/category-desktop-ar.webp" width="1280" height="729" loading="lazy" decoding="async" alt="صفحة تصنيف: الرأس بالصورة والعدد، ومبدّل العرض، والترتيب، وبطاقات بشارات الخصم والتوفر."></a><figcaption><span>صفحة تصنيف: الرأس بالصورة والعدد، ومبدّل العرض، والترتيب، وبطاقات بشارات الخصم والتوفر.</span><span class="sync-tag" title="التُقطت من نسخة المرشّح للإصدار، وستُحدَّث عند الإصدار النهائي">لقطة ما قبل الإصدار</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/category-desktop-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/category-desktop-ar.webp" width="1280" height="729" loading="lazy" decoding="async" alt="صفحة تصنيف: الرأس بالصورة والعدد، ومبدّل العرض، والترتيب، وبطاقات بشارات الخصم والتوفر."></a><figcaption><span>صفحة تصنيف: الرأس بالصورة والعدد، ومبدّل العرض، والترتيب، وبطاقات بشارات الخصم والتوفر.</span></figcaption></figure>
 
 <h2 id="product-page">صفحة المنتج<a class="anchor" href="#product-page" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
 <p>تعرض صفحة المنتج بترتيب القراءة: مسار التنقل، ومعرض الصور، ونوع المنتج وحالة توفره، والاسم، والسعر، والكمية، وأزرار الشراء، والخيارات، والوصف، والوسوم، ثم المكونات الذكية عند ضبطها.</p>
-<figure class="shot" data-sync="pending-final-release"><a href="../assets/screenshots/product-desktop-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/product-desktop-ar.webp" width="1280" height="729" loading="lazy" decoding="async" alt="صفحة المنتج: المعرض وشارة النوع والتوفر والسعر والكمية وأزرار الشراء."></a><figcaption><span>صفحة المنتج: المعرض وشارة النوع والتوفر والسعر والكمية وأزرار الشراء.</span><span class="sync-tag" title="التُقطت من نسخة المرشّح للإصدار، وستُحدَّث عند الإصدار النهائي">لقطة ما قبل الإصدار</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/product-desktop-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/product-desktop-ar.webp" width="1280" height="729" loading="lazy" decoding="async" alt="صفحة المنتج: المعرض وشارة النوع والتوفر والسعر والكمية وأزرار الشراء."></a><figcaption><span>صفحة المنتج: المعرض وشارة النوع والتوفر والسعر والكمية وأزرار الشراء.</span></figcaption></figure>
 
 <h3 id="product-page-settings">إعدادات صفحة المنتج<a class="anchor" href="#product-page-settings" aria-label="رابط مباشر لهذا الجزء">#</a></h3>
 <div class="table-wrap" role="region" tabindex="0" aria-label="جدول"><table>
@@ -118,7 +118,8 @@
 
 <h3 id="purchase-area">منطقة الشراء<a class="anchor" href="#purchase-area" aria-label="رابط مباشر لهذا الجزء">#</a></h3>
 <ul>
-  <li><strong>الكمية وزر «أضف إلى السلة»</strong> يظهران دائمًا للمنتجات القابلة للشراء.</li>
+  <li><strong>الكمية:</strong> أداة زيادة ونقصان تبدأ من 1 وتتوقف عند الحد الأقصى للكمية المحدد للمنتج في سلة. منتجات الحجوزات والمنتجات ذات الكمية المخفية لا تعرض هذه الأداة وتُطلب قطعةً واحدة في كل مرة. وإن غيّر العميل الكمية قبل إكمال الخيارات الإلزامية، تشير الصفحة إلى الخيارات الناقصة.</li>
+  <li><strong>زر «أضف إلى السلة»</strong> يظهر لكل منتج قابل للشراء.</li>
   <li><strong>زر «اشترِ الآن»</strong> يظهر عندما يكون خيار الشراء السريع من سلة متاحًا للمتجر والمنتج.</li>
   <li><strong>الخيارات الإلزامية</strong> مثل معرّف اللاعب أو بريد الحساب تُميَّز بوضوح، وإن حاول العميل المتابعة بدونها تظهر رسالة «أكمل الخيارات المطلوبة للمنتج أولًا.»</li>
   <li><strong>المنتجات النافدة</strong> تعرض حالتها، مع زر الإشعار عندما يسمح به المنتج.</li>
@@ -133,7 +134,7 @@
   <li><a href="digital-products.html#smart-select">الاختيار الذكي</a>: بعد نموذج الشراء مباشرة.</li>
   <li><a href="digital-products.html#license-advisor">مساعد اختيار الترخيص</a> و<a href="digital-products.html#trust-panel">لوحة الثقة</a>: بعد ملخص المنتج بعرض كامل.</li>
   <li><a href="digital-products.html#platform-compatibility">توافق المنصات</a>: قبل الوصف.</li>
-  <li><a href="digital-products.html#edition-comparison">مقارنة الإصدارات</a> و<a href="digital-products.html#delivery-guide">دليل التسليم</a>: بعد تفاصيل المنتج.</li>
+  <li><a href="digital-products.html#edition-comparison">مقارنة الإصدارات</a> و<a href="digital-products.html#delivery-guide">دليل التسليم</a>: بعد تفاصيل المنتج، وعلى الحاسب (بعرض 1024&nbsp;بكسل فأكثر) يظهران جنبًا إلى جنب عندما يكون للمنتج كلاهما.</li>
 </ol>
 
 <h2 id="stock-and-status">التوفر والحالة<a class="anchor" href="#stock-and-status" aria-label="رابط مباشر لهذا الجزء">#</a></h2>

@@ -48,7 +48,7 @@
 <li><a href="troubleshooting.html"><span class="nav-num">14</span><span>Troubleshooting</span></a></li>
 <li><a href="support.html"><span class="nav-num">15</span><span>Support</span></a></li>
     </ol>
-    <p class="sidebar-note"><strong>About this guide:</strong> it documents the NAQRA release candidate. Screenshots tagged “Pre-release capture” will be refreshed at final release.</p>
+    <p class="sidebar-note"><strong>About this guide:</strong> it documents the approved NAQRA release. Where no genuine screenshot of a component exists, the guide says why instead of showing an invented example.</p>
   </nav>
   <div class="scrim" hidden></div>
   <main id="content" class="main" tabindex="-1">
@@ -96,11 +96,11 @@
   <li>Breadcrumbs, controlled by <code>product_index_show_breadcrumbs</code> (on by default).</li>
 </ul>
 <p><strong>Accurate counts:</strong> an unfiltered category shows its exact product count. Where Salla does not provide a total (for example a filtered list spread over several pages), NAQRA shows the count with a plus sign, such as “12+ products”, instead of guessing.</p>
-<figure class="shot" data-sync="pending-final-release"><a href="../assets/screenshots/category-desktop-en.webp" title="Open the full-size image"><img src="../assets/screenshots/category-desktop-en.webp" width="1280" height="729" loading="lazy" decoding="async" alt="A category page: header with image and count, the view switch, sorting and product cards with discount and stock labels."></a><figcaption><span>A category page: header with image and count, the view switch, sorting and product cards with discount and stock labels.</span><span class="sync-tag" title="Captured from the release candidate; it will be refreshed at final release">Pre-release capture</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/category-desktop-en.webp" title="Open the full-size image"><img src="../assets/screenshots/category-desktop-en.webp" width="1280" height="729" loading="lazy" decoding="async" alt="A category page: header with image and count, the view switch, sorting and product cards with discount and stock labels."></a><figcaption><span>A category page: header with image and count, the view switch, sorting and product cards with discount and stock labels.</span></figcaption></figure>
 
 <h2 id="product-page">The product page<a class="anchor" href="#product-page" aria-label="Direct link to this part">#</a></h2>
 <p>The product page shows, in reading order: breadcrumbs, the image gallery, the product type and availability, the name, price, quantity, purchase buttons, options, the description, tags and, when you configure them, the smart components.</p>
-<figure class="shot" data-sync="pending-final-release"><a href="../assets/screenshots/product-desktop-en.webp" title="Open the full-size image"><img src="../assets/screenshots/product-desktop-en.webp" width="1280" height="729" loading="lazy" decoding="async" alt="Product page: gallery, type badge, availability, price, quantity and the purchase buttons."></a><figcaption><span>Product page: gallery, type badge, availability, price, quantity and the purchase buttons.</span><span class="sync-tag" title="Captured from the release candidate; it will be refreshed at final release">Pre-release capture</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/product-desktop-en.webp" title="Open the full-size image"><img src="../assets/screenshots/product-desktop-en.webp" width="1280" height="729" loading="lazy" decoding="async" alt="Product page: gallery, type badge, availability, price, quantity and the purchase buttons."></a><figcaption><span>Product page: gallery, type badge, availability, price, quantity and the purchase buttons.</span></figcaption></figure>
 
 <h3 id="product-page-settings">Product page settings<a class="anchor" href="#product-page-settings" aria-label="Direct link to this part">#</a></h3>
 <div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
@@ -118,7 +118,8 @@
 
 <h3 id="purchase-area">Purchase area<a class="anchor" href="#purchase-area" aria-label="Direct link to this part">#</a></h3>
 <ul>
-  <li><strong>Quantity and Add to cart</strong> are always shown for products that can be bought.</li>
+  <li><strong>Quantity:</strong> a minus and plus control that starts at 1 and stops at the maximum quantity set for the product in Salla. Booking products and products with a hidden quantity have no control and are ordered one at a time. If the shopper changes the quantity before completing required options, the page points to the missing options.</li>
+  <li><strong>Add to cart</strong> is shown for every product that can be bought.</li>
   <li><strong>Buy now</strong> appears when Salla's quick-buy option is available for the store and product.</li>
   <li><strong>Required options</strong>, such as a player ID or an account email, are marked. If the shopper tries to continue without them, the page says “Complete the required product options first.”</li>
   <li><strong>Out of stock</strong> products show their status, and a notify button when the product allows it.</li>
@@ -133,7 +134,7 @@
   <li><a href="digital-products.html#smart-select">Smart Select</a>: right after the purchase form.</li>
   <li><a href="digital-products.html#license-advisor">License Advisor</a> and <a href="digital-products.html#trust-panel">Trust Panel</a>: after the product summary, full width.</li>
   <li><a href="digital-products.html#platform-compatibility">Platform Compatibility</a>: before the description.</li>
-  <li><a href="digital-products.html#edition-comparison">Edition Comparison</a> and <a href="digital-products.html#delivery-guide">Delivery Guide</a>: after the product details.</li>
+  <li><a href="digital-products.html#edition-comparison">Edition Comparison</a> and <a href="digital-products.html#delivery-guide">Delivery Guide</a>: after the product details. On desktop (1024&nbsp;px and wider) they sit side by side when a product has both.</li>
 </ol>
 
 <h2 id="stock-and-status">Stock and status<a class="anchor" href="#stock-and-status" aria-label="Direct link to this part">#</a></h2>

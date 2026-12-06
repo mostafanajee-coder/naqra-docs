@@ -48,7 +48,7 @@
 <li><a href="troubleshooting.html"><span class="nav-num">14</span><span>Troubleshooting</span></a></li>
 <li><a href="support.html"><span class="nav-num">15</span><span>Support</span></a></li>
     </ol>
-    <p class="sidebar-note"><strong>About this guide:</strong> it documents the NAQRA release candidate. Screenshots tagged “Pre-release capture” will be refreshed at final release.</p>
+    <p class="sidebar-note"><strong>About this guide:</strong> it documents the approved NAQRA release. Where no genuine screenshot of a component exists, the guide says why instead of showing an invented example.</p>
   </nav>
   <div class="scrim" hidden></div>
   <main id="content" class="main" tabindex="-1">
@@ -65,25 +65,28 @@
 <div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
   <thead><tr><th>Page</th><th>What it shows</th></tr></thead>
   <tbody>
-    <tr><td>Blog</td><td>The list of published articles.</td></tr>
-    <tr><td>Article</td><td>A single article with its image and content.</td></tr>
+    <tr><td>Blog</td><td>The published articles as cards with image, date, author, title, excerpt and tags. Titles show up to two lines and excerpts up to three. When the blog has no categories, the empty category list is hidden and the articles use the full width.</td></tr>
+    <tr><td>Article</td><td>A single article with its image and content, set in a comfortable reading width with clear spacing around headings and paragraphs.</td></tr>
     <tr><td>Category</td><td>Articles in one blog category.</td></tr>
     <tr><td>Tag</td><td>Articles that share a tag.</td></tr>
     <tr><td>Author</td><td>Articles written by one author.</td></tr>
   </tbody>
 </table></div>
-<p>To show the blog in your navigation, add it to the header or footer menu in Salla. With <code>important_links</code> on, the footer menu links (including the blog, if you add it) also appear in the top bar.</p>
+<div class="shots-row">
+<figure class="shot phone" data-sync="final-release"><a href="../assets/screenshots/mobile-blog-en.webp" title="Open the full-size image"><img src="../assets/screenshots/mobile-blog-en.webp" width="390" height="844" loading="lazy" decoding="async" alt="The blog list on a phone: title up to two lines, excerpt up to three lines, and the article tags."></a><figcaption><span>The blog list on a phone: title up to two lines, excerpt up to three lines, and the article tags.</span></figcaption></figure>
+</div>
+<p>To show the blog in your navigation, add it to the header or footer menu in Salla. With <code>important_links</code> on, a blog link in the footer menu also appears in the desktop top bar, even when it is not one of the first two links.</p>
 
 <h2 id="home-blog">Articles on the homepage<a class="anchor" href="#home-blog" aria-label="Direct link to this part">#</a></h2>
-<p>The <a href="homepage.html#blog">Blog homepage component</a> shows articles you select, each with its image, title, excerpt, date and author.</p>
-<figure class="shot" data-sync="pending-final-release"><a href="../assets/screenshots/home-blog-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-blog-en.webp" width="1280" height="499" loading="lazy" decoding="async" alt="Selected articles on the homepage with image, date, author, title and excerpt."></a><figcaption><span>Selected articles on the homepage with image, date, author, title and excerpt.</span><span class="sync-tag" title="Captured from the release candidate; it will be refreshed at final release">Pre-release capture</span></figcaption></figure>
+<p>The <a href="homepage.html#blog">Blog homepage component</a> shows articles you select, each with its image, title, excerpt, date and author. Article titles show up to two lines, and the section title links to the blog list.</p>
+<div class="shot-pending" role="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg><div><strong>Screenshot not available yet</strong>The homepage blog section changed in this release (two-line titles and a linked section title). A new screenshot will be added once it can be captured from the demo store.</div></div>
 
 <h2 id="writing-tips">Writing tips for digital stores<a class="anchor" href="#writing-tips" aria-label="Direct link to this part">#</a></h2>
 <ul>
   <li>Publish activation and installation guides and link them from the <a href="digital-products.html#delivery-guide">Delivery Guide</a>.</li>
   <li>Write comparison articles for product families and link them from product descriptions.</li>
   <li>Use a clear cover image for every article; it appears in lists and on the homepage.</li>
-  <li>Keep titles short; long titles are shortened in article cards.</li>
+  <li>Keep titles short; titles longer than two lines are shortened in article cards.</li>
 </ul>
 
       <nav class="pager" aria-label="Previous / Next"><a class="prev" href="footer.html" rel="prev"><small>Previous</small><span>Footer, payment methods and trust badges</span></a><a class="next" href="mobile.html" rel="next"><small>Next</small><span>Mobile experience</span></a></nav>

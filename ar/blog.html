@@ -48,7 +48,7 @@
 <li><a href="troubleshooting.html"><span class="nav-num">14</span><span>حل المشكلات</span></a></li>
 <li><a href="support.html"><span class="nav-num">15</span><span>الدعم</span></a></li>
     </ol>
-    <p class="sidebar-note"><strong>عن هذا الدليل:</strong> يوثّق نسخة المرشّح للإصدار من نقرة. اللقطات الموسومة «لقطة ما قبل الإصدار» ستُحدَّث عند الإصدار النهائي.</p>
+    <p class="sidebar-note"><strong>عن هذا الدليل:</strong> يوثّق الإصدار المعتمد من نقرة. وحيث لا تتوفر لقطة حقيقية لمكوّن، يوضّح الدليل السبب بدل عرض مثال مُختلَق.</p>
   </nav>
   <div class="scrim" hidden></div>
   <main id="content" class="main" tabindex="-1">
@@ -65,25 +65,28 @@
 <div class="table-wrap" role="region" tabindex="0" aria-label="جدول"><table>
   <thead><tr><th>الصفحة</th><th>ما تعرضه</th></tr></thead>
   <tbody>
-    <tr><td>المدونة</td><td>قائمة المقالات المنشورة.</td></tr>
-    <tr><td>المقالة</td><td>مقالة واحدة بصورتها ومحتواها.</td></tr>
+    <tr><td>المدونة</td><td>المقالات المنشورة في بطاقات بالصورة والتاريخ والكاتب والعنوان والنبذة والوسوم. يظهر العنوان في سطرين كحد أقصى والنبذة في ثلاثة أسطر. وإن لم تكن للمدونة تصنيفات تُخفى قائمة التصنيفات الفارغة وتأخذ المقالات العرض كاملًا.</td></tr>
+    <tr><td>المقالة</td><td>مقالة واحدة بصورتها ومحتواها، بعرض قراءة مريح ومسافات واضحة حول العناوين والفقرات.</td></tr>
     <tr><td>التصنيف</td><td>مقالات تصنيف واحد من تصنيفات المدونة.</td></tr>
     <tr><td>الوسم</td><td>المقالات التي تشترك في وسم.</td></tr>
     <tr><td>الكاتب</td><td>مقالات كاتب واحد.</td></tr>
   </tbody>
 </table></div>
-<p>لإظهار المدونة في التنقل أضفها إلى قائمة الرأس أو التذييل في سلة. ومع تفعيل <code>important_links</code> تظهر روابط قائمة التذييل (ومنها المدونة إن أضفتها) في الشريط العلوي أيضًا.</p>
+<div class="shots-row">
+<figure class="shot phone" data-sync="final-release"><a href="../assets/screenshots/mobile-blog-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/mobile-blog-ar.webp" width="390" height="844" loading="lazy" decoding="async" alt="قائمة المدونة على الجوال: العنوان في سطرين كحد أقصى، والنبذة في ثلاثة أسطر، مع وسوم المقالة."></a><figcaption><span>قائمة المدونة على الجوال: العنوان في سطرين كحد أقصى، والنبذة في ثلاثة أسطر، مع وسوم المقالة.</span></figcaption></figure>
+</div>
+<p>لإظهار المدونة في التنقل أضفها إلى قائمة الرأس أو التذييل في سلة. ومع تفعيل <code>important_links</code> يظهر رابط المدونة الموجود في قائمة التذييل في الشريط العلوي على الحاسب، حتى لو لم يكن من أول رابطين.</p>
 
 <h2 id="home-blog">المقالات في الصفحة الرئيسية<a class="anchor" href="#home-blog" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
-<p>يعرض <a href="homepage.html#blog">مكوّن المدونة</a> المقالات التي تختارها، لكل منها صورتها وعنوانها ونبذة عنها وتاريخها وكاتبها.</p>
-<figure class="shot" data-sync="pending-final-release"><a href="../assets/screenshots/home-blog-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-blog-ar.webp" width="1280" height="499" loading="lazy" decoding="async" alt="مقالات مختارة في الصفحة الرئيسية بالصورة والتاريخ والكاتب والعنوان والنبذة."></a><figcaption><span>مقالات مختارة في الصفحة الرئيسية بالصورة والتاريخ والكاتب والعنوان والنبذة.</span><span class="sync-tag" title="التُقطت من نسخة المرشّح للإصدار، وستُحدَّث عند الإصدار النهائي">لقطة ما قبل الإصدار</span></figcaption></figure>
+<p>يعرض <a href="homepage.html#blog">مكوّن المدونة</a> المقالات التي تختارها، لكل منها صورتها وعنوانها ونبذة عنها وتاريخها وكاتبها. يظهر عنوان المقالة في سطرين كحد أقصى، وعنوان القسم رابط إلى قائمة المدونة.</p>
+<div class="shot-pending" role="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg><div><strong>لقطة الشاشة غير متاحة بعد</strong>تغيّر قسم المدونة في الصفحة الرئيسية في هذا الإصدار (عناوين في سطرين وعنوان قسم مرتبط). ستُضاف لقطة جديدة عندما يمكن التقاطها من المتجر التجريبي.</div></div>
 
 <h2 id="writing-tips">نصائح كتابة للمتاجر الرقمية<a class="anchor" href="#writing-tips" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
 <ul>
   <li>انشر أدلة التفعيل والتثبيت واربطها من <a href="digital-products.html#delivery-guide">دليل التسليم</a>.</li>
   <li>اكتب مقالات مقارنة لعائلات المنتجات واربطها من أوصاف المنتجات.</li>
   <li>استخدم صورة غلاف واضحة لكل مقالة، فهي تظهر في القوائم والصفحة الرئيسية.</li>
-  <li>اجعل العناوين قصيرة، فالعناوين الطويلة تُختصر في بطاقات المقالات.</li>
+  <li>اجعل العناوين قصيرة، فالعناوين التي تتجاوز سطرين تُختصر في بطاقات المقالات.</li>
 </ul>
 
       <nav class="pager" aria-label="السابق / التالي"><a class="prev" href="footer.html" rel="prev"><small>السابق</small><span>التذييل وطرق الدفع وشارات الثقة</span></a><a class="next" href="mobile.html" rel="next"><small>التالي</small><span>تجربة الجوال</span></a></nav>

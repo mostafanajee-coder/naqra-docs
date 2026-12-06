@@ -48,7 +48,7 @@
 <li><a href="troubleshooting.html"><span class="nav-num">14</span><span>Troubleshooting</span></a></li>
 <li><a href="support.html"><span class="nav-num">15</span><span>Support</span></a></li>
     </ol>
-    <p class="sidebar-note"><strong>About this guide:</strong> it documents the NAQRA release candidate. Screenshots tagged “Pre-release capture” will be refreshed at final release.</p>
+    <p class="sidebar-note"><strong>About this guide:</strong> it documents the approved NAQRA release. Where no genuine screenshot of a component exists, the guide says why instead of showing an invented example.</p>
   </nav>
   <div class="scrim" hidden></div>
   <main id="content" class="main" tabindex="-1">
@@ -64,10 +64,11 @@
 
 <h2 id="add-to-cart">Adding products to the cart<a class="anchor" href="#add-to-cart" aria-label="Direct link to this part">#</a></h2>
 <ul>
-  <li>Shoppers add products to the cart from the product page, after choosing the quantity and any options.</li>
+  <li>Shoppers add products to the cart from the product page, after choosing the quantity and any options. Instant search results open the product page instead of adding directly; see <a href="header.html#instant-search-results">Instant search results</a>.</li>
   <li>Required options must be completed first. Otherwise the shopper sees “Complete the required product options first.”</li>
   <li>With <code>enable_add_product_toast</code> on (default), a confirmation appears after adding, so the shopper can keep browsing or go to the cart.</li>
   <li>With <code>sticky_add_to_cart</code> on (default), the quantity and add-to-cart button stay fixed at the bottom of the screen on phones.</li>
+  <li>The cart icon in the header and the Cart tab on phones show the number of items; see <a href="header.html#cart-counter">Cart counter</a>.</li>
 </ul>
 
 <h2 id="cart-page">The cart page<a class="anchor" href="#cart-page" aria-label="Direct link to this part">#</a></h2>
@@ -76,7 +77,7 @@
   <thead><tr><th>Element</th><th>Behaviour</th></tr></thead>
   <tbody>
     <tr><td>Items</td><td>A table with Products, Quantity and Total columns on desktop; compact cards on phones.</td></tr>
-    <tr><td>Quantity</td><td>Plus and minus buttons sized for touch. While the cart updates the page says “Updating your cart…”. If an update fails, the shopper is told and the cart stays unchanged.</td></tr>
+    <tr><td>Quantity</td><td>Plus and minus buttons sized for touch; the number can also be typed. The quantity stays between 1 and the item's maximum in Salla, and quick taps are sent as one update after a short pause. While the cart updates the page says “Updating your cart…”. If an update fails, the quantity returns to the last confirmed value and a message appears under the item. Items with a hidden quantity show the number without buttons.</td></tr>
     <tr><td>Product options</td><td>Options chosen for each item are listed; long lists follow <code>product_options_collapsible</code>.</td></tr>
     <tr><td>Coupon</td><td>“Have a coupon?” field, shown when coupons are enabled for the store in Salla. Applied, rejected and removed states each have a clear message.</td></tr>
     <tr><td>Offers</td><td>Salla offers and conditional offers that apply to the cart are shown with the items.</td></tr>
@@ -85,7 +86,7 @@
   </tbody>
 </table></div>
 <div class="callout"><div><p>If the cart service cannot be reached, the shopper sees “The cart service isn't available right now. Refresh the page or try again later.” If a saved cart has expired, NAQRA starts a fresh cart instead of showing an error.</p></div></div>
-<div class="shot-pending" role="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg><div><strong>Screenshot not available yet</strong>Cart screenshots require real purchases in the demo store. They will be added with the final release.</div></div>
+<div class="shot-pending" role="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg><div><strong>Screenshot not available yet</strong>Cart screenshots need a real cart in the demo store. They will be added when they can be captured without placing orders.</div></div>
 
 <h2 id="checkout">Checkout and payment<a class="anchor" href="#checkout" aria-label="Direct link to this part">#</a></h2>
 <p>Checkout, payment, shipping options, invoices and order confirmation emails are provided by <strong>Salla</strong>, not by the theme. Configure payment methods, shipping and taxes in your Salla dashboard. The payment methods you enable are shown in the footer; see <a href="footer.html#payment-methods">Payment methods</a>.</p>

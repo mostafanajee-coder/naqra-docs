@@ -48,7 +48,7 @@
 <li><a href="troubleshooting.html"><span class="nav-num">14</span><span>Troubleshooting</span></a></li>
 <li><a href="support.html"><span class="nav-num">15</span><span>Support</span></a></li>
     </ol>
-    <p class="sidebar-note"><strong>About this guide:</strong> it documents the NAQRA release candidate. Screenshots tagged “Pre-release capture” will be refreshed at final release.</p>
+    <p class="sidebar-note"><strong>About this guide:</strong> it documents the approved NAQRA release. Where no genuine screenshot of a component exists, the guide says why instead of showing an invented example.</p>
   </nav>
   <div class="scrim" hidden></div>
   <main id="content" class="main" tabindex="-1">
@@ -57,8 +57,9 @@
       <header class="doc-head"><p class="eyebrow">Section 10</p><h1>Footer, payment methods and trust badges</h1><p class="lead">Footer layouts, what the footer shows, and how payment methods and official trust information appear, always from your store's real data.</p></header>
       <details class="toc-inline"><summary>On this page</summary><ul><li class="l2"><a href="#footer-layouts">Footer layouts</a></li>
 <li class="l2"><a href="#footer-content">What the footer shows</a></li>
+<li class="l2"><a href="#social-links">Social links</a></li>
 <li class="l2"><a href="#payment-methods">Payment methods</a></li>
-<li class="l2"><a href="#trust-badges">Tax number and business registration</a></li>
+<li class="l2"><a href="#trust-badges">Tax number, business registration and Salla badges</a></li>
 <li class="l2"><a href="#footer-mobile">The footer on phones</a></li></ul></details>
 
 
@@ -73,28 +74,33 @@
 
 <h2 id="footer-content">What the footer shows<a class="anchor" href="#footer-content" aria-label="Direct link to this part">#</a></h2>
 <ul>
-  <li><strong>Brand:</strong> logo, store description and social links.</li>
+  <li><strong>Brand:</strong> logo, store description and social links (see <a href="#social-links">Social links</a>).</li>
   <li><strong>Important links:</strong> the store's footer menu from Salla.</li>
-  <li><strong>Contacts:</strong> the contact details saved in Salla. A number saved as both phone and mobile is shown once; a Telegram account is shown as <code>@handle</code>.</li>
+  <li><strong>Contacts:</strong> the contact details saved in Salla. A number saved as both phone and mobile is shown once; a Telegram account is shown as <code>@handle</code> with a Telegram-blue icon.</li>
   <li><strong>Apps:</strong> app download buttons, only if your store has app links.</li>
-  <li><strong>Trust band:</strong> tax number and certificate, business registration badge and payment methods (see below).</li>
+  <li><strong>Trust band:</strong> tax number and certificate, business registration badge, Salla's trust badges and payment methods (see below).</li>
   <li><strong>Copyright</strong> line.</li>
 </ul>
 <div class="callout"><div><p>Nothing appears that your store has not configured. An empty footer menu, for example, hides the links column instead of showing placeholders.</p></div></div>
-<div class="shot-pending" role="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg><div><strong>Screenshot not available yet</strong>The demo store footer shows the store's own contact details, so it is not reproduced here. A screenshot will be added with the final release.</div></div>
+<div class="shot-pending" role="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg><div><strong>Screenshot not available yet</strong>The demo store footer shows the store's own contact details, so it is not reproduced here. A screenshot will be added when it can be shown without private contact details.</div></div>
+
+<h2 id="social-links">Social links<a class="anchor" href="#social-links" aria-label="Direct link to this part">#</a></h2>
+<p>The footer shows the social accounts saved for your store in Salla; an account you have not added shows no icon. Instagram, YouTube, X (Twitter) and Telegram icons use each platform's colour, and fill with it when the shopper hovers or moves the keyboard focus to them. Other accounts use the theme colours.</p>
 
 <h2 id="payment-methods">Payment methods<a class="anchor" href="#payment-methods" aria-label="Direct link to this part">#</a></h2>
-<p>The footer shows the logos of the payment methods enabled for your store in Salla. To change them, update your payment settings in the Salla dashboard; the footer follows automatically.</p>
+<p>The footer shows the logos of the payment methods enabled for your store in Salla. To change them, update your payment settings in the Salla dashboard; the footer follows automatically. The list comes from Salla and loads in the browser after the page. On narrow screens the logos wrap onto more lines instead of overflowing.</p>
 
-<h2 id="trust-badges">Tax number and business registration<a class="anchor" href="#trust-badges" aria-label="Direct link to this part">#</a></h2>
+<h2 id="trust-badges">Tax number, business registration and Salla badges<a class="anchor" href="#trust-badges" aria-label="Direct link to this part">#</a></h2>
 <ul>
   <li><strong>Tax number:</strong> shown when saved in Salla. If you uploaded the tax certificate, shoppers can open it in a viewer.</li>
   <li><strong>Saudi Business Center (SBC):</strong> the registration badge and its link, when your store has one in Salla.</li>
+  <li><strong>Salla trust badges:</strong> the badges Salla provides for your store, shown as Salla supplies them, in their dark version on a dark footer.</li>
 </ul>
 <p>For product-level commitments such as support hours or refund terms, use the <a href="digital-products.html#trust-panel">Digital Trust Panel</a>. NAQRA never adds badges, certificates or guarantees of its own.</p>
 
 <h2 id="footer-mobile">The footer on phones<a class="anchor" href="#footer-mobile" aria-label="Direct link to this part">#</a></h2>
 <p>On phones the full footer is shown on every page, above the bottom navigation bar. The account sheet also lists your contacts and an “Important links” entry, which is hidden when the footer menu is empty. The important-links sheet shows a loading state, an error with “Try again”, or an empty state, never a blank screen.</p>
+<p>The phone footer is compact: groups are separated by thin lines, long link names wrap instead of overflowing, and the copyright and the Salla credit share the bottom row. The end of the footer stays clear of the bottom navigation bar.</p>
 
       <nav class="pager" aria-label="Previous / Next"><a class="prev" href="cart.html" rel="prev"><small>Previous</small><span>Cart and purchasing</span></a><a class="next" href="blog.html" rel="next"><small>Next</small><span>Blog</span></a></nav>
     </article>
@@ -107,8 +113,9 @@
     <p class="toc-title">On this page</p>
     <ul><li class="l2"><a href="#footer-layouts">Footer layouts</a></li>
 <li class="l2"><a href="#footer-content">What the footer shows</a></li>
+<li class="l2"><a href="#social-links">Social links</a></li>
 <li class="l2"><a href="#payment-methods">Payment methods</a></li>
-<li class="l2"><a href="#trust-badges">Tax number and business registration</a></li>
+<li class="l2"><a href="#trust-badges">Tax number, business registration and Salla badges</a></li>
 <li class="l2"><a href="#footer-mobile">The footer on phones</a></li></ul>
   </aside>
 </div>

@@ -48,7 +48,7 @@
 <li><a href="troubleshooting.html"><span class="nav-num">14</span><span>حل المشكلات</span></a></li>
 <li><a href="support.html"><span class="nav-num">15</span><span>الدعم</span></a></li>
     </ol>
-    <p class="sidebar-note"><strong>عن هذا الدليل:</strong> يوثّق نسخة المرشّح للإصدار من نقرة. اللقطات الموسومة «لقطة ما قبل الإصدار» ستُحدَّث عند الإصدار النهائي.</p>
+    <p class="sidebar-note"><strong>عن هذا الدليل:</strong> يوثّق الإصدار المعتمد من نقرة. وحيث لا تتوفر لقطة حقيقية لمكوّن، يوضّح الدليل السبب بدل عرض مثال مُختلَق.</p>
   </nav>
   <div class="scrim" hidden></div>
   <main id="content" class="main" tabindex="-1">
@@ -59,6 +59,8 @@
 <li class="l2"><a href="#header-settings">خيارات رأس الصفحة</a></li>
 <li class="l2"><a href="#menus">القوائم والتصنيفات</a></li>
 <li class="l2"><a href="#search">البحث</a></li>
+<li class="l3"><a href="#instant-search-results">نتائج البحث الفوري</a></li>
+<li class="l2"><a href="#cart-counter">عدّاد السلة</a></li>
 <li class="l2"><a href="#mobile-navigation">التنقل على الجوال</a></li></ul></details>
 
 
@@ -67,12 +69,12 @@
 <div class="table-wrap" role="region" tabindex="0" aria-label="جدول"><table>
   <thead><tr><th>التخطيط</th><th>ما يعرضه</th><th>الأنسب لـ</th></tr></thead>
   <tbody>
-    <tr><td><strong>الكامل</strong> (موصى به)</td><td>شريط علوي للروابط واللغة والعملة والفروع، وزر <strong>فئات المنتجات</strong> الذي يفتح قائمة التصنيفات، وحقل بحث ظاهر، وقائمة رئيسية أفقية.</td><td>المتاجر ذات التصنيفات المتعددة حيث يتصفح العملاء ويبحثون.</td></tr>
+    <tr><td><strong>الكامل</strong> (موصى به)</td><td>شريط علوي للروابط واللغة والعملة والفروع، ورقم هاتف المتجر وبريده عند حفظهما في سلة، وزر <strong>فئات المنتجات</strong> الذي يفتح قائمة التصنيفات، وحقل بحث ظاهر، وقائمة رئيسية أفقية.</td><td>المتاجر ذات التصنيفات المتعددة حيث يتصفح العملاء ويبحثون.</td></tr>
     <tr><td><strong>المبسّط</strong></td><td>رأس مختصر بشعار في المنتصف وزر يفتح قائمة جانبية.</td><td>المتاجر الصغيرة أو المظهر البسيط.</td></tr>
   </tbody>
 </table></div>
 <div class="callout"><div><p>إذا كان متجرك قد حفظ تخطيطًا من قبل فلن يتغيّر. فقط المتاجر التي لم تختر تخطيطًا تحصل على الرأس الكامل تلقائيًا.</p></div></div>
-<figure class="shot" data-sync="pending-final-release"><a href="../assets/screenshots/header-desktop-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/header-desktop-ar.webp" width="1280" height="110" loading="lazy" decoding="async" alt="الرأس الكامل: الشعار وزر فئات المنتجات وحقل البحث والقائمة الرئيسية مع قائمة «المزيد» في آخرها."></a><figcaption><span>الرأس الكامل: الشعار وزر فئات المنتجات وحقل البحث والقائمة الرئيسية مع قائمة «المزيد» في آخرها.</span><span class="sync-tag" title="التُقطت من نسخة المرشّح للإصدار، وستُحدَّث عند الإصدار النهائي">لقطة ما قبل الإصدار</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/header-desktop-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/header-desktop-ar.webp" width="1280" height="110" loading="lazy" decoding="async" alt="الرأس الكامل: الشعار وزر فئات المنتجات وحقل البحث والقائمة الرئيسية مع قائمة «المزيد» في آخرها."></a><figcaption><span>الرأس الكامل: الشعار وزر فئات المنتجات وحقل البحث والقائمة الرئيسية مع قائمة «المزيد» في آخرها.</span></figcaption></figure>
 
 <h2 id="header-settings">خيارات رأس الصفحة<a class="anchor" href="#header-settings" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
 <div class="table-wrap" role="region" tabindex="0" aria-label="جدول"><table>
@@ -80,7 +82,7 @@
   <tbody>
     <tr><td><code>enable_more_menu</code></td><td>تشغيل</td><td>يبقي القائمة الرئيسية في سطر واحد، والروابط التي لا تتسع تنتقل إلى قائمة «المزيد» في آخرها. عند الإيقاف تمتد القائمة على أكثر من سطر.</td></tr>
     <tr><td><code>header_is_sticky</code></td><td>إيقاف</td><td>يثبّت القائمة الرئيسية أعلى الصفحة أثناء التمرير. يُنصح بإيقافه إن كانت القوائم المنسدلة طويلة جدًا.</td></tr>
-    <tr><td><code>important_links</code></td><td>تشغيل</td><td>يعرض روابط صفحاتك المهمة (مثل صفحات الهبوط والمدونة والصفحات التعريفية) في الشريط العلوي.</td></tr>
+    <tr><td><code>important_links</code></td><td>تشغيل</td><td>يعرض روابط من قائمة التذييل في الشريط العلوي على الحاسب. وليبقى الشريط في سطر واحد يعرض أول رابطين، إضافة إلى رابط المدونة أينما كان موضعه في القائمة. ويعرض التذييل وورقة الجوال جميع الروابط دائمًا.</td></tr>
     <tr><td><code>topnav_is_dark</code></td><td>إيقاف</td><td>يجعل الشريط العلوي والرئيسي وقائمة الجوال والأوراق السفلية داكنة. راجع <a href="identity.html#dark-chrome">الشريط العلوي الداكن</a>.</td></tr>
     <tr><td><code>header_show_store_info</code></td><td>إيقاف</td><td><strong>للرأس المبسّط فقط.</strong> يعرض اسم المتجر ووصفه وروابط التواصل الاجتماعي وبيانات التواصل أسفل الشعار.</td></tr>
     <tr><td><code>header_store_info_home_only</code></td><td>تشغيل</td><td>يحصر معلومات المتجر في الصفحة الرئيسية، وعند إيقافه تظهر في جميع الصفحات.</td></tr>
@@ -92,15 +94,21 @@
 <ul>
   <li><strong>القائمة الرئيسية:</strong> قائمة رأس الصفحة في لوحة تحكم سلة، وتعمل القوائم الطويلة أفضل مع تفعيل <code>enable_more_menu</code>.</li>
   <li><strong>قائمة التصنيفات:</strong> تُبنى من تصنيفاتك في سلة. يدعم نقرة القائمة الضخمة وصور القوائم، فتظهر صور التصنيفات بجانب أسمائها.</li>
-  <li><strong>الروابط المهمة:</strong> قائمة التذييل في المتجر، وتظهر في الشريط العلوي عند تفعيل <code>important_links</code> وفي التذييل وفي ورقة سفلية على الجوال.</li>
+  <li><strong>الروابط المهمة:</strong> قائمة التذييل في المتجر. تظهر كاملة في التذييل وفي ورقة سفلية على الجوال، وعند تفعيل <code>important_links</code> يعرض الشريط العلوي على الحاسب أول رابطين ورابط المدونة. ضع الروابط التي تريدها في الشريط العلوي أولًا في القائمة.</li>
 </ul>
 <div class="callout tip"><div><p>استخدم عناوين قصيرة للقوائم، فطول النص يختلف بين العربية والإنجليزية، والعناوين القصيرة تُبقي القائمة في سطر واحد باللغتين.</p></div></div>
 
 <h2 id="search">البحث<a class="anchor" href="#search" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
-<p>يعرض الرأس الكامل حقل بحث على الحاسب. على الجوال يُفتح البحث من الشريط السفلي في شاشة مخصصة مع تلميح يوضح ما يمكن البحث عنه.</p>
+<p>يعرض الرأس الكامل حقل بحث على الحاسب. على الجوال يُفتح البحث من الشريط السفلي في شاشة مخصصة مع تلميح يوضح ما يمكن البحث عنه. وكلاهما يفتح البحث الفوري من سلة.</p>
+<h3 id="instant-search-results">نتائج البحث الفوري<a class="anchor" href="#instant-search-results" aria-label="رابط مباشر لهذا الجزء">#</a></h3>
+<p>أثناء الكتابة تظهر المنتجات المطابقة بصورتها واسمها وسعرها. واختيار نتيجة يفتح <strong>صفحة المنتج</strong>، وفيها يحدد العميل الكمية والخيارات المطلوبة (مثل معرّف اللاعب أو الإصدار) قبل الإضافة إلى السلة. لا يعرض نقرة زر إضافة إلى السلة داخل نتائج البحث الفوري.</p>
+<div class="callout note"><div><p>هذا اختيار في طريقة العرض داخل الثيم: البحث الفوري في سلة لا يحمّل خيارات المنتج، فزر السلة هناك قد يتجاوز الخيارات المطلوبة. لذلك يزيل نقرة هذا الاختصار من النتائج ويوجّه العميل إلى صفحة المنتج. ولا يغيّر ذلك طريقة تحقق خوادم سلة من الخيارات، وتبقى أزرار الإضافة إلى السلة في بقية المتجر كما هي.</p></div></div>
 <div class="shots-row">
-<figure class="shot phone" data-sync="pending-final-release"><a href="../assets/screenshots/mobile-search-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/mobile-search-ar.webp" width="420" height="452" loading="lazy" decoding="async" alt="شاشة البحث على الجوال بعد فتحها من الشريط السفلي."></a><figcaption><span>شاشة البحث على الجوال بعد فتحها من الشريط السفلي.</span><span class="sync-tag" title="التُقطت من نسخة المرشّح للإصدار، وستُحدَّث عند الإصدار النهائي">لقطة ما قبل الإصدار</span></figcaption></figure>
+<figure class="shot phone" data-sync="final-release"><a href="../assets/screenshots/mobile-search-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/mobile-search-ar.webp" width="420" height="452" loading="lazy" decoding="async" alt="شاشة البحث على الجوال بعد فتحها من الشريط السفلي."></a><figcaption><span>شاشة البحث على الجوال بعد فتحها من الشريط السفلي.</span></figcaption></figure>
 </div>
+
+<h2 id="cart-counter">عدّاد السلة<a class="anchor" href="#cart-counter" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
+<p>تعرض أيقونة السلة في رأس الصفحة شارة صغيرة بعدد المنتجات في السلة، عند الزاوية العليا من الأيقونة في جهة نهاية السطر (أعلى اليسار بالعربية، وأعلى اليمين بالإنجليزية). تُخفى الشارة والسلة فارغة، وعندما يتجاوز العدد 99 تعرض <strong>99+</strong> مع بقاء العدد الفعلي مقروءًا لقارئات الشاشة. ويستخدم تبويب السلة في الشريط السفلي على الجوال الشارة نفسها؛ راجع <a href="mobile.html#bottom-bar">شريط التنقل السفلي</a>.</p>
 
 <h2 id="mobile-navigation">التنقل على الجوال<a class="anchor" href="#mobile-navigation" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
 <p>يضيف نقرة على الجوال شريط تنقل سفليًا وقائمة جانبية، وتجد شرحهما في <a href="mobile.html#bottom-bar">تجربة الجوال</a>.</p>
@@ -118,6 +126,8 @@
 <li class="l2"><a href="#header-settings">خيارات رأس الصفحة</a></li>
 <li class="l2"><a href="#menus">القوائم والتصنيفات</a></li>
 <li class="l2"><a href="#search">البحث</a></li>
+<li class="l3"><a href="#instant-search-results">نتائج البحث الفوري</a></li>
+<li class="l2"><a href="#cart-counter">عدّاد السلة</a></li>
 <li class="l2"><a href="#mobile-navigation">التنقل على الجوال</a></li></ul>
   </aside>
 </div>

@@ -72,11 +72,9 @@ UI = {
         "other_long": "English",
         "anchor": "رابط مباشر لهذا الجزء",
         "theme": "تبديل الوضع الفاتح والداكن",
-        "sync_tag": "لقطة ما قبل الإصدار",
-        "sync_title": "التُقطت من نسخة المرشّح للإصدار، وستُحدَّث عند الإصدار النهائي",
         "pending": "لقطة الشاشة غير متاحة بعد",
         "open_full": "فتح الصورة بالحجم الكامل",
-        "note": "<strong>عن هذا الدليل:</strong> يوثّق نسخة المرشّح للإصدار من نقرة. اللقطات الموسومة «لقطة ما قبل الإصدار» ستُحدَّث عند الإصدار النهائي.",
+        "note": "<strong>عن هذا الدليل:</strong> يوثّق الإصدار المعتمد من نقرة. وحيث لا تتوفر لقطة حقيقية لمكوّن، يوضّح الدليل السبب بدل عرض مثال مُختلَق.",
         "foot_left": "توثيق ثيم نقرة لمتاجر سلة",
         "foot_support": "الدعم الرسمي",
         "lang_name": "العربية",
@@ -106,11 +104,9 @@ UI = {
         "other_long": "العربية",
         "anchor": "Direct link to this part",
         "theme": "Toggle light and dark mode",
-        "sync_tag": "Pre-release capture",
-        "sync_title": "Captured from the release candidate; it will be refreshed at final release",
         "pending": "Screenshot not available yet",
         "open_full": "Open the full-size image",
-        "note": "<strong>About this guide:</strong> it documents the NAQRA release candidate. Screenshots tagged “Pre-release capture” will be refreshed at final release.",
+        "note": "<strong>About this guide:</strong> it documents the approved NAQRA release. Where no genuine screenshot of a component exists, the guide says why instead of showing an invented example.",
         "foot_left": "NAQRA theme documentation for Salla stores",
         "foot_support": "Official support",
         "lang_name": "English",
@@ -153,10 +149,10 @@ def shot(lang: str, name: str, caption: str) -> str:
     u = UI[lang]
     phone = " phone" if name.startswith("mobile-") else ""
     return (
-        f'<figure class="shot{phone}" data-sync="pending-final-release">'
+        f'<figure class="shot{phone}" data-sync="final-release">'
         f'<a href="../assets/screenshots/{rel}" title="{u["open_full"]}">'
         f'<img src="../assets/screenshots/{rel}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{html.escape(caption)}"></a>'
-        f'<figcaption><span>{caption}</span><span class="sync-tag" title="{u["sync_title"]}">{u["sync_tag"]}</span></figcaption></figure>'
+        f'<figcaption><span>{caption}</span></figcaption></figure>'
     )
 
 

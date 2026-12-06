@@ -5,7 +5,7 @@
 <table>
   <thead><tr><th>Layout</th><th>What it shows</th><th>Best for</th></tr></thead>
   <tbody>
-    <tr><td><strong>default</strong> (full, recommended)</td><td>A top bar for important links, language, currency and branches; a <strong>Categories</strong> button that opens the categories menu; a visible search field; and a horizontal main menu.</td><td>Stores with several categories where shoppers browse and search.</td></tr>
+    <tr><td><strong>default</strong> (full, recommended)</td><td>A top bar for important links, language, currency and branches, and the store phone and email when they are saved in Salla; a <strong>Categories</strong> button that opens the categories menu; a visible search field; and a horizontal main menu.</td><td>Stores with several categories where shoppers browse and search.</td></tr>
     <tr><td><strong>lite</strong></td><td>A compact header with the logo in the centre and a button that opens a side menu.</td><td>Small catalogues or a minimal look.</td></tr>
   </tbody>
 </table>
@@ -18,7 +18,7 @@
   <tbody>
     <tr><td><code>enable_more_menu</code></td><td>on</td><td>Keeps the main menu on one line. Links that do not fit move into a “More” dropdown at the end. When off, the menu wraps onto more lines.</td></tr>
     <tr><td><code>header_is_sticky</code></td><td>off</td><td>Keeps the main menu pinned to the top while scrolling. Leave it off if your dropdown menus are very long.</td></tr>
-    <tr><td><code>important_links</code></td><td>on</td><td>Shows links to your important pages (for example landing pages, the blog and informational pages) in the top bar.</td></tr>
+    <tr><td><code>important_links</code></td><td>on</td><td>Shows links from your footer menu in the desktop top bar. To keep the bar on one line it shows the first two links, plus your blog link wherever it sits in the menu. The footer and the phone sheet always list every link.</td></tr>
     <tr><td><code>topnav_is_dark</code></td><td>off</td><td>Uses the dark surface for the top bar, main bar, mobile drawer and bottom sheets. See <a href="identity.html#dark-chrome">Dark top bar</a>.</td></tr>
     <tr><td><code>header_show_store_info</code></td><td>off</td><td><strong>Lite header only.</strong> Shows the store name, description, social links and contact details under the logo.</td></tr>
     <tr><td><code>header_store_info_home_only</code></td><td>on</td><td>Limits that store information to the homepage. Turn it off to show it on every page.</td></tr>
@@ -30,15 +30,21 @@
 <ul>
   <li><strong>Main menu:</strong> the store's header menu in the Salla dashboard. Long menus work best with <code>enable_more_menu</code> turned on.</li>
   <li><strong>Categories menu:</strong> built from your Salla categories. NAQRA supports Salla's mega menu and menu images, so category images can appear next to category names.</li>
-  <li><strong>Important links:</strong> the store's footer menu. These links appear in the top bar when <code>important_links</code> is on, in the footer, and in a sheet on phones.</li>
+  <li><strong>Important links:</strong> the store's footer menu. The full list appears in the footer and in a sheet on phones. When <code>important_links</code> is on, the desktop top bar also shows the first two links and the blog link. Put the links you want in the top bar first in the menu.</li>
 </ul>
 <div class="callout tip"><div><p>Use short menu labels. Arabic and English labels differ in length, and short labels keep the menu on one line in both languages.</p></div></div>
 
 <h2 id="search">Search</h2>
-<p>The full header shows a search field on desktop. On phones, search opens from the bottom bar into a dedicated search screen with a hint that explains what can be searched.</p>
+<p>The full header shows a search field on desktop. On phones, search opens from the bottom bar into a dedicated search screen with a hint that explains what can be searched. Both open Salla's instant search.</p>
+<h3 id="instant-search-results">Instant search results</h3>
+<p>As the shopper types, matching products appear with their image, name and price. Selecting a result opens the <strong>product page</strong>, where the shopper chooses the quantity and any required options (for example a player ID or an edition) before adding to the cart. NAQRA does not show an add-to-cart button inside the instant search results.</p>
+<div class="callout note"><div><p>This is a display choice in the theme. Salla's instant search does not load a product's options, so a cart button there could skip required options. NAQRA removes that shortcut from the results and sends shoppers to the product page. It does not change how Salla validates options on its servers, and add-to-cart buttons elsewhere in the store are unchanged.</p></div></div>
 [[shots]]
 [[shot:mobile-search|The phone search screen, opened from the bottom bar.]]
 [[/shots]]
+
+<h2 id="cart-counter">Cart counter</h2>
+<p>The cart icon in the header shows a small badge with the number of items in the cart, at the upper corner of the icon on the line-end side (top left in Arabic, top right in English). The badge is hidden while the cart is empty. Above 99 items it shows <strong>99+</strong>, and screen readers still announce the exact number. The Cart tab of the phone bottom bar uses the same badge; see <a href="mobile.html#bottom-bar">Bottom navigation bar</a>.</p>
 
 <h2 id="mobile-navigation">Navigation on phones</h2>
 <p>On phones, NAQRA adds a bottom navigation bar and a menu drawer. Both are described in <a href="mobile.html#bottom-bar">Mobile experience</a>.</p>
