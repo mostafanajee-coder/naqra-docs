@@ -112,6 +112,7 @@
     <tr><td>11</td><td><a href="#blog">المدونة</a></td><td><code>home.blog</code></td><td>مقالات مختارة</td></tr>
   </tbody>
 </table></div>
+<p>تبقى المكونات الأحد عشر كلها متاحة في المحرر. وتستخدم الصفحة الرئيسية للمتجر التجريبي تسعة منها، ولا تظهر فيها الماركات وآراء العملاء المخصصة لأن المتجر التجريبي لا يملك ماركات أو آراء عملاء حقيقية، ولا يعرض هذا الدليل أمثلة مختلقة.</p>
 
 <section class="component" aria-labelledby="enhanced-slider">
 <h3 id="enhanced-slider"><span class="comp-num">01</span> صور متحركة (محسنة)<a class="anchor" href="#enhanced-slider" aria-label="رابط مباشر لهذا الجزء">#</a></h3>
@@ -129,22 +130,25 @@
     <tr><td>الشرائح <code>slides</code></td><td>نعم</td><td>صف لكل شريحة بالحقول التالية.</td></tr>
     <tr><td>› صورة البنر <code>image</code></td><td>نعم</td><td>المقاس المناسب 900×600 بكسل.</td></tr>
     <tr><td>› فيديو الخلفية <code>video</code></td><td>لا</td><td>رابط يوتيوب أو ملف MP4 / WebM يُعرض بلا صوت بدل الصورة. تبقى الصورة ظاهرة حتى يبدأ الفيديو، وتُعرض بدلًا منه للزوار الذين فعّلوا تقليل الحركة.</td></tr>
-    <tr><td>› عنوان رئيسي <code>title</code></td><td>لا</td><td>نص كبير فوق الصورة مع تأثير دخول.</td></tr>
+    <tr><td>› عنوان رئيسي <code>title</code></td><td>لا</td><td>العنوان الكبير: حتى سطرين على الجوال وثلاثة أسطر على الشاشات الأكبر.</td></tr>
     <tr><td>› نص إضافي <code>description</code></td><td>لا</td><td>نص أصغر أسفل العنوان.</td></tr>
     <tr><td>› نص الزر <code>btnname</code></td><td>لا</td><td>اتركه فارغًا لإخفاء الزر.</td></tr>
     <tr><td>› رابط الزر <code>url</code></td><td>لا</td><td>الصفحة التي يفتحها الزر.</td></tr>
-    <tr><td>› إزالة طبقة التعتيم <code>without_overlay</code></td><td>لا (إيقاف)</td><td>يزيل طبقة التعتيم خلف النص. أبقها عندما يكون النص فوق صورة مزدحمة.</td></tr>
+    <tr><td>› إزالة طبقة التعتيم <code>without_overlay</code></td><td>لا (إيقاف)</td><td>يزيل التظليل الخفيف تحت النص على الجوال، ويظهر النص عندها على لوحة فاتحة خاصة به في كل المقاسات.</td></tr>
   </tbody>
 </table></div>
   </dd>
   <dt>الاستخدام الموصى به</dt>
   <dd><ul><li>استخدمه مرة واحدة في أعلى الصفحة.</li><li>من شريحتين إلى أربع، برسالة واضحة واحدة لكل شريحة.</li><li>أبعد العناصر المهمة في الصورة عن الأطراف واترك مساحة للنص.</li></ul></dd>
   <dt>ما يفعله فعليًا</dt>
-  <dd>يضع النص فوق الصورة. وينبّه المحرر نفسه إلى أن هذا المكوّن <strong>غير مناسب للبنرات التي تحتوي نصوصًا داخل الصورة</strong>؛ للبنرات الكاملة استخدم قسم «الصور المتحركة» القياسي من سلة، الذي يتحكم في إطاره <code>photos_slider_ratio</code> و<code>photos_slider_fit</code>.</dd>
+  <dd>على الشاشات بعرض 768&nbsp;بكسل فأكثر يظهر العنوان والنص والزر في بداية الشريحة، والصورة كاملة بجوارها دون قصّ على سطح فاتح بلون متجرك. وعلى الجوال تمتد الصورة بعرض الشاشة ويظهر النص على لوحة فاتحة فوق جزئها السفلي، فيبقى مقروءًا مهما كانت الصورة. ولا يقل ارتفاع الزر على الجوال عن 44&nbsp;بكسل، ولا يعمل التشغيل التلقائي لمن يفضّل تقليل الحركة. وينبّه المحرر نفسه إلى أن هذا المكوّن <strong>غير مناسب للبنرات التي تحتوي نصوصًا داخل الصورة</strong>؛ للبنرات الكاملة استخدم قسم «الصور المتحركة» القياسي من سلة، الذي يتحكم في إطاره <code>photos_slider_ratio</code> و<code>photos_slider_fit</code>.</dd>
   <dt>الفائدة للتاجر</dt>
   <dd>انطباع أول قوي برسالتك أنت، ومسار مباشر للصفحة التي تريد الترويج لها.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-enhanced-slider-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-enhanced-slider-ar.webp" width="1280" height="533" loading="lazy" decoding="async" alt="شريحة عريضة بعنوان ونص قصير فوق الصورة، وأزرار التنقل بين الشرائح في الأسفل."></a><figcaption><span>شريحة عريضة بعنوان ونص قصير فوق الصورة، وأزرار التنقل بين الشرائح في الأسفل.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-enhanced-slider-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-enhanced-slider-ar.webp" width="1280" height="533" loading="lazy" decoding="async" alt="على شاشة كبيرة: العنوان والنص والزر بجوار الصورة كاملة."></a><figcaption><span>على شاشة كبيرة: العنوان والنص والزر بجوار الصورة كاملة.</span></figcaption></figure>
+<div class="shots-row">
+<figure class="shot phone" data-sync="final-release"><a href="../assets/screenshots/mobile-hero-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/mobile-hero-ar.webp" width="420" height="398" loading="lazy" decoding="async" alt="على الجوال تمتد الصورة بعرض الشاشة ويظهر النص على لوحة فاتحة فوق جزئها السفلي."></a><figcaption><span>على الجوال تمتد الصورة بعرض الشاشة ويظهر النص على لوحة فاتحة فوق جزئها السفلي.</span></figcaption></figure>
+</div>
 </section>
 
 <section class="component" aria-labelledby="photos-slider-with-text">
@@ -177,7 +181,7 @@
   <dt>الفائدة للتاجر</dt>
   <dd>يروي قصة قصيرة في منتصف الصفحة دون إبعاد المنتجات عن الأنظار.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-photos-slider-with-text-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-photos-slider-with-text-ar.webp" width="1280" height="413" loading="lazy" decoding="async" alt="شرائح صور متجاورة، لكل منها عنوان ونص قصير."></a><figcaption><span>شرائح صور متجاورة، لكل منها عنوان ونص قصير.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-photos-slider-with-text-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-photos-slider-with-text-ar.webp" width="1280" height="413" loading="lazy" decoding="async" alt="شريحتا صور متجاورتان، لكل منهما عنوان ونص قصير وزر."></a><figcaption><span>شريحتا صور متجاورتان، لكل منهما عنوان ونص قصير وزر.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="main-links">
@@ -210,7 +214,7 @@
   <dt>الفائدة للتاجر</dt>
   <dd>يصل العميل للتصنيف المطلوب بلمسة واحدة، وهذا أهم ما يكون على الجوال.</dd>
 </dl>
-<figure class="shot" data-sync="historical-d71573b"><a href="../assets/screenshots/home-main-links-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-main-links-ar.webp" width="1280" height="194" loading="lazy" decoding="async" alt="روابط سريعة بأيقونات لأنواع المنتجات."></a><figcaption><span>روابط سريعة بأيقونات لأنواع المنتجات.</span><span class="sync-tag" title="التُقطت من إصدار سابق من الثيم (d71573b)، وليس من الإصدار المعتمد">من إصدار سابق (d71573b)</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-main-links-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-main-links-ar.webp" width="1268" height="193" loading="lazy" decoding="async" alt="روابط سريعة تعرض تصنيفات المتجر بصورها."></a><figcaption><span>روابط سريعة تعرض تصنيفات المتجر بصورها.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="featured-products">
@@ -240,7 +244,7 @@
   <dt>الفائدة للتاجر</dt>
   <dd>عدة مجموعات منتجات في قسم واحد مدمج دون إطالة الصفحة.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-featured-products-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-featured-products-ar.webp" width="1280" height="458" loading="lazy" decoding="async" alt="منتجات مميزة تعرض منتجات أحد التبويبات كبطاقات."></a><figcaption><span>منتجات مميزة تعرض منتجات أحد التبويبات كبطاقات.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-featured-products-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-featured-products-ar.webp" width="1280" height="646" loading="lazy" decoding="async" alt="منتجات مميزة تعرض منتجات أحد التبويبات كبطاقات."></a><figcaption><span>منتجات مميزة تعرض منتجات أحد التبويبات كبطاقات.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="special-offer">
@@ -267,7 +271,7 @@
   <dt>الفائدة للتاجر</dt>
   <dd>يلفت الانتباه لعرض واحد مع إبقاء بدائل أمام العميل.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-special-offer-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-special-offer-ar.webp" width="1260" height="780" loading="lazy" decoding="async" alt="منتج عليه تخفيض يُعرض بحجم كبير بجوار بطاقات منتجات، وتوضح الشارات نسبة الخصم وحالة توفر المنتج."></a><figcaption><span>منتج عليه تخفيض يُعرض بحجم كبير بجوار بطاقات منتجات، وتوضح الشارات نسبة الخصم وحالة توفر المنتج.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-special-offer-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-special-offer-ar.webp" width="1260" height="1033" loading="lazy" decoding="async" alt="منتج عليه تخفيض يُعرض بحجم كبير بجوار أربع بطاقات منتجات مخفّضة، لكل منها شارة الخصم."></a><figcaption><span>منتج عليه تخفيض يُعرض بحجم كبير بجوار أربع بطاقات منتجات مخفّضة، لكل منها شارة الخصم.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="special-product">
@@ -293,7 +297,7 @@
   <dt>الفائدة للتاجر</dt>
   <dd>يُبرز منتجًا رئيسيًا لكل تصنيف دون إضافة قسم آخر.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-special-product-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-special-product-ar.webp" width="1260" height="235" loading="lazy" decoding="async" alt="عمود المنتجات في هذا القسم: بطاقات عريضة بالصورة والنوع والسعر وزر التفاصيل."></a><figcaption><span>عمود المنتجات في هذا القسم: بطاقات عريضة بالصورة والنوع والسعر وزر التفاصيل.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-special-product-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-special-product-ar.webp" width="614" height="642" loading="lazy" decoding="async" alt="منتج رئيسي بجوار ثلاث بطاقات مرافقة، لكل منها صورتها ونوعها وسعرها وزر التفاصيل."></a><figcaption><span>منتج رئيسي بجوار ثلاث بطاقات مرافقة، لكل منها صورتها ونوعها وسعرها وزر التفاصيل.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="slider-products-with-header">
@@ -322,7 +326,7 @@
   <dt>الفائدة للتاجر</dt>
   <dd>يحوّل مجموعة منتجات إلى حملة بصرية.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-slider-products-with-header-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-slider-products-with-header-ar.webp" width="1280" height="701" loading="lazy" decoding="async" alt="منتجات متحركة فوق صورة خلفية مع عنوان ونص."></a><figcaption><span>منتجات متحركة فوق صورة خلفية مع عنوان ونص.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-slider-products-with-header-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-slider-products-with-header-ar.webp" width="1280" height="775" loading="lazy" decoding="async" alt="منتجات متحركة فوق صورة خلفية مع عنوان ونص."></a><figcaption><span>منتجات متحركة فوق صورة خلفية مع عنوان ونص.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="enhanced-square-banners">
@@ -351,7 +355,7 @@
   <dt>الفائدة للتاجر</dt>
   <dd>مدخل بصري لمنتجاتك يبدو جيدًا على الجوال والحاسب.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-enhanced-square-banners-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-enhanced-square-banners-ar.webp" width="1280" height="562" loading="lazy" decoding="async" alt="مربعات صور بعناوين ونصوص قصيرة تقود إلى المجموعات."></a><figcaption><span>مربعات صور بعناوين ونصوص قصيرة تقود إلى المجموعات.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-enhanced-square-banners-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-enhanced-square-banners-ar.webp" width="1280" height="297" loading="lazy" decoding="async" alt="مربعات صور بعناوين ونصوص قصيرة تقود إلى المجموعات."></a><figcaption><span>مربعات صور بعناوين ونصوص قصيرة تقود إلى المجموعات.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="brands">
@@ -434,7 +438,7 @@
   <dt>الفائدة للتاجر</dt>
   <dd>يجيب عن أسئلة المشترين قبل أن يسألوها، ويبني الثقة في خبرتك.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-blog-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-blog-ar.webp" width="1280" height="525" loading="lazy" decoding="async" alt="ثلاث مقالات، لكل منها صورتها وتاريخها وكاتبها وعنوان حتى سطرين ونبذة قصيرة."></a><figcaption><span>ثلاث مقالات، لكل منها صورتها وتاريخها وكاتبها وعنوان حتى سطرين ونبذة قصيرة.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-blog-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/home-blog-ar.webp" width="1280" height="535" loading="lazy" decoding="async" alt="ثلاث مقالات، لكل منها صورتها وتاريخها وكاتبها وعنوان حتى سطرين ونبذة قصيرة."></a><figcaption><span>ثلاث مقالات، لكل منها صورتها وتاريخها وكاتبها وعنوان حتى سطرين ونبذة قصيرة.</span></figcaption></figure>
 </section>
 
       <nav class="pager" aria-label="السابق / التالي"><a class="prev" href="header.html" rel="prev"><small>السابق</small><span>رأس الصفحة والتنقل</span></a><a class="next" href="products.html" rel="next"><small>التالي</small><span>صفحات المنتجات والتصنيفات</span></a></nav>

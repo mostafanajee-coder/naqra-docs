@@ -7,7 +7,8 @@ language switch keeps the reader on the same section.
 
 Macros:
   [[shot:NAME|Caption]]   genuine screenshot assets/screenshots/NAME-<lang>.webp
-  [[shot@REV:NAME|Caption]] same, captured from an earlier theme build REV; labelled with that revision
+  [[shot@REV:NAME|Caption]] same, captured from theme build REV; labelled with that revision
+                           (a revision in EQUIVALENT_REVS is labelled runtime-equivalent, others earlier build)
   [[shots]] ... [[/shots]] puts several shots side by side
   [[pending:Reason]]      honest placeholder where no verified screenshot exists yet
 
@@ -77,6 +78,8 @@ UI = {
         "open_full": "فتح الصورة بالحجم الكامل",
         "hist_tag": "من إصدار سابق ({rev})",
         "hist_title": "التُقطت من إصدار سابق من الثيم ({rev})، وليس من الإصدار المعتمد",
+        "eq_tag": "إصدار مكافئ ({rev})",
+        "eq_title": "التُقطت من الإصدار السابق مباشرة للإصدار النهائي ({rev})، ولا يختلف عنه إلا في ملف اختبار آلي",
         "note": "<strong>عن هذا الدليل:</strong> يوثّق الإصدار المعتمد من نقرة. وحيث لا تتوفر لقطة حقيقية لمكوّن، يوضّح الدليل السبب بدل عرض مثال مُختلَق.",
         "foot_left": "توثيق ثيم نقرة لمتاجر سلة",
         "foot_support": "الدعم الرسمي",
@@ -111,6 +114,8 @@ UI = {
         "open_full": "Open the full-size image",
         "hist_tag": "Earlier build ({rev})",
         "hist_title": "Captured from an earlier theme build ({rev}), not from the approved release",
+        "eq_tag": "Equivalent build ({rev})",
+        "eq_title": "Captured on the build just before the final release ({rev}); the two differ only in an automated test file",
         "note": "<strong>About this guide:</strong> it documents the approved NAQRA release. Where no genuine screenshot of a component exists, the guide says why instead of showing an invented example.",
         "foot_left": "NAQRA theme documentation for Salla stores",
         "foot_support": "Official support",
@@ -144,6 +149,10 @@ def strip_tags(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
 
+# Captures from the immediate parent of the final release; only a test file changed after it.
+EQUIVALENT_REVS = {"a8baae4"}
+
+
 def shot(lang: str, name: str, caption: str, rev: str = "") -> str:
     rel = f"{name}-{lang}.webp"
     path = SHOTS / rel
@@ -153,12 +162,13 @@ def shot(lang: str, name: str, caption: str, rev: str = "") -> str:
     w, h = Image.open(path).size
     u = UI[lang]
     phone = " phone" if name.startswith("mobile-") else ""
+    kind = "eq" if rev in EQUIVALENT_REVS else "hist"
     tag = (
-        f'<span class="sync-tag" title="{u["hist_title"].format(rev=rev)}">{u["hist_tag"].format(rev=rev)}</span>'
+        f'<span class="sync-tag sync-tag--{kind}" title="{u[kind + "_title"].format(rev=rev)}">{u[kind + "_tag"].format(rev=rev)}</span>'
         if rev else ""
     )
     return (
-        f'<figure class="shot{phone}" data-sync="{"historical-" + rev if rev else "final-release"}">'
+        f'<figure class="shot{phone}" data-sync="{("runtime-equivalent-" if kind == "eq" else "historical-") + rev if rev else "final-release"}">'
         f'<a href="../assets/screenshots/{rel}" title="{u["open_full"]}">'
         f'<img src="../assets/screenshots/{rel}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{html.escape(caption)}"></a>'
         f'<figcaption><span>{caption}</span>{tag}</figcaption></figure>'

@@ -11,7 +11,7 @@
   </tbody>
 </table>
 <p>In the cart and on orders NAQRA also recognises other Salla types (booking, donation and product bundle) and labels them.</p>
-<div class="callout tip"><div><p>If you need information from the customer, such as a player ID or the email of the account to activate, add it as a <strong>required product option</strong> in Salla. NAQRA marks it as required and will not let the shopper continue without it.</p></div></div>
+<div class="callout tip"><div><p>If you need information from the customer, such as a player ID or the email of the account to activate, add it as a <strong>required product option</strong> in Salla. NAQRA marks it as required, shows the purchase buttons only once Salla's options form is ready, and will not let the shopper continue without it. See <a href="products.html#purchase-guard">Purchase buttons wait for the product options</a>.</p></div></div>
 
 <h2 id="digital-files">Digital files information</h2>
 <p>When a digital product has file settings in Salla, the product page shows them in a small panel: the number of files, the file formats, the download period, and whether the customer gets access to files added later. Nothing is shown if the product has no file settings.</p>
@@ -40,9 +40,9 @@
   <li><strong>Group key.</strong> Smart Select, License Advisor and Edition Comparison compare products that share the same group key, a short text you type such as <code>office</code>. Matching ignores capital letters and extra spaces, so <code>Office</code> and <code>office</code> are the same group. Use a different key for each product family.</li>
   <li><strong>One language is enough.</strong> Multilingual fields can be filled in Arabic and English. If you fill only one, that text is shown in both languages.</li>
   <li><strong>Contradictions are shown, not hidden.</strong> When two rows disagree, the shopper sees that the information is unconfirmed and is asked to contact the store.</li>
-  <li><strong>Layout.</strong> On desktop (1024&nbsp;px and wider), Edition Comparison and Delivery Guide sit side by side when a product has both; otherwise each uses the full width. On phones the components are stacked.</li>
+  <li><strong>Layout.</strong> When a product has both Edition Comparison and Delivery Guide, each takes the full width, one under the other, so the comparison has room for its columns. On phones the components are stacked, and a comparison wider than the screen scrolls sideways inside its own area. Comparisons of more than two editions have not been tested in a live store.</li>
 </ul>
-[[pending:The smart components are shown only with genuine merchant data. The demo store currently holds test data for them, so screenshots will be added once it has verified data.]]
+[[pending:The smart components are shown only with genuine merchant data. The demo store has no verified data for them yet, so screenshots will be added once it does.]]
 
 <section class="component" aria-labelledby="smart-select">
 <h3 id="smart-select"><span class="comp-num">S1</span> Smart Select</h3>

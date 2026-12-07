@@ -41,6 +41,7 @@
     <tr><td>11</td><td><a href="#blog">Blog</a></td><td lang="ar">المدونة</td><td>Selected articles</td></tr>
   </tbody>
 </table>
+<p>All 11 components stay available in the editor. The demo store's homepage uses nine of them. Brands and Custom testimonials are not shown there because the demo store has no real brands or customer reviews, and this guide does not show invented ones.</p>
 
 <section class="component" aria-labelledby="enhanced-slider">
 <h3 id="enhanced-slider"><span class="comp-num">01</span> Enhanced Animated Images</h3>
@@ -58,22 +59,25 @@
     <tr><td>Slides <code>slides</code></td><td>Yes</td><td>One row per slide, with the fields below.</td></tr>
     <tr><td>› Banner image <code>image</code></td><td>Yes</td><td>Recommended size 900 × 600 px.</td></tr>
     <tr><td>› Background video <code>video</code></td><td>No</td><td>A YouTube link or an MP4 / WebM file link. Plays muted instead of the image; the image shows until the video starts and replaces it for visitors who prefer reduced motion.</td></tr>
-    <tr><td>› Headline <code>title</code></td><td>No</td><td>Large text on the image with an entrance effect.</td></tr>
+    <tr><td>› Headline <code>title</code></td><td>No</td><td>The large headline: up to two lines on phones and three on larger screens.</td></tr>
     <tr><td>› Text <code>description</code></td><td>No</td><td>Smaller text under the headline.</td></tr>
     <tr><td>› Button text <code>btnname</code></td><td>No</td><td>Leave empty to hide the button.</td></tr>
     <tr><td>› Button link <code>url</code></td><td>No</td><td>The page the button opens.</td></tr>
-    <tr><td>› Remove dark overlay <code>without_overlay</code></td><td>No (off)</td><td>Removes the dimming layer behind the text. Keep it on when text sits on a busy image.</td></tr>
+    <tr><td>› Remove dark overlay <code>without_overlay</code></td><td>No (off)</td><td>Removes the soft shading under the text on phones. The text then sits on its own light panel, on every screen size.</td></tr>
   </tbody>
 </table>
   </dd>
   <dt>Recommended usage</dt>
   <dd><ul><li>Use it once, at the top of the page.</li><li>Keep two to four slides with one clear message each.</li><li>Keep important parts of the image away from the edges and leave room for the text.</li></ul></dd>
   <dt>What it actually does</dt>
-  <dd>Text is laid over the image. The editor itself notes that this component is <strong>not suited to banners with text inside the image</strong>; for full banners use Salla's “Animated images” section, whose frame is controlled by <code>photos_slider_ratio</code> and <code>photos_slider_fit</code>.</dd>
+  <dd>On screens 768&nbsp;px and wider, the headline, text and button sit at the start of the slide and the whole image sits beside them, never cropped, on a light surface in your store colour. On phones the image spans the width and the text sits on a light panel over its lower part, so it stays readable on any image. The button is at least 44&nbsp;px tall on phones. Autoplay never runs for shoppers who prefer reduced motion. The editor itself notes that this component is <strong>not suited to banners with text inside the image</strong>; for full banners use Salla's “Animated images” section, whose frame is controlled by <code>photos_slider_ratio</code> and <code>photos_slider_fit</code>.</dd>
   <dt>Merchant benefit</dt>
   <dd>A strong first impression with your own message and a direct path to the page you want to promote.</dd>
 </dl>
-[[shot:home-enhanced-slider|A wide slide with a title and short text over the image, with the slide controls at the bottom.]]
+[[shot:home-enhanced-slider|On a large screen: headline, text and button beside the whole image. The slide texts are the demo store's own Arabic texts.]]
+[[shots]]
+[[shot:mobile-hero|On a phone the image spans the width and the text sits on a light panel over its lower part.]]
+[[/shots]]
 </section>
 
 <section class="component" aria-labelledby="photos-slider-with-text">
@@ -106,7 +110,7 @@
   <dt>Merchant benefit</dt>
   <dd>Tells a short story in the middle of the page without pushing products out of view.</dd>
 </dl>
-[[shot:home-photos-slider-with-text|Image slides side by side, each with a title and short text. The texts here are the demo store's own Arabic texts.]]
+[[shot:home-photos-slider-with-text|Two image slides side by side, each with a title, short text and a button. The texts are the demo store's own Arabic texts.]]
 </section>
 
 <section class="component" aria-labelledby="main-links">
@@ -139,7 +143,7 @@
   <dt>Merchant benefit</dt>
   <dd>Shoppers reach the right category in one tap, which matters most on phones.</dd>
 </dl>
-[[shot@d71573b:home-main-links|Quick Links with icons for product types.]]
+[[shot:home-main-links|Quick Links showing store categories with their images. The names are the demo store's own Arabic names.]]
 </section>
 
 <section class="component" aria-labelledby="featured-products">
@@ -196,7 +200,7 @@
   <dt>Merchant benefit</dt>
   <dd>Draws attention to one promotion while still offering alternatives.</dd>
 </dl>
-[[shot:home-special-offer|A discounted product shown large beside product cards; the badge shows the discount and the product's stock status.]]
+[[shot:home-special-offer|A discounted product shown large beside four discounted product cards, each with its discount badge.]]
 </section>
 
 <section class="component" aria-labelledby="special-product">
@@ -222,7 +226,7 @@
   <dt>Merchant benefit</dt>
   <dd>Highlights a hero product per category without adding another block.</dd>
 </dl>
-[[shot:home-special-product|The products column of this section: wide cards with image, type, price and a details button.]]
+[[shot:home-special-product|A lead product beside three companion cards, each with its image, type, price and a details button.]]
 </section>
 
 <section class="component" aria-labelledby="slider-products-with-header">

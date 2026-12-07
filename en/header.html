@@ -61,7 +61,10 @@
 <li class="l2"><a href="#search">Search</a></li>
 <li class="l3"><a href="#instant-search-results">Instant search results</a></li>
 <li class="l2"><a href="#cart-counter">Cart counter</a></li>
-<li class="l2"><a href="#mobile-navigation">Navigation on phones</a></li></ul></details>
+<li class="l2"><a href="#mobile-navigation">Navigation on phones</a></li>
+<li class="l2"><a href="#floating-actions">Floating actions</a></li>
+<li class="l3"><a href="#floating-whatsapp-number">Which WhatsApp number is used</a></li>
+<li class="l3"><a href="#floating-behaviour">How the buttons behave</a></li></ul></details>
 
 
 <h2 id="layouts">Header layouts<a class="anchor" href="#layouts" aria-label="Direct link to this part">#</a></h2>
@@ -115,6 +118,46 @@
 <h2 id="mobile-navigation">Navigation on phones<a class="anchor" href="#mobile-navigation" aria-label="Direct link to this part">#</a></h2>
 <p>On phones, NAQRA adds a bottom navigation bar and a menu drawer. Both are described in <a href="mobile.html#bottom-bar">Mobile experience</a>.</p>
 
+<h2 id="floating-actions">Floating actions<a class="anchor" href="#floating-actions" aria-label="Direct link to this part">#</a></h2>
+<p>NAQRA can show two round buttons fixed at the bottom corner of the screen: a WhatsApp button and a back-to-top button. Their settings are grouped under the “إجراءات عائمة / Floating actions” heading in the theme settings. The heading only groups the six settings below; it is not a setting itself.</p>
+<div class="table-wrap" role="region" tabindex="0" aria-label="Table"><table>
+  <thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>floating_whatsapp_enabled</code></td><td>off</td><td>Shows the WhatsApp button. It is off by default so it does not duplicate a WhatsApp button from an app you may already use.</td></tr>
+    <tr><td><code>floating_whatsapp_number</code></td><td>empty</td><td>Appears in the editor only when the WhatsApp button is on. An international number starting with <code>+</code> or <code>00</code>, or an international number written as digits only. See <a href="#floating-whatsapp-number">Which WhatsApp number is used</a>.</td></tr>
+    <tr><td><code>floating_back_to_top_enabled</code></td><td>on</td><td>Shows the back-to-top button. It works independently of WhatsApp.</td></tr>
+    <tr><td><code>floating_actions_position</code></td><td>Auto</td><td>Auto: left in Arabic and right in English. Physical right and Physical left keep the buttons on that side in both languages.</td></tr>
+    <tr><td><code>floating_actions_devices</code></td><td>Both</td><td>Both, Mobile only (screens narrower than 768&nbsp;px) or Desktop only (768&nbsp;px and wider).</td></tr>
+    <tr><td><code>floating_actions_gap</code></td><td>16 px</td><td>Extra space of 8, 16, 24, 32 or 40&nbsp;px above whatever sits at the bottom of the screen: the bottom navigation bar on phones, the sticky purchase bar, or the device's safe area. It is not a fixed distance from the screen edge.</td></tr>
+  </tbody>
+</table></div>
+
+<h3 id="floating-whatsapp-number">Which WhatsApp number is used<a class="anchor" href="#floating-whatsapp-number" aria-label="Direct link to this part">#</a></h3>
+<ol>
+  <li>If the WhatsApp button is off, no WhatsApp button is shown.</li>
+  <li>A valid custom number is used first.</li>
+  <li>If the custom number is empty or is not a valid international number, the WhatsApp contact saved in your Salla store details is used, if it is valid.</li>
+  <li>If neither is valid, the WhatsApp button does not appear. The theme never uses your phone number instead.</li>
+</ol>
+<p>The theme never adds a country code, so a local number such as <code>05…</code> is not accepted. A number written with digits only must include the country code. Spaces, dashes, brackets and Arabic digits are accepted, and so is an official <code>wa.me</code> or <code>api.whatsapp.com</code> link, from which only the number is kept. The theme checks only how the number is written, not whether a WhatsApp account exists for it: test the button yourself.</p>
+<div class="callout warn"><div><p>If your store already shows a WhatsApp button from an app or another tool, keep only one of them on. NAQRA does not detect buttons added by other apps.</p></div></div>
+
+<h3 id="floating-behaviour">How the buttons behave<a class="anchor" href="#floating-behaviour" aria-label="Direct link to this part">#</a></h3>
+<ul>
+  <li><strong>Back to top</strong> appears after the shopper scrolls more than 400&nbsp;px down and takes them back to the top of the page. For shoppers who prefer reduced motion it jumps instead of scrolling smoothly.</li>
+  <li>When both buttons are shown, WhatsApp sits above back to top. When only one is shown, it takes the lower place.</li>
+  <li>On phones the buttons sit above the bottom navigation bar, and on product pages above the sticky purchase bar, plus the extra space you set. On a screen too short for both, only one is shown, and WhatsApp comes first.</li>
+  <li>The buttons are hidden for a moment while the menu drawer, the account or links sheet, a Salla dialog or the add-to-cart confirmation is open, while the shopper is typing in a field, when they would cover a product card's button, and when they reach the footer. They come back once the screen is clear, also when only WhatsApp is on.</li>
+  <li>They are not shown on the checkout, payment, thank-you and maintenance pages.</li>
+  <li>Screen readers announce them as “Contact us on WhatsApp” and “Back to top”. WhatsApp opens in a new tab.</li>
+</ul>
+<div class="callout"><div><p>The buttons keep clear of essential actions, but they float above the page and can cover part of other content, such as a product title, while the shopper scrolls. Their behaviour with every phone keyboard and every Salla dialog has not been fully tested on real devices, so check your store on a phone after turning them on.</p></div></div>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/floating-top-desktop-en.webp" title="Open the full-size image"><img src="../assets/screenshots/floating-top-desktop-en.webp" width="300" height="190" loading="lazy" decoding="async" alt="Back to top on a large screen after scrolling, here in the English store on the right."></a><figcaption><span>Back to top on a large screen after scrolling, here in the English store on the right.</span></figcaption></figure>
+<div class="shots-row">
+<figure class="shot phone" data-sync="runtime-equivalent-a8baae4"><a href="../assets/screenshots/mobile-floating-whatsapp-en.webp" title="Open the full-size image"><img src="../assets/screenshots/mobile-floating-whatsapp-en.webp" width="430" height="224" loading="lazy" decoding="async" alt="Both buttons on a phone above the bottom bar, WhatsApp on top. Captured in the Arabic store, so they sit on the left."></a><figcaption><span>Both buttons on a phone above the bottom bar, WhatsApp on top. Captured in the Arabic store, so they sit on the left.</span><span class="sync-tag sync-tag--eq" title="Captured on the build just before the final release (a8baae4); the two differ only in an automated test file">Equivalent build (a8baae4)</span></figcaption></figure>
+</div>
+
+
       <nav class="pager" aria-label="Previous / Next"><a class="prev" href="identity.html" rel="prev"><small>Previous</small><span>Store identity, colours and logos</span></a><a class="next" href="homepage.html" rel="next"><small>Next</small><span>Homepage configuration</span></a></nav>
     </article>
     <footer class="site-foot">
@@ -130,7 +173,10 @@
 <li class="l2"><a href="#search">Search</a></li>
 <li class="l3"><a href="#instant-search-results">Instant search results</a></li>
 <li class="l2"><a href="#cart-counter">Cart counter</a></li>
-<li class="l2"><a href="#mobile-navigation">Navigation on phones</a></li></ul>
+<li class="l2"><a href="#mobile-navigation">Navigation on phones</a></li>
+<li class="l2"><a href="#floating-actions">Floating actions</a></li>
+<li class="l3"><a href="#floating-whatsapp-number">Which WhatsApp number is used</a></li>
+<li class="l3"><a href="#floating-behaviour">How the buttons behave</a></li></ul>
   </aside>
 </div>
 <dialog id="site-search" class="search-dialog" aria-label="Search the documentation">

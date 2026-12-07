@@ -17,6 +17,9 @@
     <tr><td>Store information under the logo does not show</td><td>It works with the <strong>lite</strong> header only, or it is limited to the homepage.</td><td>Use the lite header and check <code>header_store_info_home_only</code>.</td></tr>
     <tr><td>Header does not stay on top while scrolling</td><td><code>header_is_sticky</code> is off.</td><td>Turn it on (not recommended with very long dropdowns).</td></tr>
     <tr><td>Important links missing from the top bar</td><td><code>important_links</code> is off, the footer menu is empty, or the link is not among the first two (the desktop top bar shows the first two links and the blog link; the footer shows them all).</td><td>Turn it on, add links to the footer menu in Salla, and move the links you want in the top bar to the top of the menu.</td></tr>
+    <tr><td>WhatsApp button does not appear</td><td><code>floating_whatsapp_enabled</code> is off, or neither the custom number nor the store's WhatsApp contact is a valid international number.</td><td>Turn it on and enter the number with its country code, for example starting with <code>+966</code>.</td></tr>
+    <tr><td>Two WhatsApp buttons</td><td>An app also adds a WhatsApp button.</td><td>Keep only one of them on.</td></tr>
+    <tr><td>Floating buttons disappear for a moment</td><td>A menu, sheet or dialog is open, the shopper is typing, or the buttons would cover a card button or the footer.</td><td>Expected; they return when the screen is clear.</td></tr>
   </tbody>
 </table>
 
@@ -44,6 +47,9 @@
     <tr><td>No discount percentage</td><td>The product has no sale price lower than its regular price.</td><td>Set a real sale price in Salla.</td></tr>
     <tr><td>Breadcrumbs missing</td><td>Breadcrumb settings are off.</td><td>Turn on <code>product_show_breadcrumbs</code> / <code>product_index_show_breadcrumbs</code>.</td></tr>
     <tr><td>Embedded video missing from a page</td><td>Embeds are kept only in product descriptions, and only from YouTube, Vimeo and Google Maps over HTTPS.</td><td>Use a normal link elsewhere.</td></tr>
+    <tr><td>“Preparing product options before purchase is available.”</td><td>Salla's options form for a product with required options has not finished loading.</td><td>Wait a moment. If it stays, check the product's options in Salla.</td></tr>
+    <tr><td>“We couldn't prepare the product options. Refresh this page before continuing.”</td><td>The options form was not ready within about 10 seconds.</td><td>The shopper refreshes the page. If it keeps happening, collect the details in <a href="support.html#before-contacting">Before contacting support</a>.</td></tr>
+    <tr><td>Quick Order button missing</td><td>The product has required options, or its options are not known yet.</td><td>Expected; the shopper buys from the product form.</td></tr>
   </tbody>
 </table>
 

@@ -1,89 +1,94 @@
 # Synchronisation status
 
-The guide documents the approved NAQRA release:
+The guide documents the final NAQRA release:
 
-- theme commit `5b9559a3807144421bfcf5a41933ec07acfffed0`
-- tree `6ad510dfbaef2bf11554412f432829ea939d9948`
+- theme commit `39de6c2f86da4ab4210bebad7105bfecf235fc26`
+- tree `f601812238fec02735507b9e122b1f4a2e511ce4`
 
-The previous docs baseline was `d71573b`. Between the two, `twilight.json` and the locale files are
-unchanged. The source changes cover:
+The previous docs baseline was `5b9559a`. Between the two, the theme added or changed:
 
-- the header and bottom-bar cart counter;
-- the desktop top-bar links;
-- the footer: social icon colours, payment and trust band wrapping, phone layout;
-- blog presentation, on the homepage component, the listing and the article;
-- the instant-search quick-add, now hidden in the overlay;
-- the special-product layout when there is a single companion product;
-- the side-by-side edition and delivery panels;
-- the hero text scrim.
+- the hero (Enhanced Animated Images): a light surface, with text and image in separate zones on
+  screens 768 px and wider, and a text panel over the image on phones;
+- the purchase guard: purchase buttons wait for Salla's options form on products with required or
+  unknown options, and Quick Order is hidden on those products;
+- the paired Edition Comparison and Delivery Guide, which now each take the full width;
+- six floating-action settings (WhatsApp and back to top) under one static heading;
+- the informational page style.
+
+`twilight.json` has 50 settings entries: 40 editable settings and 10 static headings or lines.
+The 11 homepage components and the 6 smart components are unchanged in number.
 
 Status values:
 
-- `final-release`: captured from the demo store running the approved release (`5b9559a`).
-- `historical-d71573b`: captured from the earlier build `d71573b`. Each one is labelled on the page
-  as an earlier build. It stays until it can be recaptured from the approved release with genuine
-  store data.
+- `final-release`: captured from the demo store running the final release (`39de6c2`).
+- `runtime-equivalent-a8baae4`: captured on `a8baae4`, the parent of the final release. The only
+  change after it is an automated test file. The page labels it as an equivalent build.
+- `historical-d71573b`: captured from the earlier build `d71573b`. The page labels it as an earlier
+  build.
 - `deferred`: not published until genuine data and a capture without private details exist.
 
-## Final-release screenshots
+## Final-release screenshots (`39de6c2`)
 
-Captured on the approved release preview, in Arabic and English, with reduced motion. The capture
-showed no developer overlays, no top-bar contact details and no test labels.
+Captured in Arabic and English, desktop at 1440 px and phones at 390 px, with reduced motion. The
+capture blocked every request that writes data, did not change the theme settings, and showed no
+developer overlays, contact details or test labels.
 
 | File (`assets/screenshots/`) | Used in |
 | --- | --- |
 | `header-desktop-{ar,en}.webp` | identity, header |
-| `search-desktop-{ar,en}.webp` | header › Instant search results |
-| `mobile-search-{ar,en}.webp` | header, mobile |
-| `mobile-search-results-{ar,en}.webp` | header, mobile |
+| `search-desktop-{ar,en}.webp`, `mobile-search-{ar,en}.webp`, `mobile-search-results-{ar,en}.webp` | header, mobile |
+| `floating-top-desktop-{ar,en}.webp` | header › Floating actions |
 | `footer-meta-{ar,en}.webp` | footer (payment methods band and copyright only) |
-| `home-enhanced-slider-{ar,en}.webp` | homepage › Enhanced Animated Images |
-| `home-photos-slider-with-text-{ar,en}.webp` | homepage › Animated Images with Text |
+| `home-enhanced-slider-{ar,en}.webp`, `mobile-hero-{ar,en}.webp` | homepage › Enhanced Animated Images |
+| `home-main-links-{ar,en}.webp` | homepage › Quick Links |
 | `home-featured-products-{ar,en}.webp` | homepage › Featured products |
-| `home-special-offer-{ar,en}.webp` | homepage › Special offer + products |
-| `home-special-product-{ar,en}.webp` | homepage › Featured product + products (products column) |
-| `home-slider-products-with-header-{ar,en}.webp` | homepage › Animated products with a background |
 | `home-enhanced-square-banners-{ar,en}.webp` | homepage › Enhanced square images |
+| `home-special-offer-{ar,en}.webp` | homepage › Special offer + products |
+| `home-special-product-{ar,en}.webp` | homepage › Featured product + products |
+| `home-slider-products-with-header-{ar,en}.webp` | homepage › Animated products with a background |
+| `home-photos-slider-with-text-{ar,en}.webp` | homepage › Animated Images with Text |
 | `home-blog-{ar,en}.webp` | homepage › Blog, blog |
-| `category-desktop-{ar,en}.webp` | products |
-| `mobile-home-{ar,en}.webp` | mobile › Bottom navigation bar |
-| `mobile-drawer-{ar,en}.webp` | mobile › Menu drawer |
-| `mobile-blog-{ar,en}.webp` | blog (approved acceptance capture at `5b9559a`) |
+| `category-desktop-{ar,en}.webp`, `product-desktop-{ar,en}.webp` | products |
+| `product-required-option-{ar,en}.webp` | products › Purchase guard |
+| `info-page-desktop-{ar,en}.webp`, `mobile-info-page-{ar,en}.webp` | identity › Informational pages |
+| `mobile-home-{ar,en}.webp`, `mobile-drawer-{ar,en}.webp`, `mobile-product-{ar,en}.webp` | mobile |
+| `mobile-blog-{ar,en}.webp` | blog |
 
-`header-desktop` and `mobile-search` were recaptured; the new files are byte-identical to the ones
-already published.
+## Runtime-equivalent screenshot (`a8baae4`)
 
-## Earlier-build screenshots (labelled)
+| File | Used in | Note |
+| --- | --- | --- |
+| `mobile-floating-whatsapp-{ar,en}.webp` | header › Floating actions | WhatsApp is off in the demo store, so this capture from the closure check is used. The same Arabic-store image is used on both language pages; no contact number is visible. |
+
+## Earlier-build screenshots (`d71573b`, labelled)
 
 | File | Used in | Why it was not recaptured |
 | --- | --- | --- |
-| `home-main-links-{ar,en}.webp` | homepage › Quick Links | The demo store's quick links currently carry test labels. |
-| `product-desktop-{ar,en}.webp` | products | Every product page in the demo store currently shows test data in the smart panels. |
-| `mobile-product-{ar,en}.webp` | mobile | Same as above. |
-| `mobile-home-dark-{ar,en}.webp` | identity, mobile | The dark top bar is off in the demo store; turning it on would change its settings. |
+| `mobile-home-dark-{ar,en}.webp` | identity | The dark top bar is off in the demo store; turning it on would change its settings. |
 | `mobile-drawer-dark-{ar,en}.webp` | identity, mobile | Same as above. |
 
 ## Deferred
 
 | Subject | Reason |
 | --- | --- |
-| Brands | The demo store has only placeholder brands. |
-| Custom testimonials | No genuine customer reviews; invented ones are not allowed. |
-| Six smart components | The demo store holds test data for them. |
+| Brands | The demo store has no real brands; the component is not on its homepage. |
+| Custom testimonials | No genuine customer reviews; the component is not on its homepage. |
+| Six smart components, including the paired Edition Comparison | The demo store has no verified data for them. |
 | Cart, add-to-cart confirmation, thank-you page | These need a real cart or order. |
-| Full footer, desktop top bar | The demo store shows its own phone, email and Telegram. |
+| Full footer, desktop top bar | The demo store shows its own contact details. |
+| Theme editor | Changing a setting and seeing it in the editor preview was not verified; this sync made no saves. |
 
 ## Rate limits
 
-The final capture made 31 storefront page loads, paced 9 seconds apart, and received no HTTP 429
-and no `Retry-After`. It sent no settings changes and no cart actions.
+The final capture made 21 storefront page loads, paced 9 seconds apart, plus two loads for a
+read-only editor check. It received no HTTP 429 and no `Retry-After`.
 
 ## Next refresh
 
-When the demo store has genuine data, capture from the approved release without changing its
-settings, in Arabic and English:
+When the demo store has genuine data, capture from the final release without changing its settings,
+in Arabic and English:
 
-1. Quick Links, the product page (desktop and phone) and the smart components.
+1. The smart components, including Edition Comparison with Delivery Guide.
 2. Brands and testimonials.
 3. The dark top bar views, from a store where it is turned on.
 

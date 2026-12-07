@@ -61,6 +61,7 @@
 <li class="l2"><a href="#product-page">صفحة المنتج</a></li>
 <li class="l3"><a href="#product-page-settings">إعدادات صفحة المنتج</a></li>
 <li class="l3"><a href="#purchase-area">منطقة الشراء</a></li>
+<li class="l3"><a href="#purchase-guard">أزرار الشراء تنتظر خيارات المنتج</a></li>
 <li class="l3"><a href="#descriptions">أوصاف المنتجات والمحتوى المضمّن</a></li>
 <li class="l3"><a href="#smart-placement">أين تظهر المكونات الذكية</a></li>
 <li class="l2"><a href="#stock-and-status">التوفر والحالة</a></li></ul></details>
@@ -85,6 +86,7 @@
   <li><strong>التوفر:</strong> «نفدت الكمية» عندما يكون المنتج غير متاح، بدل زر الشراء.</li>
 </ul>
 <div class="callout"><div><p>لا يختلق الثيم تسميات مثل «الأكثر مبيعًا» أو «لفترة محدودة». إن أردت تسمية فاستخدم بيانات المنتج في سلة أو عنوان أحد المكونات.</p></div></div>
+<p><strong>زر البطاقة:</strong> المنتجات التي تحتاج اختيارًا قبل الشراء (المنتجات ذات الخيارات، والمنتجات الرقمية والأكواد والخدمات والحجوزات) تعرض زرًا يفتح صفحة المنتج: «اختر الخيارات» عندما يكون للمنتج خيارات، وإلا «عرض التفاصيل». وبقية المنتجات القابلة للشراء تعرض زر الإضافة إلى السلة في البطاقة.</p>
 
 <h2 id="category-pages">صفحات التصنيفات والقوائم<a class="anchor" href="#category-pages" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
 <p>صفحات التصنيفات ونتائج البحث وقوائم المنتجات الأخرى تشترك في التخطيط نفسه:</p>
@@ -100,7 +102,7 @@
 
 <h2 id="product-page">صفحة المنتج<a class="anchor" href="#product-page" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
 <p>تعرض صفحة المنتج بترتيب القراءة: مسار التنقل، ومعرض الصور، ونوع المنتج وحالة توفره، والاسم، والسعر، والكمية، وأزرار الشراء، والخيارات، والوصف، والوسوم، ثم المكونات الذكية عند ضبطها.</p>
-<figure class="shot" data-sync="historical-d71573b"><a href="../assets/screenshots/product-desktop-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/product-desktop-ar.webp" width="1280" height="729" loading="lazy" decoding="async" alt="صفحة المنتج: المعرض وشارة النوع والتوفر والسعر والكمية وأزرار الشراء."></a><figcaption><span>صفحة المنتج: المعرض وشارة النوع والتوفر والسعر والكمية وأزرار الشراء.</span><span class="sync-tag" title="التُقطت من إصدار سابق من الثيم (d71573b)، وليس من الإصدار المعتمد">من إصدار سابق (d71573b)</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/product-desktop-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/product-desktop-ar.webp" width="1280" height="764" loading="lazy" decoding="async" alt="صفحة المنتج: المعرض وشارة النوع والتوفر والسعر والكمية وأزرار الشراء."></a><figcaption><span>صفحة المنتج: المعرض وشارة النوع والتوفر والسعر والكمية وأزرار الشراء.</span></figcaption></figure>
 
 <h3 id="product-page-settings">إعدادات صفحة المنتج<a class="anchor" href="#product-page-settings" aria-label="رابط مباشر لهذا الجزء">#</a></h3>
 <div class="table-wrap" role="region" tabindex="0" aria-label="جدول"><table>
@@ -121,9 +123,15 @@
   <li><strong>الكمية:</strong> أداة زيادة ونقصان تبدأ من 1 وتتوقف عند الحد الأقصى للكمية المحدد للمنتج في سلة. منتجات الحجوزات والمنتجات ذات الكمية المخفية لا تعرض هذه الأداة وتُطلب قطعةً واحدة في كل مرة. وإن غيّر العميل الكمية قبل إكمال الخيارات الإلزامية، تشير الصفحة إلى الخيارات الناقصة.</li>
   <li><strong>زر «أضف إلى السلة»</strong> يظهر لكل منتج قابل للشراء.</li>
   <li><strong>زر «اشترِ الآن»</strong> يظهر عندما يكون خيار الشراء السريع من سلة متاحًا للمتجر والمنتج.</li>
-  <li><strong>الخيارات الإلزامية</strong> مثل معرّف اللاعب أو بريد الحساب تُميَّز بوضوح، وإن حاول العميل المتابعة بدونها تظهر رسالة «أكمل الخيارات المطلوبة للمنتج أولًا.»</li>
+  <li><strong>الخيارات الإلزامية</strong> مثل معرّف اللاعب أو بريد الحساب تُميَّز بوضوح، وتظهر فوق النموذج ملاحظة «يتطلب هذا المنتج بيانات منك قبل إتمام الشراء». وإن حاول العميل المتابعة بدونها تظهر رسالة «أكمل الخيارات المطلوبة للمنتج أولًا.»</li>
   <li><strong>المنتجات النافدة</strong> تعرض حالتها، مع زر الإشعار عندما يسمح به المنتج.</li>
 </ul>
+
+<h3 id="purchase-guard">أزرار الشراء تنتظر خيارات المنتج<a class="anchor" href="#purchase-guard" aria-label="رابط مباشر لهذا الجزء">#</a></h3>
+<p>في المنتج ذي الخيارات الإلزامية، أو الذي لم تُعرف خياراته بعد، لا يعرض نقرة أزرار الشراء إلا بعد أن يجهز نموذج الخيارات من سلة في الصفحة. وحتى ذلك الحين تحلّ محل الأزرار رسالة «جارٍ تجهيز خيارات المنتج قبل تمكين الشراء.» وإن لم يجهز النموذج خلال 10 ثوانٍ تقريبًا تعرض الصفحة «تعذر تجهيز خيارات المنتج. حدّث الصفحة قبل المتابعة.» دون أي زر شراء. ويشمل هذا التحقق زر «اشترِ الآن» والدفع المصغّر من سلة وزر الإهداء.</p>
+<p>ويُخفى زر <strong>الطلب السريع</strong> من سلة في المنتجات ذات الخيارات الإلزامية وفي المنتجات التي لم تُعرف خياراتها بعد، لأنه ينشئ طلبًا خارج نموذج المنتج.</p>
+<div class="callout note"><div><p>هذه الضوابط جزء من طريقة عرض الثيم لصفحة المنتج. وما زالت سلة تتحقق من الخيارات على خوادمها، ولا يغيّر الثيم هذا التحقق، كما لا يتحقق من صحة معرّف اللاعب أو الحساب لدى اللعبة أو الخدمة.</p></div></div>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/product-required-option-ar.webp" title="فتح الصورة بالحجم الكامل"><img src="../assets/screenshots/product-required-option-ar.webp" width="586" height="257" loading="lazy" decoding="async" alt="منتج يتطلب معرّف اللاعب: الملاحظة فوق النموذج والحقل الإلزامي."></a><figcaption><span>منتج يتطلب معرّف اللاعب: الملاحظة فوق النموذج والحقل الإلزامي.</span></figcaption></figure>
 
 <h3 id="descriptions">أوصاف المنتجات والمحتوى المضمّن<a class="anchor" href="#descriptions" aria-label="رابط مباشر لهذا الجزء">#</a></h3>
 <p>تُنقّى الأوصاف قبل عرضها حفاظًا على الأمان. في <strong>أوصاف المنتجات</strong> تُحفظ المقاطع المضمّنة المعروفة عبر HTTPS من يوتيوب وVimeo وخرائط Google وتُعرض بأمان، وتُحذف الإطارات المضمّنة الأخرى. ضع أي محتوى آخر كرابط عادي.</p>
@@ -134,7 +142,7 @@
   <li><a href="digital-products.html#smart-select">الاختيار الذكي</a>: بعد نموذج الشراء مباشرة.</li>
   <li><a href="digital-products.html#license-advisor">مساعد اختيار الترخيص</a> و<a href="digital-products.html#trust-panel">لوحة الثقة</a>: بعد ملخص المنتج بعرض كامل.</li>
   <li><a href="digital-products.html#platform-compatibility">توافق المنصات</a>: قبل الوصف.</li>
-  <li><a href="digital-products.html#edition-comparison">مقارنة الإصدارات</a> و<a href="digital-products.html#delivery-guide">دليل التسليم</a>: بعد تفاصيل المنتج، وعلى الحاسب (بعرض 1024&nbsp;بكسل فأكثر) يظهران جنبًا إلى جنب عندما يكون للمنتج كلاهما.</li>
+  <li><a href="digital-products.html#edition-comparison">مقارنة الإصدارات</a> و<a href="digital-products.html#delivery-guide">دليل التسليم</a>: بعد تفاصيل المنتج. وعندما يكون للمنتج كلاهما يأخذ كل منهما العرض كاملًا، أحدهما تحت الآخر، ليتسع جدول المقارنة لأعمدته.</li>
 </ol>
 
 <h2 id="stock-and-status">التوفر والحالة<a class="anchor" href="#stock-and-status" aria-label="رابط مباشر لهذا الجزء">#</a></h2>
@@ -155,6 +163,7 @@
 <li class="l2"><a href="#product-page">صفحة المنتج</a></li>
 <li class="l3"><a href="#product-page-settings">إعدادات صفحة المنتج</a></li>
 <li class="l3"><a href="#purchase-area">منطقة الشراء</a></li>
+<li class="l3"><a href="#purchase-guard">أزرار الشراء تنتظر خيارات المنتج</a></li>
 <li class="l3"><a href="#descriptions">أوصاف المنتجات والمحتوى المضمّن</a></li>
 <li class="l3"><a href="#smart-placement">أين تظهر المكونات الذكية</a></li>
 <li class="l2"><a href="#stock-and-status">التوفر والحالة</a></li></ul>

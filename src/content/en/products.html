@@ -19,6 +19,7 @@
   <li><strong>Stock:</strong> “Out of stock” when the product is unavailable, replacing the buy button.</li>
 </ul>
 <div class="callout"><div><p>The theme does not invent labels such as “Best seller” or “Limited time”. If you want a label, use Salla's product data or a component title.</p></div></div>
+<p><strong>Card button:</strong> products that need a choice before purchase (products with options, and digital products, codes, services and bookings) show a button that opens the product page: “Choose options” when the product has options, otherwise “View details”. Other products that can be bought show an add-to-cart button on the card.</p>
 
 <h2 id="category-pages">Category and listing pages</h2>
 <p>Category pages, search results and other product lists share the same layout:</p>
@@ -34,7 +35,7 @@
 
 <h2 id="product-page">The product page</h2>
 <p>The product page shows, in reading order: breadcrumbs, the image gallery, the product type and availability, the name, price, quantity, purchase buttons, options, the description, tags and, when you configure them, the smart components.</p>
-[[shot@d71573b:product-desktop|Product page: gallery, type badge, availability, price, quantity and the purchase buttons.]]
+[[shot:product-desktop|Product page: gallery, type badge, availability, price, quantity and the purchase buttons.]]
 
 <h3 id="product-page-settings">Product page settings</h3>
 <table>
@@ -55,9 +56,15 @@
   <li><strong>Quantity:</strong> a minus and plus control that starts at 1 and stops at the maximum quantity set for the product in Salla. Booking products and products with a hidden quantity have no control and are ordered one at a time. If the shopper changes the quantity before completing required options, the page points to the missing options.</li>
   <li><strong>Add to cart</strong> is shown for every product that can be bought.</li>
   <li><strong>Buy now</strong> appears when Salla's quick-buy option is available for the store and product.</li>
-  <li><strong>Required options</strong>, such as a player ID or an account email, are marked. If the shopper tries to continue without them, the page says “Complete the required product options first.”</li>
+  <li><strong>Required options</strong>, such as a player ID or an account email, are marked, and a note above the form says “This product needs details from you before it can be purchased”. If the shopper tries to continue without them, the page says “Complete the required product options first.”</li>
   <li><strong>Out of stock</strong> products show their status, and a notify button when the product allows it.</li>
 </ul>
+
+<h3 id="purchase-guard">Purchase buttons wait for the product options</h3>
+<p>For a product with required options, or whose options are not known yet, NAQRA shows the purchase buttons only once Salla's options form is ready on the page. Until then, the buttons are replaced by “Preparing product options before purchase is available.” If the form is not ready within about 10 seconds, the page shows “We couldn't prepare the product options. Refresh this page before continuing.” and no purchase button. The same check covers Buy now, Salla's mini checkout and the gift button.</p>
+<p>Salla's <strong>Quick Order</strong> button is hidden on products with required options and on products whose options are not known yet, because it creates an order outside the product form.</p>
+<div class="callout note"><div><p>These checks are part of how the theme displays the product page. Salla still validates options on its own servers, and the theme does not change that validation. The theme also does not check a player ID or account with the game or service.</p></div></div>
+[[shot:product-required-option|A product that needs a player ID: the note above the form and the required field.]]
 
 <h3 id="descriptions">Product descriptions and embeds</h3>
 <p>Descriptions are cleaned before display for safety. In <strong>product descriptions</strong>, recognised HTTPS embeds from YouTube, Vimeo and Google Maps are kept and displayed safely; other embedded frames are removed. Put other content as normal links.</p>
@@ -68,7 +75,7 @@
   <li><a href="digital-products.html#smart-select">Smart Select</a>: right after the purchase form.</li>
   <li><a href="digital-products.html#license-advisor">License Advisor</a> and <a href="digital-products.html#trust-panel">Trust Panel</a>: after the product summary, full width.</li>
   <li><a href="digital-products.html#platform-compatibility">Platform Compatibility</a>: before the description.</li>
-  <li><a href="digital-products.html#edition-comparison">Edition Comparison</a> and <a href="digital-products.html#delivery-guide">Delivery Guide</a>: after the product details. On desktop (1024&nbsp;px and wider) they sit side by side when a product has both.</li>
+  <li><a href="digital-products.html#edition-comparison">Edition Comparison</a> and <a href="digital-products.html#delivery-guide">Delivery Guide</a>: after the product details. When a product has both, each takes the full width, one under the other, so the comparison table has room for its columns.</li>
 </ol>
 
 <h2 id="stock-and-status">Stock and status</h2>

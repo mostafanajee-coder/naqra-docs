@@ -490,6 +490,7 @@ td code { white-space: nowrap; }
   white-space: nowrap;
 }
 .sync-tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--warn); }
+.sync-tag--eq::before { background: var(--accent); }
 .shot-pending {
   display: flex;
   gap: 14px;

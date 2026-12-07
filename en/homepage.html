@@ -112,6 +112,7 @@
     <tr><td>11</td><td><a href="#blog">Blog</a></td><td lang="ar">المدونة</td><td>Selected articles</td></tr>
   </tbody>
 </table></div>
+<p>All 11 components stay available in the editor. The demo store's homepage uses nine of them. Brands and Custom testimonials are not shown there because the demo store has no real brands or customer reviews, and this guide does not show invented ones.</p>
 
 <section class="component" aria-labelledby="enhanced-slider">
 <h3 id="enhanced-slider"><span class="comp-num">01</span> Enhanced Animated Images<a class="anchor" href="#enhanced-slider" aria-label="Direct link to this part">#</a></h3>
@@ -129,22 +130,25 @@
     <tr><td>Slides <code>slides</code></td><td>Yes</td><td>One row per slide, with the fields below.</td></tr>
     <tr><td>› Banner image <code>image</code></td><td>Yes</td><td>Recommended size 900 × 600 px.</td></tr>
     <tr><td>› Background video <code>video</code></td><td>No</td><td>A YouTube link or an MP4 / WebM file link. Plays muted instead of the image; the image shows until the video starts and replaces it for visitors who prefer reduced motion.</td></tr>
-    <tr><td>› Headline <code>title</code></td><td>No</td><td>Large text on the image with an entrance effect.</td></tr>
+    <tr><td>› Headline <code>title</code></td><td>No</td><td>The large headline: up to two lines on phones and three on larger screens.</td></tr>
     <tr><td>› Text <code>description</code></td><td>No</td><td>Smaller text under the headline.</td></tr>
     <tr><td>› Button text <code>btnname</code></td><td>No</td><td>Leave empty to hide the button.</td></tr>
     <tr><td>› Button link <code>url</code></td><td>No</td><td>The page the button opens.</td></tr>
-    <tr><td>› Remove dark overlay <code>without_overlay</code></td><td>No (off)</td><td>Removes the dimming layer behind the text. Keep it on when text sits on a busy image.</td></tr>
+    <tr><td>› Remove dark overlay <code>without_overlay</code></td><td>No (off)</td><td>Removes the soft shading under the text on phones. The text then sits on its own light panel, on every screen size.</td></tr>
   </tbody>
 </table></div>
   </dd>
   <dt>Recommended usage</dt>
   <dd><ul><li>Use it once, at the top of the page.</li><li>Keep two to four slides with one clear message each.</li><li>Keep important parts of the image away from the edges and leave room for the text.</li></ul></dd>
   <dt>What it actually does</dt>
-  <dd>Text is laid over the image. The editor itself notes that this component is <strong>not suited to banners with text inside the image</strong>; for full banners use Salla's “Animated images” section, whose frame is controlled by <code>photos_slider_ratio</code> and <code>photos_slider_fit</code>.</dd>
+  <dd>On screens 768&nbsp;px and wider, the headline, text and button sit at the start of the slide and the whole image sits beside them, never cropped, on a light surface in your store colour. On phones the image spans the width and the text sits on a light panel over its lower part, so it stays readable on any image. The button is at least 44&nbsp;px tall on phones. Autoplay never runs for shoppers who prefer reduced motion. The editor itself notes that this component is <strong>not suited to banners with text inside the image</strong>; for full banners use Salla's “Animated images” section, whose frame is controlled by <code>photos_slider_ratio</code> and <code>photos_slider_fit</code>.</dd>
   <dt>Merchant benefit</dt>
   <dd>A strong first impression with your own message and a direct path to the page you want to promote.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-enhanced-slider-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-enhanced-slider-en.webp" width="1280" height="533" loading="lazy" decoding="async" alt="A wide slide with a title and short text over the image, with the slide controls at the bottom."></a><figcaption><span>A wide slide with a title and short text over the image, with the slide controls at the bottom.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-enhanced-slider-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-enhanced-slider-en.webp" width="1280" height="533" loading="lazy" decoding="async" alt="On a large screen: headline, text and button beside the whole image. The slide texts are the demo store&#x27;s own Arabic texts."></a><figcaption><span>On a large screen: headline, text and button beside the whole image. The slide texts are the demo store's own Arabic texts.</span></figcaption></figure>
+<div class="shots-row">
+<figure class="shot phone" data-sync="final-release"><a href="../assets/screenshots/mobile-hero-en.webp" title="Open the full-size image"><img src="../assets/screenshots/mobile-hero-en.webp" width="420" height="398" loading="lazy" decoding="async" alt="On a phone the image spans the width and the text sits on a light panel over its lower part."></a><figcaption><span>On a phone the image spans the width and the text sits on a light panel over its lower part.</span></figcaption></figure>
+</div>
 </section>
 
 <section class="component" aria-labelledby="photos-slider-with-text">
@@ -177,7 +181,7 @@
   <dt>Merchant benefit</dt>
   <dd>Tells a short story in the middle of the page without pushing products out of view.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-photos-slider-with-text-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-photos-slider-with-text-en.webp" width="1280" height="413" loading="lazy" decoding="async" alt="Image slides side by side, each with a title and short text. The texts here are the demo store&#x27;s own Arabic texts."></a><figcaption><span>Image slides side by side, each with a title and short text. The texts here are the demo store's own Arabic texts.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-photos-slider-with-text-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-photos-slider-with-text-en.webp" width="1280" height="413" loading="lazy" decoding="async" alt="Two image slides side by side, each with a title, short text and a button. The texts are the demo store&#x27;s own Arabic texts."></a><figcaption><span>Two image slides side by side, each with a title, short text and a button. The texts are the demo store's own Arabic texts.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="main-links">
@@ -210,7 +214,7 @@
   <dt>Merchant benefit</dt>
   <dd>Shoppers reach the right category in one tap, which matters most on phones.</dd>
 </dl>
-<figure class="shot" data-sync="historical-d71573b"><a href="../assets/screenshots/home-main-links-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-main-links-en.webp" width="1280" height="194" loading="lazy" decoding="async" alt="Quick Links with icons for product types."></a><figcaption><span>Quick Links with icons for product types.</span><span class="sync-tag" title="Captured from an earlier theme build (d71573b), not from the approved release">Earlier build (d71573b)</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-main-links-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-main-links-en.webp" width="1268" height="193" loading="lazy" decoding="async" alt="Quick Links showing store categories with their images. The names are the demo store&#x27;s own Arabic names."></a><figcaption><span>Quick Links showing store categories with their images. The names are the demo store's own Arabic names.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="featured-products">
@@ -240,7 +244,7 @@
   <dt>Merchant benefit</dt>
   <dd>Several product stories in one compact block, without making the page longer.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-featured-products-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-featured-products-en.webp" width="1280" height="458" loading="lazy" decoding="async" alt="Featured products showing a tab of products as cards."></a><figcaption><span>Featured products showing a tab of products as cards.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-featured-products-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-featured-products-en.webp" width="1280" height="646" loading="lazy" decoding="async" alt="Featured products showing a tab of products as cards."></a><figcaption><span>Featured products showing a tab of products as cards.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="special-offer">
@@ -267,7 +271,7 @@
   <dt>Merchant benefit</dt>
   <dd>Draws attention to one promotion while still offering alternatives.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-special-offer-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-special-offer-en.webp" width="1260" height="780" loading="lazy" decoding="async" alt="A discounted product shown large beside product cards; the badge shows the discount and the product&#x27;s stock status."></a><figcaption><span>A discounted product shown large beside product cards; the badge shows the discount and the product's stock status.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-special-offer-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-special-offer-en.webp" width="1260" height="1033" loading="lazy" decoding="async" alt="A discounted product shown large beside four discounted product cards, each with its discount badge."></a><figcaption><span>A discounted product shown large beside four discounted product cards, each with its discount badge.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="special-product">
@@ -293,7 +297,7 @@
   <dt>Merchant benefit</dt>
   <dd>Highlights a hero product per category without adding another block.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-special-product-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-special-product-en.webp" width="1260" height="235" loading="lazy" decoding="async" alt="The products column of this section: wide cards with image, type, price and a details button."></a><figcaption><span>The products column of this section: wide cards with image, type, price and a details button.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-special-product-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-special-product-en.webp" width="614" height="642" loading="lazy" decoding="async" alt="A lead product beside three companion cards, each with its image, type, price and a details button."></a><figcaption><span>A lead product beside three companion cards, each with its image, type, price and a details button.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="slider-products-with-header">
@@ -322,7 +326,7 @@
   <dt>Merchant benefit</dt>
   <dd>Turns a group of products into a visual campaign.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-slider-products-with-header-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-slider-products-with-header-en.webp" width="1280" height="701" loading="lazy" decoding="async" alt="Products sliding over a background image with a title and text."></a><figcaption><span>Products sliding over a background image with a title and text.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-slider-products-with-header-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-slider-products-with-header-en.webp" width="1280" height="775" loading="lazy" decoding="async" alt="Products sliding over a background image with a title and text."></a><figcaption><span>Products sliding over a background image with a title and text.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="enhanced-square-banners">
@@ -351,7 +355,7 @@
   <dt>Merchant benefit</dt>
   <dd>A visual entry point into your catalogue that looks good on phones and desktops.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-enhanced-square-banners-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-enhanced-square-banners-en.webp" width="1280" height="562" loading="lazy" decoding="async" alt="Image tiles with titles and short texts linking to collections."></a><figcaption><span>Image tiles with titles and short texts linking to collections.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-enhanced-square-banners-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-enhanced-square-banners-en.webp" width="1280" height="297" loading="lazy" decoding="async" alt="Image tiles with titles and short texts linking to collections."></a><figcaption><span>Image tiles with titles and short texts linking to collections.</span></figcaption></figure>
 </section>
 
 <section class="component" aria-labelledby="brands">
@@ -434,7 +438,7 @@
   <dt>Merchant benefit</dt>
   <dd>Answers buyers' questions before they ask, and builds trust in your expertise.</dd>
 </dl>
-<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-blog-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-blog-en.webp" width="1280" height="525" loading="lazy" decoding="async" alt="Three articles, each with its image, date, author, a title of up to two lines and a short excerpt. The section title is the demo store&#x27;s own Arabic title."></a><figcaption><span>Three articles, each with its image, date, author, a title of up to two lines and a short excerpt. The section title is the demo store's own Arabic title.</span></figcaption></figure>
+<figure class="shot" data-sync="final-release"><a href="../assets/screenshots/home-blog-en.webp" title="Open the full-size image"><img src="../assets/screenshots/home-blog-en.webp" width="1280" height="535" loading="lazy" decoding="async" alt="Three articles, each with its image, date, author, a title of up to two lines and a short excerpt. The section title is the demo store&#x27;s own Arabic title."></a><figcaption><span>Three articles, each with its image, date, author, a title of up to two lines and a short excerpt. The section title is the demo store's own Arabic title.</span></figcaption></figure>
 </section>
 
       <nav class="pager" aria-label="Previous / Next"><a class="prev" href="header.html" rel="prev"><small>Previous</small><span>Header and navigation</span></a><a class="next" href="products.html" rel="next"><small>Next</small><span>Product and category pages</span></a></nav>
