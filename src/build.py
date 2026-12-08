@@ -124,6 +124,7 @@ UI = {
 }
 
 SUPPORT_URL = "https://actechsit.com/#support"
+TELEGRAM_URL = "https://t.me/Codester2"
 RESERVED_IDS = {"content", "sidebar", "site-search", "site-search-results"}
 
 ICON_MENU = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
@@ -340,7 +341,7 @@ def page(lang: str, idx: int, slug: str) -> tuple[str, list[dict], str]:
     </article>
     <footer class="site-foot">
       <span>{u['foot_left']}</span>
-      <span><a href="support.html">{u['foot_support']}</a> · <a href="{SUPPORT_URL}" rel="noopener">actechsit.com</a></span>
+      <span><a href="support.html">{u['foot_support']}</a> · <a href="{SUPPORT_URL}" rel="noopener">actechsit.com</a> · <a href="{TELEGRAM_URL}" rel="noopener" dir="ltr">Telegram @Codester2</a></span>
     </footer>
   </main>
   <aside class="toc" aria-label="{u['toc']}">
